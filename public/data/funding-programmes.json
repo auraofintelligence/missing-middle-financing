@@ -1,0 +1,427 @@
+{
+  "updatedAt": "2026-12-01",
+  "schemaVersion": "1.0",
+  "currency": "AUD",
+  "scope": "Selected public finance, training, grant, procurement and tax routes to assess. A programme’s existence does not establish this project’s eligibility or award.",
+  "recognitionRule": "All default committed amounts are zero. Record a commitment only after authorised approval and the required executed instrument. Store opportunity cases separately.",
+  "options": [
+    {
+      "id": "FUND-01",
+      "name": "National Reconstruction Fund — general investment",
+      "kind": "debt-equity-guarantee",
+      "status": "conditional",
+      "statusLabel": "Existing investment institution; project approval required",
+      "summary": "A potential national finance partner where the project builds an eligible Australian industrial or enabling capability and meets investment requirements.",
+      "canFund": [
+        "Approved investment in eligible Australian capability",
+        "Debt, equity or a negotiated guarantee"
+      ],
+      "eligibilityQuestions": [
+        "What eligible priority-area capability does this particular node provide?",
+        "Is the applicant an eligible Australian entity with a constitutionally supported investment?",
+        "What signed demand and cash flow support repayment or the investment case?",
+        "Which governance, security and co-investment terms are acceptable to members?"
+      ],
+      "modelTreatment": "Enter only negotiated facility terms. General portfolio objectives are not a borrower interest-rate quote. Guarantees count only when formally granted and within their documented limits.",
+      "sourceIds": [
+        "LEG-27",
+        "LEG-28",
+        "LEG-29",
+        "LEG-30"
+      ],
+      "url": "https://www.nrf.gov.au/what-we-do/investment-guidance",
+      "checkedAt": "2026-12-01",
+      "defaultCommittedAmountAUD": 0,
+      "suggestedInstruments": [
+        "eligibility memorandum",
+        "investment proposal",
+        "term sheet",
+        "loan or equity agreement",
+        "security and priority documents",
+        "milestone drawdown evidence"
+      ]
+    },
+    {
+      "id": "FUND-02",
+      "name": "Clean Energy Finance Corporation — eligible energy components",
+      "kind": "concessional-or-commercial-finance",
+      "status": "conditional",
+      "statusLabel": "Existing finance; eligible technology and credit decision required",
+      "summary": "Explore finance for qualifying renewable energy, efficient power and cooling, or heat-recovery investment within a node project.",
+      "canFund": [
+        "Eligible energy and emissions-reduction assets",
+        "Finance through CEFC or participating financiers"
+      ],
+      "eligibilityQuestions": [
+        "Which assets satisfy the clean-energy technology criteria?",
+        "What measured energy or emissions benefit supports the application?",
+        "Does a participating financier support this asset and borrower?",
+        "How are the eligible assets and cash flows separated from the broader rack project?"
+      ],
+      "modelTreatment": "Finance the approved eligible asset scope at quoted terms. Heat reuse has zero sale revenue by default and can remain a free community benefit.",
+      "sourceIds": [
+        "LEG-32",
+        "LEG-33"
+      ],
+      "url": "https://www.cefc.com.au/about-us/faqs/",
+      "checkedAt": "2026-12-01",
+      "defaultCommittedAmountAUD": 0,
+      "suggestedInstruments": [
+        "energy assessment",
+        "eligible-asset schedule",
+        "finance agreement",
+        "supplier contract",
+        "commissioning and performance evidence"
+      ]
+    },
+    {
+      "id": "FUND-03",
+      "name": "Economic Resilience Program — zero-interest finance",
+      "kind": "zero-interest-loan",
+      "status": "confirm-window",
+      "statusLabel": "Narrow existing programme; current application channel must be confirmed",
+      "summary": "A real zero-interest route for qualifying manufacturing and supply-chain resilience. A community compute project must establish the programme’s specific industrial purpose.",
+      "canFund": [
+        "Permitted resilience expenditure of eligible businesses",
+        "Bank-administered loans up to $5 million or a separate direct NRFC channel for larger proposals"
+      ],
+      "eligibilityQuestions": [
+        "Does the applicant meet current sector, disruption and permitted-use criteria?",
+        "Is the bank or direct channel accepting this application now?",
+        "What principal repayment schedule and fees apply?",
+        "Does the use of funds fit the programme rather than a generic new community facility?"
+      ],
+      "modelTreatment": "The published bank window began 20 April 2026 for six months, so it has elapsed at this review date. The directory still describes the overall programme as open. Obtain written channel confirmation before modelling any commitment; zero interest does not remove principal or fees.",
+      "sourceIds": [
+        "LEG-28",
+        "LEG-31"
+      ],
+      "url": "https://www.nrf.gov.au/what-we-do/investment-sub-funds/economic-resilience-program",
+      "checkedAt": "2026-12-01",
+      "defaultCommittedAmountAUD": 0,
+      "windowNote": "Bank and direct channels differ. Published six-month bank window elapsed before 1 December 2026.",
+      "suggestedInstruments": [
+        "written eligibility and availability confirmation",
+        "loan application",
+        "credit assessment",
+        "facility agreement",
+        "permitted-use evidence",
+        "repayment and covenant register"
+      ]
+    },
+    {
+      "id": "FUND-04",
+      "name": "Queensland Skills Assure Supplier funding",
+      "kind": "training-service-payments",
+      "status": "closed-round",
+      "statusLabel": "2026 standard contracting round closed",
+      "summary": "An approved RTO may receive programme payments for authorised training. ReadySETCo-op can pursue future supplier status or a properly scoped partnership with an existing supplier.",
+      "canFund": [
+        "Eligible training under an approved funding contract",
+        "Node delivery or facility services purchased by an authorised provider"
+      ],
+      "eligibilityQuestions": [
+        "Is the lead RTO registered for the qualification and an approved supplier?",
+        "Is the specific course and learner eligible under the programme?",
+        "Is an allocation and signed delivery/payment agreement in place?",
+        "What portion of each payment belongs to the node after partner costs and responsibilities?"
+      ],
+      "modelTreatment": "Use confirmed places × claimable payment × the node’s contracted share, with the actual milestone/attendance/completion rules. Keep unapproved places and anticipated supplier status at zero committed revenue.",
+      "sourceIds": [
+        "LEG-15",
+        "LEG-17",
+        "LEG-18",
+        "LEG-21",
+        "LEG-45"
+      ],
+      "url": "https://dtet.qld.gov.au/training/providers/sas/contracting",
+      "checkedAt": "2026-12-01",
+      "defaultCommittedAmountAUD": 0,
+      "windowNote": "The department expects outcomes of the 2026 standard process in early 2027.",
+      "suggestedInstruments": [
+        "RTO partnership agreement",
+        "SAS funding agreement or relevant authorised scope",
+        "learner eligibility evidence",
+        "enrolment and training plan",
+        "assessment evidence",
+        "claim and acquittal records"
+      ]
+    },
+    {
+      "id": "FUND-05",
+      "name": "Fee-Free TAFE partnership",
+      "kind": "learner-tuition-support",
+      "status": "confirm-window",
+      "statusLabel": "Limited 2026 places; confirm 2027 terms",
+      "summary": "Eligible learners may obtain tuition support through TAFE Queensland or CQUniversity. A node can supply agreed facilities, workplace experience or delivery support under a separate contract.",
+      "canFund": [
+        "Tuition in eligible available places",
+        "Contracted node services where agreed with the authorised provider"
+      ],
+      "eligibilityQuestions": [
+        "Is the learner, course, provider and intake eligible and available?",
+        "What does the provider actually buy from the node?",
+        "Which costs remain with the learner, employer, RTO and node?",
+        "Are wages or support services separately funded?"
+      ],
+      "modelTreatment": "Show tuition support as learner/provider funding. Book only a signed node service payment as node revenue; do not also count the full tuition subsidy.",
+      "sourceIds": [
+        "LEG-17",
+        "LEG-19",
+        "LEG-45"
+      ],
+      "url": "https://www.qld.gov.au/education/training/funded/feefree",
+      "checkedAt": "2026-12-01",
+      "defaultCommittedAmountAUD": 0,
+      "suggestedInstruments": [
+        "provider services agreement",
+        "place confirmation",
+        "learner eligibility and enrolment records",
+        "placement or training-host agreement",
+        "service invoice and acceptance evidence"
+      ]
+    },
+    {
+      "id": "FUND-06",
+      "name": "Skilling Queenslanders for Work — Community Work Skills",
+      "kind": "project-grant",
+      "status": "closed-round",
+      "statusLabel": "Second 2026–27 round closed 22 October 2026",
+      "summary": "Community-led support and accredited training could fit the deployment and participation model when the applicant, learners, delivery partner and project outputs meet programme rules.",
+      "canFund": [
+        "Approved learner support and training project costs",
+        "Specific staffing and delivery costs allowed by the grant"
+      ],
+      "eligibilityQuestions": [
+        "Does the lead organisation meet the applicant rules?",
+        "Does the project serve an eligible participant cohort?",
+        "Is the accredited training delivered by an approved SAS RTO?",
+        "What is the next confirmed round and which costs will it fund?"
+      ],
+      "modelTreatment": "Use only the awarded project budget, claim conditions and milestone dates. Programme-wide allocations are not a per-node grant.",
+      "sourceIds": [
+        "LEG-20",
+        "LEG-21",
+        "LEG-44"
+      ],
+      "url": "https://dtet.qld.gov.au/training/community-orgs/sqw/community-work-skills",
+      "checkedAt": "2026-12-01",
+      "defaultCommittedAmountAUD": 0,
+      "suggestedInstruments": [
+        "partner memorandum and delivery agreement",
+        "grant application",
+        "grant agreement",
+        "participant eligibility record",
+        "support and training plans",
+        "milestone report",
+        "financial acquittal"
+      ]
+    },
+    {
+      "id": "FUND-07",
+      "name": "Government service commissioning",
+      "kind": "contract-revenue",
+      "status": "conditional",
+      "statusLabel": "Available procurement pathway; requires an actual buyer and contract",
+      "summary": "Public buyers could purchase defined compute, research, training support, resilience readiness or digital services when these satisfy their needs and procurement rules.",
+      "canFund": [
+        "Specified deliverables or service capacity",
+        "Availability or resilience services if actually procured"
+      ],
+      "eligibilityQuestions": [
+        "Which agency has the need, budget and authority?",
+        "What service level, acceptance evidence and term will it purchase?",
+        "Which procurement process applies?",
+        "What audit, privacy, security, ownership and termination conditions apply?"
+      ],
+      "modelTreatment": "Count signed contracted payments in the committed case and keep proposals in the opportunity case. Politician support alone is not a purchase order, appropriation or guarantee.",
+      "sourceIds": [
+        "LEG-34",
+        "LEG-36",
+        "LEG-38"
+      ],
+      "url": "https://www.finance.gov.au/government/procurement/commonwealth-procurement-rules",
+      "checkedAt": "2026-12-01",
+      "defaultCommittedAmountAUD": 0,
+      "suggestedInstruments": [
+        "service specification",
+        "procurement submission",
+        "contract",
+        "data and security schedules",
+        "acceptance certificates",
+        "service reports",
+        "invoices"
+      ]
+    },
+    {
+      "id": "FUND-08",
+      "name": "Community compute public-investment facility — proposed national model",
+      "kind": "policy-proposal",
+      "status": "policy-proposal",
+      "statusLabel": "Proposed policy; no existing facility or approved allocation",
+      "summary": "A national facility could combine public patient capital or guarantees with local co-operative shares, capped-return finance, grants and subscriptions, while members retain agreed local control.",
+      "canFund": [
+        "Proposed local node assets and installation",
+        "Proposed initial working capital and public-benefit service capacity"
+      ],
+      "eligibilityQuestions": [
+        "Who has authority to establish and capitalise the national facility?",
+        "Which public contribution is equity, loan, grant or guarantee?",
+        "Who owns each local asset and controls disposal, refinancing and member access?",
+        "What milestones release capital and who bears default, technology and operating risks?",
+        "How will public-benefit obligations and later replacements be funded?"
+      ],
+      "modelTreatment": "Use the scenario calculator to test proposed rates, maturities and contribution mixes. Label every public amount as proposed until legislation, appropriation and executed instruments support it. NBN provides an equity/debt precedent; local co-operative ownership is a separate proposed design.",
+      "sourceIds": [
+        "LEG-01",
+        "LEG-03",
+        "LEG-04",
+        "LEG-34",
+        "LEG-35",
+        "LEG-37"
+      ],
+      "url": "https://www.anao.gov.au/work/performance-audit/national-broadband-network-transition-construction-to-operation-2024",
+      "checkedAt": "2026-12-01",
+      "defaultCommittedAmountAUD": 0,
+      "proposedNotExisting": true,
+      "suggestedInstruments": [
+        "national policy and business case",
+        "funding authority and appropriation",
+        "facility governance documents",
+        "local co-operative rules",
+        "capital contribution agreements",
+        "loan or guarantee instruments",
+        "asset-control deed",
+        "milestone certificates",
+        "completion acceptance",
+        "public-benefit reporting"
+      ]
+    },
+    {
+      "id": "FUND-09",
+      "name": "Research and Development Tax Incentive",
+      "kind": "tax-offset",
+      "status": "conditional",
+      "statusLabel": "Existing incentive; entity, activity and expenditure tests apply",
+      "summary": "Experimental model and system development may warrant an eligibility assessment where a qualifying taxable entity conducts documented R&D.",
+      "canFund": [
+        "Qualifying R&D expenditure through the tax-offset rules"
+      ],
+      "eligibilityQuestions": [
+        "Is the claimant an eligible taxable R&D entity?",
+        "Do the activities satisfy the statutory R&D tests?",
+        "Is the work conducted for the claimant and properly documented?",
+        "Are registration, expenditure and timing requirements satisfied?"
+      ],
+      "modelTreatment": "Model a separately timed, evidence-backed offset after eligibility review. Do not treat routine deployment or all community research hours as automatically qualifying, or count an anticipated refund as upfront capital.",
+      "sourceIds": [
+        "LEG-40"
+      ],
+      "url": "https://www.ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/incentives-and-concessions/research-and-development-tax-incentive/eligibility-for-the-r-d-tax-incentive",
+      "checkedAt": "2026-12-01",
+      "defaultCommittedAmountAUD": 0,
+      "suggestedInstruments": [
+        "R&D activity plan",
+        "experimental records",
+        "cost allocation records",
+        "registration",
+        "tax computation and return"
+      ]
+    },
+    {
+      "id": "FUND-10",
+      "name": "QRIDA disaster recovery loan",
+      "kind": "concessional-loan",
+      "status": "conditional",
+      "statusLabel": "Activated event, affected applicant and deadline required",
+      "summary": "A recovery tool for an existing eligible operation affected by a declared disaster. Each event has its own geography, rate and closing date.",
+      "canFund": [
+        "Eligible repairs, replacement and restoration of normal operations"
+      ],
+      "eligibilityQuestions": [
+        "Was the applicant affected in a currently activated event and area?",
+        "Is the applicant a small business or eligible not-for-profit?",
+        "What loss, insurance, security and repayment evidence is required?",
+        "Is the event-specific application window still open?"
+      ],
+      "modelTreatment": "Use the applicable applicant cap and event rate after verification. The published caps are $250,000 for small businesses and $100,000 for not-for-profits; they are not a standing $6 million construction facility.",
+      "sourceIds": [
+        "LEG-39"
+      ],
+      "url": "https://qrida.qld.gov.au/program/disaster-assistance-loans",
+      "checkedAt": "2026-12-01",
+      "defaultCommittedAmountAUD": 0,
+      "suggestedInstruments": [
+        "loss and eligibility evidence",
+        "insurance position",
+        "recovery budget",
+        "loan and security documents",
+        "restoration completion evidence"
+      ]
+    },
+    {
+      "id": "FUND-11",
+      "name": "Queensland Business Growth Fund — future suitable round",
+      "kind": "equipment-grant",
+      "status": "closed-round",
+      "statusLabel": "Latest published Round 7 has concluded",
+      "summary": "Monitor for a future equipment grant round where a mature eligible growth business and its equipment purchase meet the exact guidelines.",
+      "canFund": [
+        "Equipment specified by the applicable round"
+      ],
+      "eligibilityQuestions": [
+        "Is a new round open?",
+        "Does the applicant meet the business history, turnover and growth criteria?",
+        "Does the equipment qualify and is the required contribution available?",
+        "What purchase timing and milestone evidence are required?"
+      ],
+      "modelTreatment": "Latest round parameters are context only: $50,000–$75,000 excluding GST and at least 50% co-investment. Keep prospective funding at zero until a new round and award are confirmed.",
+      "sourceIds": [
+        "LEG-41"
+      ],
+      "url": "https://www.business.qld.gov.au/running-business/support-services/financial/grants/growth-fund",
+      "checkedAt": "2026-12-01",
+      "defaultCommittedAmountAUD": 0,
+      "suggestedInstruments": [
+        "eligibility assessment",
+        "equipment quotes",
+        "grant agreement",
+        "purchase evidence",
+        "milestone claims"
+      ]
+    },
+    {
+      "id": "FUND-12",
+      "name": "Queensland Shared Security grants",
+      "kind": "matched-project-grant",
+      "status": "open",
+      "statusLabel": "Open until 5 pm Queensland time, 29 January 2027",
+      "summary": "A possible physical-security contribution for a qualifying shared commercial precinct project that materially benefits at least two eligible small businesses.",
+      "canFund": [
+        "Eligible shared surveillance, lighting, access control and other approved physical-security assets"
+      ],
+      "eligibilityQuestions": [
+        "Do the applicant and at least two beneficiary businesses meet the small-business tests?",
+        "Is the project primarily a qualifying commercial security project?",
+        "Does it avoid the programme’s community/member-only and other exclusions?",
+        "Are the 50% contribution, quotes, permissions and delivery dates evidenced?"
+      ],
+      "modelTreatment": "The current grant range is $20,000–$200,000 excluding GST, with 50% co-contribution. Allocate only the approved eligible security component, after award; community benefit alone does not establish eligibility.",
+      "sourceIds": [
+        "LEG-42"
+      ],
+      "url": "https://www.business.qld.gov.au/running-business/support-services/financial/grants/secure-communities/shared-security",
+      "checkedAt": "2026-12-01",
+      "defaultCommittedAmountAUD": 0,
+      "closingDate": "2027-01-29T17:00:00+10:00",
+      "suggestedInstruments": [
+        "beneficiary participation agreement",
+        "eligibility evidence",
+        "security scope and quotes",
+        "grant agreement",
+        "installation acceptance",
+        "milestone and acquittal evidence"
+      ]
+    }
+  ]
+}

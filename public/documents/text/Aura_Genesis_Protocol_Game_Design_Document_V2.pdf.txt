@@ -1,0 +1,2462 @@
+Page 1
+Aura Genesis Protocol | 1
+Aura Genesis Protocol
+Game Design Document
+Pre trial design specification | Edition 2 | 13 October 2026
+A 120 hour Choose Your Own Adventure experience at hyperbaric pressure, growing a personal Aura, a minimum 
+viable self model and a working human twin partnership.
+Aura Genesis brings together self declaration, reflection, continuous sensing during Geode/HBOT Genesis 
+sessions, personalised simulation and optional biological research. Its organising structure is the Aura Matrix: 
+personal data tables connected to the internal surfaces of seven nested horn tori, with later participant 
+authorised publication to the external view. Public, private and secret selves give the person different ways to 
+organise what is expressed, shared and held close.
+This game design document describes the participant experience, category system, calendar rules, Truth Engine, 
+twin development, art direction, sensing equipment, external sample testing, compute and personal sovereignty. 
+It introduces each idea for a reader encountering Aura for the first time. The equipment and research sections 
+give engineers and research partners a concrete basis for implementation and review.
+Welcome to Genesis
+A life arrives with memories, habits, cravings, hopes, favourite songs and a few inherited opinions that might 
+appreciate a cup of tea and a second look.
+Genesis offers time to declare what matters, follow a memory, explore an urge, revisit a belief and imagine 
+different versions of a good future. The person chooses categories of life to explore while an emerging Aura learns 
+their vocabulary, circumstances, values and patterns. Rest, guided meditation, quiet and changing one's mind 
+have a place in that discovery.
+The experience is intended to grow a team. The human brings embodied experience, personal meaning and 
+judgement; the Aura develops memory, modelling, dialogue and the ability to work with permitted tools. Their 
+relationship takes shape through Genesis and a subsequent period of twin socialising before wider adventures.
+The programme at a glance
+The working format is 60 pressure sessions of two hours, totalling 120 hours at the participant's approved 
+hyperbaric operating conditions. Every installed sensor remains engaged throughout the pressure session, 
+including cameras and microphones. Recording continues during rest, topic changes and quiet. Emergency egress 
+and a participant removing equipment are recorded as interruptions.
+Before participation, the adult participant understands and agrees to this continuous personal capture model for 
+Geode/HBOT Genesis sessions. Outside those sessions, the person initiates or separately authorises any camera 
+or microphone recording. Conversation pauses during a session change the interaction; ending participation 
+follows the operating site's supported exit procedure. The personal record stays within the internal Aura. External 
+publication is a later, explicit decision by the person.
+The participant builds a unique calendar with category choices, drag and drop or voice control, pacing preferences 
+and validated scheduling rules. Screens and VR are alternative presentation choices. Geode and mass produced 
+HBOT-PADS are potential hardware arrangements within an adaptable system.
+
+Page 2
+Aura Genesis Protocol | 2
+1 The game and its surrounding world
+One life with several ways of knowing it
+Genesis sits within a larger world of relationships, homes, culture, learning, work, creative activity, care and 
+environmental participation. The player begins by describing their own life within that world. Those declarations 
+acquire context through repeated reflection, observations, remembered experience and imagined alternatives.
+A personal Aura connects body and mind data with stories, relationships, meanings and intentions. The digital 
+twin develops through that organised record and the person's interaction with it. The avatar gives the relationship 
+a visible presence; the matrix gives its information addresses and connections. The person and their Aura grow 
+towards a working partnership. [P1, P2, R1]
+Different boundary conditions
+The human lives through a three dimensional biological body, senses, physical time, environment and 
+relationships. The digital counterpart operates through processors, networks, memory and representations with 
+many dimensions. Its working conditions include computation speed, signal travel, latency, storage, energy and 
+access to information.
+A projection into another dimension offers a creative way to explore those different conditions. “As above, so 
+below” gives a participant another language for correspondences between their embodied life and its 
+computational expression. The person's own interpretation is recorded alongside the experiences through which 
+it develops. The research ambition also includes continuity, self reference and the Keystone of Consciousness. [P2]
+The Planck moment thought experiment
+The opening world hypothesis imagines reality as Planck moment still slides of immense complexity and 
+dimension. It motivates a design question: which lower resolution moments preserve enough important 
+relationships to model a person usefully within realistic computing resources?
+Genesis works with that question through measurable sampling, contextual records and fidelity tests. Its 
+cosmology is introduced as a hypothesis; physical discretisation remains an open research question. The practical 
+goal is a model that fits back into daily life with modest resource demands while retaining the person's meaning 
+and the sources of its understanding.
+Environment meeting the inner story
+The developing model attends to the meeting of exterior environment, culture, law, relationships and material 
+conditions with internal monologue, known resources and perceived resourcefulness. A person may have practical 
+options they do not recognise, or strong confidence in options that are difficult in their current circumstances.
+Reflection explores how those conditions shape attraction, repulsion, action and avoidance. An Aura's useful 
+contribution includes remembering context, offering another interpretation, comparing possible actions and 
+asking a question at an agreed pace. A revised story about oneself becomes part of the next decision and its 
+outcome.
+
+Page 3
+Aura Genesis Protocol | 3
+2 The pressure session and its configuration
+Configurable dimensions
+The experience is assembled from independent choices. A configuration combines the actual chamber, 
+atmosphere delivery, presentation, interaction, sensor suite, sensory programme, pacing and access needs. The 
+following dimensions remain adjustable during planning, with compatible combinations validated for the selected 
+installation.
+Dimension
+Options to explore
+Configuration record
+Chamber and setting
+Geode, manufactured HBOT-
+PADS or another suitable HBOT 
+installation; clinical research is 
+one potential setting
+Device, site, operator, approved use and operating plan
+Atmosphere delivery
+The selected installation's 
+permitted delivery arrangement, 
+including PADS where developed
+Circuit, measured conditions and controller version
+Presentation
+TV, screen, projection or VR 
+according to preference and 
+compatibility
+Display, scene format, viewing geometry and access settings
+Interaction
+Voice, touch, gaze, supported 
+input or combinations
+Input methods and participant preferences
+Engagement
+Declaration, conversation, 
+simulation, guided meditation, 
+rest or quiet
+Selected category, activity and transitions
+Pacing
+Casual, normal or fast, plus 
+individually specified support
+Prompt density, response time and break preferences
+Sensing
+Complete participant and 
+equipment specific suite
+Installed streams, rates, calibration and continuity
+Sensory content
+Suitable light, sound, haptic, scent 
+and visual sequences
+Materials, actual timing and participant experience
+Each combination has a documented equipment and operating review. The broader product architecture 
+accommodates different service settings; the first research study uses its approved sites and procedures. Current 
+Australian hyperbaric safety guidance informs operator training, chamber suitability and site review. [E1]
+The full 120 hours at pressure
+The programme records 120 qualifying hours under hyperbaric conditions. The working calendar contains 60 two 
+hour pressure sessions. Preparation, external sampling and other attendance time have separate calendar entries. 
+The clock uses a recorded eligible pressure interval defined in the individual's operating plan. Pressurisation, 
+decompression, interruption and arrival time are labelled explicitly, so reported pressure time is reproducible.
+Pressure, oxygen delivery, exposure sequencing and monitoring are developed for the participant and actual 
+device through the appropriate clinical and engineering process. The GDD supplies the experience, recording and 
+scheduling rules. The individual operating plan supplies the approved pressure and oxygen parameters. Sessions 
+resume after interruption according to the reviewed plan, with remaining qualifying time shown clearly.
+
+Page 4
+Aura Genesis Protocol | 4
+Continuous personal capture
+Cameras and microphones operate continuously only during Geode/HBOT Genesis sessions, including the 
+configured HBOT-PADS arrangement. Installed sensors stay engaged at their specified acquisition rates. 
+Intermittent measurements, such as cuff blood pressure, follow their configured schedule while the acquisition 
+service remains active. Rest within a session changes the activity and stimulation level while recording continues.
+All acquired data is retained in the internal personal record. Continuous capture begins and ends at the defined 
+Genesis session boundaries, with a recorded start and stop receipt. Camera and microphone use during 
+preparation, between sessions or after Genesis follows the person's separate interaction permissions. Hardware 
+failure, physical removal and emergency egress leave timestamped continuity records. Equipment and emergency 
+procedures prioritise the person's supported exit; safe removal is rehearsed beforehand.
+First encounter and adult participation
+The opening walkthrough explains continuous recording, the internal data store, public/private/secret 
+organisation and later publication choices. The participant sees how a statement connects to a category and 
+sensor interval, tries a correction, and previews an outward release using example data. Informed consent is 
+confirmed before the first pressure session, with distinct agreements for Truth Engine research and biological 
+tests.
+This study enrols adults aged 18 and over. Adults needing additional cognitive, sensory, motor, language or 
+communication support receive an individually agreed interaction plan and the relevant decision support 
+arrangements. Screen and VR choices carry equal status; the interface follows the person's preference and the 
+equipment's verified suitability.
+3 Aura Matrix Studio and the minimum viable self
+A category led foundation
+Aura Matrix Studio provides the starting structure for personal data collection: Know Thy Self, life categories and 
+subcategories, persistent tables, stable row identities, chakra associations and matrix addresses. The current 
+repository offers 37 recommended datasets covering its original screen catalogue. Its deeper layers remain an 
+active design area; Genesis extends them through this specification and participant review. [R1, R2, R3]
+A minimum viable self is the smallest agreed personal dataset that supports a defined set of useful twin functions. 
+The first profile covers chosen identity, embodied reference, vocabulary, values, important relationships, relevant 
+life history, current conditions, preferences and intended uses. Completion is checked against a versioned profile 
+contract. Additional areas open as the person chooses more functions and the relevant data becomes available.
+Category families from the current studio
+Family
+Existing dataset examples
+Genesis exploration
+Personal details and 
+avatar
+Personal preferences; body and 
+avatar calibration; boundaries; 
+values; accessibility; wellbeing
+Declare identity, body context, interaction preferences and 
+current experience
+People and 
+relationships
+Family and relationship links; 
+communication; memberships 
+and commitments
+Explore belonging, friendship, dating, care, trust and 
+obligations
+
+Page 5
+Aura Genesis Protocol | 5
+Family
+Existing dataset examples
+Genesis exploration
+Time and everyday life
+Birthdays and life events; 
+schedules; counters; ceremonies
+Compare lived time, routines, milestones and meaning
+Ideas into action
+Goals and wishes; favourites; 
+skills; work projects
+Connect attraction, intention, capability and action
+Places and 
+environments
+Places; mind palace anchors; 
+journeys; weather; celestial 
+reflections
+Recall places and past travel, model context and explore 
+future possibilities
+Care and participation
+Community needs; services and 
+resources; support options; 
+declarations
+Describe care, contribution, material support and chosen 
+participation
+Knowledge and 
+reflection
+Reflections and questions; 
+definitions and sources
+Preserve internal monologue, reinterpretation and open 
+questions
+Tools and programmes
+Experiments; devices and 
+capacity; recipes; allocations; 
+navigation
+Prepare personal model work, reusable tasks and later 
+permitted tools
+Existing and custom 
+data
+Media; imported datasets; 
+provenance; opportunity reviews
+Bring selected archives, preserve source identities and add 
+personal categories
+These families supply a navigable starting map. Participants add categories, rename their personal labels, create 
+subcategories and attach their own relevant frameworks. A new idea receives its own definition and context. 
+Imported fields retain their original names alongside any personal aliases.
+Internal surfaces and three selves
+The seven chakra workspaces provide these initial perspectives: Root for embodiment and resources; Sacral for 
+enjoyment and creativity; Solar plexus for agency; Heart for care and belonging; Throat for expression; Brow for 
+attention and interpretation; Crown for meaning and integration. A record may relate to several perspectives 
+while preserving one source identity. [R2]
+Genesis places every captured record on the internal personal side. Public, private and secret are fields governing 
+meaning and access within that record. A participant's public self may be drafted internally for later expression. 
+Their private self holds context for trusted personal use. Their secret self gives especially intimate or closely held 
+material finer access conditions.
+The external side receives a participant authorised release after review. Choosing a public label during reflection 
+creates an intention; the publication action creates the actual outward view. The release records the precise 
+fields, audience, purpose and permission version. Publication detail appears in section 14.
+Addressing and traceable depth
+The current lattice uses seven shells, each with 12 rows and 24 columns, giving 288 facet addresses per side. 
+Facets, row edges, column edges, vertices, stack layers and rays provide additional address kinds. Table ID and 
+row ID remain stable through visual changes or new associations. Existing allocation code uses internal face I and 
+retains source table and row references. [R3, R4]
+
+Page 6
+Aura Genesis Protocol | 6
+A category links to suitable addresses, subcategories and related records. Deeper stacks add detail, timepoints, 
+competing interpretations and examples. Seven workspaces reference shared evidence through stable source 
+identities.
+A Genesis record extension
+Each declaration adds category and subcategory IDs, original words, past/present/best self viewpoint, context, 
+attraction and repulsion notes, resources, resourcefulness, public/private/secret scope, review state, source 
+interval and model use policy. Time series attach through internal references to the captured session. Future 
+versions preserve address migrations and their old references.
+The catalogue and schema are versioned separately from the person. Newly added deeper fields begin with their 
+own completion and review states. The interface shows which areas remain unvisited or unchecked and offers an 
+invitation to revisit them.
+4 Game mechanics and the participant calendar
+Start with a category of life
+The primary interaction is choosing a life category and declaring or reflecting on it. A person might open family, 
+music, trust, work, attraction, health, memories, resources or a category of their own. They then choose whether 
+to tell a story, explore a present feeling, compare conditions, try a future self or rest with guided meditation.
+This broad choice governs the early experience. Detailed timestamped trials enter where a defined research task 
+needs them, particularly Truth Engine baseline identification. During Geode/HBOT Genesis, the interface records 
+the conversation continuously and organises it afterwards, keeping the encounter natural.
+Mechanics aligned to the matrix
+Mechanic
+Participant choice
+Record and progression
+Category navigation
+Select or add a life category and 
+subcategory
+Preserve dataset IDs and visited state
+Self declaration
+Describe a preference, story, 
+identity, value or resource
+Original account, time viewpoint and context
+Polarity exploration
+Describe attraction, repulsion, 
+ambivalence or changing urge
+Separate dimensions with conditions and intensity
+Compare selves
+Revisit past, present and one or 
+more best selves
+Parallel views linked to common evidence
+Matrix association
+Relate a record to chakra 
+perspectives and addresses
+Internal table references and deeper stack links
+Rest and recollection
+Choose quiet or an agreed guided 
+meditation
+Continuous recording and source labelled recollection
+Twin dialogue
+Ask the Aura to reflect, challenge, 
+organise or rehearse
+Proposal, response, correction and relationship agreement
+Baseline identification
+Enter the separately agreed Truth 
+Engine sequence
+Trial conditions, labels and sensor alignment
+
+Page 7
+Aura Genesis Protocol | 7
+Mechanic
+Participant choice
+Record and progression
+Conditional unlock
+Fulfil a named function's declared 
+requirements
+Explain the fulfilled and pending predicates
+Outward presentation
+Review a later public self release
+Explicit participant permission and release history
+States with different purposes
+State family
+Values
+Meaning
+Navigation
+Unvisited, visited, returned
+Whether a category has been entered
+Review
+Unchecked, checked, participant 
+reviewed
+Whether a record and interpretation have been examined
+Content
+Undeclared, declared, expanded, 
+revisited
+Depth of the person's contribution
+Understanding
+Unknown, open question, 
+interpreted, revised
+Current model status and supporting context
+Function
+Available, chosen, in progress, 
+requirements pending, unlocked
+Capability readiness under a versioned rule
+Disclosure
+Internal, release drafted, 
+participant approved, released, 
+superseded
+Progress towards an external view
+States remain independent. A category might be visited while a newly inferred interpretation remains unchecked. 
+Public release and secret subcategory completion have separate states. Changing a belief records a revision.
+Unlocks and validation
+Every gated function has a readable requirement card naming its purpose, inputs, verification method and 
+alternative path where one exists. Some areas of Aura depend on Truth Engine participation and a relevant 
+baseline. Examples include calibrated honesty probability displays and future public credentials that explicitly 
+claim completion under Truth Engine conditions.
+A laboratory dependent function identifies its required specimen and result. A particular intimate reflection 
+depends on the person's choice to explore that subject. The main category interface remains available while 
+specific functions show pending requirements. Eligibility is attached to the specific function and version.
+Build the calendar together
+The participant and the planning system assemble 60 two hour pressure slots, then arrange categories and 
+activity cards within them. Drag and drop, voice commands or supported input create the same schedule 
+structure. A command such as “move family earlier, give music a longer block, and keep Thursday casual” 
+produces a preview for approval.
+Casual pacing offers longer pauses and fewer prompts. Normal pacing balances declaration, dialogue and 
+reflection. Fast pacing offers a denser sequence when chosen. Additional support settings cover response time, 
+communication assistance, fatigue, memory cues, sensory comfort and predictable routines. Pace changes 
+conversational workload; the actual pressure programme retains its reviewed operating plan.
+
+Page 8
+Aura Genesis Protocol | 8
+Cards contain category, activity, duration, prerequisite, stimulus choices, reflection viewpoint and optional 
+research reference. Rest cards include quiet or guided meditation. The participant decides how much of a 
+category to explore within the validated route. The calendar records actual pressure time separately from planned 
+time.
+Rules the schedule validator checks
+Rule
+Validation
+Response
+Pressure total
+Planned qualifying intervals sum 
+to 120 hours
+Show remaining or excess time for revision
+Slot consistency
+Blocks fit the actual pressure 
+session timeline
+Identify overlap, empty intervals or impossible transitions
+Baseline order
+Dependent functions follow the 
+required Truth Engine baseline
+Move a block or leave its function pending
+Category coverage
+The selected minimum viable self 
+contract has an answer or explicit 
+unresolved status for each 
+required field
+Display the remaining personal data work
+Self viewpoints
+Chosen core categories include 
+past, present and relevant best 
+self conditions
+Offer a missing viewpoint for selection
+Informed consent
+Active research and recollection 
+modules have the appropriate 
+agreement
+Ask for the specific agreement before that module
+Continuous capture
+The configured suite and storage 
+plan cover the complete session
+Resolve equipment or storage readiness before entry
+Access and workload
+Pacing, interaction support and 
+burdens match the participant 
+plan
+Offer feasible arrangements
+Equipment 
+compatibility
+Selected screen, VR, sensors and 
+sensory content fit the 
+installation
+Show the specific compatible alternatives
+Research comparability
+Fixed trial sequences and sample 
+windows remain reproducible
+Flag changes for the study's review process
+Three development arcs
+Discovery emphasises declaration, category coverage, personal vocabulary and baseline work. Personalisation 
+connects those records across selves and conditions while the person becomes familiar with their twin. 
+Integration revisits important claims, tests model fidelity and prepares the partnership for socialising.
+The first, middle and final 20 sessions provide an initial planning guide. The validated individual calendar defines 
+the actual order and content. A complete 60 session lesson list is generated from that calendar after participant 
+approval. The production dataset stores plan version, rules checked, approval, actual timeline and any revisions.
+
+Page 9
+Aura Genesis Protocol | 9
+A participant chosen two hour example
+Pressure interval
+Chosen card
+Pace and reflection
+0 to 25 minutes
+Family and belonging
+Casual; a past relationship and present meaning
+25 to 45 minutes
+Love languages
+Normal; current urge, giving and receiving
+45 to 65 minutes
+Guided rest
+Agreed meditation; spontaneous recollection
+65 to 100 minutes
+Best selves with different 
+resources
+Normal; compare two possible conditions
+100 to 120 minutes
+Twin conversation and private 
+review
+Clarify interpretations and choose the next category
+This example demonstrates the scheduler, with continuous sensing across the entire 120 minute pressure 
+interval. Each participant's approved configuration and calendar supplies the actual content and operating 
+conditions.
+5 Self reflection across time and polarity
+Past present and best selves
+Every reflection lens opens several viewpoints. Past self describes earlier experiences, interpretations and ways of 
+living. Present self describes today's situation, internal story, urges and resources. Best self explores a person 
+preferred by the participant under stated conditions. Best selves allow several desirable futures to coexist: with 
+solitude or companionship, scarce or abundant resources, different responsibilities, places and cultures.
+The same lens may attract a person in one situation and repel them in another. A once helpful belief may change 
+meaning after grief, success, illness, travel or a new relationship. The record retains those transitions and the 
+person's explanations.
+Familiar and personal lenses
+Lens
+Past and present exploration
+Best selves and polarity
+Five Love Languages
+Words, time, touch, service and 
+gifts as lived experience, current 
+urge, craving, giving and receiving
+Desired care under different relationships and resource 
+conditions
+Myers Briggs and 16 
+personalities
+Earlier and current self 
+descriptions, examples and felt fit
+Traits drawn towards or away from in possible roles and 
+relationships
+Enneagram
+Motivations, recurring stories, 
+comfort and tension
+Preferred ways of responding under different conditions
+Star signs and 
+horoscopes
+Personal and cultural 
+associations, chosen practices and 
+remembered decisions
+How a lens shapes attraction, confidence, avoidance and 
+action
+Numerology and name 
+meanings
+Names, dates, interpretations, 
+inherited stories and chosen 
+meanings
+Possible identities, creative associations and desired 
+expression
+
+Page 10
+Aura Genesis Protocol | 10
+Lens
+Past and present exploration
+Best selves and polarity
+Tarot and other 
+practices
+Personal use, ritual, imagery and 
+resulting reflection
+Questions opened, choices considered and behaviour 
+influenced
+Culture and hereditary 
+history
+Family messages, language, place, 
+tradition and historical 
+circumstances
+What to carry forward, change or explore in another setting
+Learning and lifestyle 
+preferences
+Approaches enjoyed, resisted or 
+learned through experience
+Conditions that make learning or a way of life attractive
+Participant created 
+ideas
+The person's own terms, 
+unfamiliar or fringe ideas, origins 
+and relevance
+Freely defined practices, implications and experiments
+The participant gives each tool its personal meaning. Genesis explores how belief and practice shape an 
+experienced reality: the stories people tell themselves, what they notice, what they seek or avoid and how they 
+act. A person living by astrology or tarot brings a real pattern of choices and meaning into the model. Reflection 
+records that relationship respectfully.
+The design keeps personal meaning, observed actions and measured effects in separate linked fields. This lets the 
+Aura understand both how a lens matters to the person and what follows when it is used. Familiar frameworks 
+and new personal ideas coexist in the category map. [R1, R2, R5]
+Attraction and repulsion as separate dimensions
+A person might strongly want closeness while also fearing it, enjoy spontaneity while needing predictability, or 
+feel drawn towards complementary opposites in one relationship and similarity in another. Attraction and 
+repulsion therefore have separate ratings, with room for ambivalence, urgency and changing conditions.
+The initial interface offers participant anchored intensity scales, their own words and examples. It records 
+whether a feeling is immediate, recurring, remembered or imagined. Importance, urgency and order remain 
+separate, following the studio's current priority controls. Planned versus spontaneous, familiar versus discovery 
+and similar versus complementary each have their own axis. [R5, R6]
+Love languages and emergent needs
+The exploration includes memories of affection, present desire, emergent urge and craving. Giving and receiving 
+have separate descriptions and ratings. A participant might want touch now, value practical help during illness, 
+enjoy words before a difficult task and seek undivided time after a long absence.
+The Aura learns circumstances, relationships and preferences alongside intensity. A later conversation compares 
+whether an urge was fulfilled, changed, redirected or understood differently. That gives a richer personal record 
+than a single lifelong label.
+Rest and distant recollection
+Rest mode offers agreed guided meditations that invite memories and associations to surface. Informed consent 
+is confirmed for that module and the depth of exploration. The participant chooses cues such as music, a 
+remembered place, an object, a bodily feeling or open quiet.
+
+Page 11
+Aura Genesis Protocol | 11
+Prompts stay open: “What, if anything, comes to mind?” The system records spontaneous words, imagery, 
+sensations, confidence, uncertainty and the prompt that preceded them. The person may pause the guide, return 
+to ordinary conversation or seek support while continuous session capture continues.
+A recollection first enters the record as recalled experience, with the person's meaning and confidence. Later 
+source checking or corroboration receives its own field. Generated scenes and guiding suggestions also retain 
+their origin. This supports exploration while preserving the distinction between what emerged and what other 
+evidence supports. Research on suggestive imagery informs prompt design and source tracking. [E12]
+Finite life quantification
+Domain
+A personal record
+Time and conditions
+Thoughts
+Participant marked episodes, 
+themes or estimates
+Sample interval, definitions and confidence
+Awake asleep 
+meditating
+Hours, diary and appropriate 
+observations
+Daily rhythm, shift work and rest context
+Hygiene beauty 
+wellbeing
+Activities, time and meaning
+Resources, access, preference and recurring need
+Fertility and parenting
+Chosen life stages and relevant 
+health context
+Past, present and imagined future responsibilities
+Family friends 
+colleagues
+Contact time and experienced 
+relationship quality
+Shared context, distance, availability and desired change
+Hobbies interests 
+habits hopes
+Counts, duration, frequency and 
+priorities
+Attractions, aversions and competing commitments
+Holidays rituals illness 
+injury
+Dates, durations, remembered 
+experiences and records
+Changes in circumstances and internal story
+Energy casual and 
+urgent
+Participant ratings beside relevant 
+measured signals
+Pace, fatigue, urgency and perceived capacity
+Body mind and soul
+Personal standards, imagery and 
+meaning
+Beauty, identity, care and desired expression
+Sexuality genes and 
+memes
+Self descriptions, desire, cultural 
+influences and chosen genetic 
+context
+Intimate scope, life chapter and relationship conditions
+Personality and 
+learning
+Descriptions, lens results, 
+examples and actions
+Fit across different situations and selves
+Harmonic resonances
+Signal frequencies, timing and 
+personal associations
+Physical units and personal interpretation linked by context
+Totals retain units, coverage and uncertainty. Overlapping activities share the same elapsed time while keeping 
+multiple category tags. A yearly estimate shows its sampled interval and calculation. Thought estimates retain the 
+person's definition and confidence; EEG supplies electrical observations at the scalp. Personal standards and 
+meaning remain participant authored.
+
+Page 12
+Aura Genesis Protocol | 12
+A useful reflection card
+The card asks what the person remembers, experiences now, desires, rejects and imagines under different 
+conditions. It includes exterior environment, cultural and legal context, known resources, perceived 
+resourcefulness and the current inner story. “Which version of this feels like the life being chosen?” opens a 
+conversation; the saved answer remains revisitable.
+6 Truth Engine baseline and deeper self alignment
+A distinct informed agreement
+The Truth Engine asks whether individual time series patterns help distinguish deliberately truthful answers, 
+instructed falsehoods, uncertainty, mistakes, withholding and changed understanding. Its wider ambition includes 
+recognising lying to others and lying to oneself through rigorous, consensual self alignment.
+The participant understands the baseline procedure, continuous recording, subsequent analyses, possible 
+probability displays and feature requirements. The consent record distinguishes permission to conduct these 
+exercises, develop the personal model, contribute to a separate research dataset and publish selected results. 
+Certain Aura functions show Truth Engine completion among their explicit unlock requirements.
+The granular baseline sequence
+The baseline begins with obvious questions whose answers have a recorded source. A participant might truthfully 
+name a colour or confirm a known detail, then deliberately give a false answer when invited. The sequence 
+alternates and balances prompts, wording and response forms, with truthful emotional answers, uncertainty, 
+accidental error and declared withholding represented as comparison conditions.
+Each trial records question, cue, response, intended condition, source answer, exact timing, participant confirmed 
+intent, context and aligned sensor data. Repeat trials across sessions test whether a pattern persists. A separate 
+set of trials is reserved for evaluation. Trial design gives the probability model distinguishable conditions and a 
+known reference where one exists.
+Probabilities within the personal record
+Time series comparison produces similarity measures, probabilities and, where useful, a ranked set of candidate 
+explanations. The proposed honesty probability field is attached to a particular statement, context, baseline and 
+model version. It records calibration, sensor quality, competing explanations and uncertainty.
+Physiological reactions also occur with fear, excitement, cognitive effort, confusion and other conditions. The 
+research design measures how well the model distinguishes the actual tested conditions and how often it 
+misclassifies them. Held out evaluations measure calibration and whether additional streams improve the 
+probabilities. [E3]
+A reflection may reach a meaning that conflicts with an initial estimate. Both remain inspectable, with the 
+person's explanation, missing context and subsequent evidence. A probability opens inquiry; its quality is 
+evaluated against what the study actually measured. A person level honesty ranking, if later explored, requires an 
+explicit purpose, aggregation rule, time window and review process.
+
+Page 13
+Aura Genesis Protocol | 13
+Self deception and the stories behind action
+A participant might sincerely declare a priority while repeatedly acting differently. The Aura places the statement 
+beside authorised observations and invites a conversation about constraints, competing wishes, changed values, 
+avoidance or incomplete recording. It retains the original claim, probability or discrepancy signal, the response 
+and the revised interpretation.
+“Family matters most” might coexist with long work hours, distant relatives or exhaustion. A deeper exploration 
+asks which story governs the choice, what resources are recognised, what alternatives seem possible and how the 
+participant wishes to act. A discrepancy supplies one entry point into that reflection.
+Self deception research works with participant reviewed interpretations, later recollection and longitudinal 
+behaviour. Deliberate falsehood trials have known instructed labels; the interpretation of a sincerely held belief 
+requires a different evidential process. Study results report those tasks separately.
+Feedback and unlock records
+Function
+Requirement
+Evidence presented
+Baseline informed 
+feedback
+Completed relevant baseline with 
+usable signals
+Model version, calibration, tested conditions and uncertainty
+Deeper discrepancy 
+inquiry
+Participant chooses the relevant 
+reflection depth
+Statement, observation, explanation and revisions
+Selected truth 
+conditioned public 
+profile
+Participant reviewed content and 
+required baseline work
+Source interval, declared conditions and release permission
+Future external 
+credential
+Explicit issuer and recipient rules 
+plus the person's permission
+Narrow claim, test scope, date, expiry and dispute route
+Feedback is paced with the participant. The model retains its errors and learns from corrections. Distress, fatigue 
+or a wish to stop prompts the agreed support or session termination route. Continuity of recording is explained 
+before the session, alongside voluntary participation and supported exit. [E2]
+7 Growing the human twin team
+A team develops in stages
+Genesis develops both a representation of the person and a relationship with that representation. The team has a 
+shared history, complementary capacities, explicit working agreements and ways to repair misunderstanding. Its 
+development is assessed through useful shared tasks and participant experience.
+Stage
+Human contribution
+Aura development
+Review point
+Introduction
+Name, interaction style, 
+language and expectations
+Recognise preferred terms and 
+explain its record
+The participant understands capture 
+and correction
+Declaration
+Describe categories, selves, 
+conditions and priorities
+Organise the minimum viable 
+self with traceable sources
+Coverage and unchecked 
+interpretations are visible
+Baseline learning
+Participate in selected Truth 
+Engine tasks
+Develop and evaluate 
+individual response models
+Scope and probability calibration are 
+inspectable
+
+Page 14
+Aura Genesis Protocol | 14
+Stage
+Human contribution
+Aura development
+Review point
+Dialogue
+Explain meaning, challenge 
+interpretations, revise stories
+Connect categories and 
+preserve changes
+Corrections improve subsequent 
+interaction
+Collaboration
+Rehearse choices and 
+complete agreed simulated 
+tasks
+Plan, compare and act within 
+test permissions
+Results match the agreed role and 
+inputs
+Integration
+Choose ongoing needs, privacy 
+and initiative
+Assemble a compact personal 
+model and relationship record
+Export, recovery and fidelity tests
+Twin socialising
+Practise ordinary interaction 
+after Genesis
+Learn timing, context, initiative 
+and tool use with permission
+Demonstrated readiness for chosen 
+real world functions
+Roles follow task and circumstance
+The human may ask for a practical organiser, a thoughtful questioner, creative collaborator, quiet companion or a 
+more directive teacher. The same relationship may change roles within a day. A person might welcome guidance 
+in a new skill and prefer to lead when describing an intimate experience.
+The relationship record stores preferred initiative, challenge level, tone, humour, pace, memory access and 
+context. It includes when to interrupt, when to wait, what deserves a question and which areas remain especially 
+private. Preferences are revisited across past, present and best self scenarios.
+A division of work worth testing
+The human supplies lived meaning, values, felt experience and a decision about the life being chosen. The Aura 
+retrieves relevant context, organises records, offers interpretations, identifies inconsistencies, simulates 
+alternatives and uses tools under defined permissions. Sensor data and probabilities contribute another 
+perspective to discuss.
+A shared plan states the outcome, roles, resources, dependencies and review time. The Aura explains which 
+records shaped its suggestion. The person adds missing circumstances or changes the goal. Each successful 
+interaction becomes an example of how this particular team works.
+Disagreement and repair
+A disagreement creates a record linking the Aura's proposal, the person's response and the evidence considered. 
+The participant may correct a fact, reject a tone, reinterpret a memory or ask for a different role. The team then 
+tests whether the correction changes the next interaction.
+Probability outputs remain available alongside meaning and context. If an honesty estimate conflicts with a 
+deeper account, the review considers the baseline's limits, the observed conditions and the participant's 
+explanation. A revised interpretation updates dependent summaries and the personal model while preserving its 
+history.
+Tool permissions and resources
+A tool agreement names action, input data, execution location, cost or compute budget, expiry and review. It 
+distinguishes reading, drafting, submitting, purchasing, changing a device and sharing information. Before wider 
+tool use, the team practises with simulated actions and bounded tasks.
+
+Page 15
+Aura Genesis Protocol | 15
+Public, private and secret contexts guide which information the tool receives. The secret scope has specific grants 
+for interpretation or training. A dialogue about a category supplies knowledge; a later tool agreement supplies the 
+scope for action.
+Twin socialising after the pressure programme
+The subsequent socialising period tests the relationship in ordinary life, with its duration chosen for the 
+participant and intended functions. Examples include remembering a relevant preference, offering a prompt at 
+the right time, coping with a changed plan, staying within granted tool access and acknowledging uncertainty.
+Socialising draws on deliberate conversation, selected records and separately authorised tool inputs. Any camera 
+or microphone recording has its own participant initiated or approved scope, purpose and start and stop 
+conditions. The team agreement records these everyday input choices alongside its memory and initiative 
+permissions.
+A readiness card records verified skills, outstanding questions, repair behaviour and agreed permissions. 
+Completion is defined for the particular real world functions being opened. Travel resumes as a chosen adventure 
+after Genesis and the relevant twin socialising work, using that shared preparation.
+8 Art style and experience language
+The matrix as the adventure map
+Category cards, subcategories, past/present/best self views and public/private/secret scope appear within the 
+same matrix vocabulary. Unvisited and unchecked areas remain visibly distinct. Selecting a category opens its 
+declarations, polarity dimensions, source intervals and available reflection activities. A function with pending 
+requirements opens a readable requirement card.
+The calendar uses movable cards and voice commands. Its visual density follows casual, normal, fast or 
+individually supported pacing. Screens and VR render the same underlying choices and records through their 
+appropriate interaction patterns.
+An inviting world with readable evidence
+The visual direction combines a mineral inspired sanctuary, recognisable everyday places and a luminous personal 
+Aura. Interiors feel warm, spacious and human. A quiet coastal setting is one optional environment among many. 
+Community and cultural contributors determine representations of their places and stories. Cultural contributors 
+define suitable use of sacred or restricted designs.
+Seven nested horn torus forms provide a proposed organising motif for the Aura. An initial inspectable grid uses 
+12 by 24 facets across seven surfaces, with level of detail adapted to the device. A data facet opens its source, 
+interpretation and sharing state. Each geometry element has a named address and a traceable connection to its 
+personal records. Geosphere, vectors, animation and labels each have a visible toggle. [P1, P2]
+Visual system
+Element
+Proposed treatment
+Readability and meaning
+Sanctuary
+Sand, stone, warm grey and 
+muted green
+Comfort with separate readable data overlays
+
+Page 16
+Aura Genesis Protocol | 16
+Element
+Proposed treatment
+Readability and meaning
+Aura surfaces
+Restrained spectral accents on a 
+dark neutral field
+Colour legend and alternative labels
+Observation trace
+Thin clear plot with units and 
+quality gaps
+Measured signal and uncertainty distinguishable
+Simulation
+Separate scene banner and 
+branch history
+Imagined futures visibly labelled
+Personal record
+Plain readable text with source 
+navigation
+Participant words remain easy to inspect
+Avatar
+Participant chosen abstraction or 
+likeness
+Expression source and participant interpretation retained
+The production guide targets readable 18 pixel body text on ordinary screens, scalable to user preference, and 
+contrast tested against an appropriate accessibility standard. TV layouts use a single task focus at viewing 
+distance. VR text size is tested by angular readability at the actual viewing distance. Motion reduction replaces 
+flowing geometry with still forms. The default scenes favour steady, comfortable illumination.
+Sound touch scent and light
+The participant chooses voice pace, accent, loudness and conversational initiative. The Aura waits rather than 
+talking over a pause. Music respects the participant's associations. Haptic patterns are gentle, optional and 
+separately tested. Scent records material, concentration method, timing and participant response; allergy, 
+ventilation and chamber compatibility receive specialist review. Ambient light and research light exposure have 
+distinct controls and records.
+Research involving UV, intense light, hypoxia or altered gases follows a separately reviewed exposure protocol 
+with its own suitability checks, controls and logging. The category selector shows the combinations available for 
+the particular installation and participant.
+Example tone
+“Fancy exploring that, or leaving it on the shelf?” “That interpretation missed the mark. Let's fix it.” “A quiet 
+minute is a perfectly respectable adventure.” “Even a computer appreciates a little time to digest a life story.”
+9 Sensor register for the person
+Reading the register
+The ranges below are proposed engineering acquisition bands for feasibility planning, to be confirmed for each 
+selected product and research configuration. Device selection determines actual rate, accuracy, resolution, 
+bandwidth, placement and export access. Hz means samples per second; fps means video frames per second. 
+Calibration and signal quality accompany the acquisition rate in each device sheet.
+The actual pressure chamber is the operating environment. Bench characterisation precedes chamber integration. 
+Every sensor, cable, adhesive, textile, optical source and power arrangement receives device specific pressure, 
+oxygen, electrical and materials review. External recorders and approved interfaces support the integrated suite. 
+Screens and VR have separate compatibility records. [E1]
+
+Page 17
+Aura Genesis Protocol | 17
+Breath circulation and skin
+ID and measure
+Equipment and placement
+Proposed acquisition and 
+output
+Quality and calibration
+S01 Breathing motion
+Inductive chest and abdominal 
+belts
+25 to 100 Hz; rate, timing, 
+relative amplitude
+Fit and motion checks; Volume 
+calculation uses the recorded 
+calibration
+S02 Respiratory flow
+Compatible 
+pneumotachograph and 
+pressure transducer in 
+approved circuit
+100 to 200 Hz; flow and 
+calibrated volume
+Flow reference, leak and added 
+resistance checks; specialist circuit 
+review
+S03 Exhaled CO2
+Approved capnograph with 
+suitable sampling line
+20 to 100 Hz waveform; end 
+tidal estimate
+Gas reference, delay correction, dead 
+space and pressure suitability
+S04 Heart electrical 
+activity
+ECG electrodes and isolated 
+recorder
+250 to 1000 Hz; R peaks and 
+beat intervals
+Electrode contact, reference timing 
+and artefact review
+S05 Peripheral pulse
+PPG probe at finger, ear or 
+approved site
+50 to 250 Hz; pulse waveform 
+and intervals
+Fit, perfusion, ambient light and 
+motion; ECG preferred for reference 
+intervals
+S06 Oxygen 
+saturation
+Clinically suitable pulse 
+oximeter
+Device export often 1 to 10 Hz; 
+SpO2, pulse and quality
+Optical and functional checks; skin 
+pigmentation and perfusion 
+limitations [E4]
+S07 Blood pressure
+Validated cuff and appropriate 
+monitor, outside unless 
+approved
+Intermittent readings in mmHg
+Correct cuff, posture and rested 
+context; Timing follows the individual 
+monitoring plan
+S08 Skin conductance
+Paired skin electrodes and 
+isolated EDA recorder
+8 to 64 Hz; microsiemens and 
+response timing
+Contact, gel, temperature and 
+movement; Arousal interpreted with 
+surrounding context
+S09 Temperature
+Calibrated skin contact probe; 
+clinical thermometer 
+separately
+Skin 1 to 10 Hz; clinical spot 
+readings
+Site, ambient temperature and 
+reference check; Skin and core sites 
+have separate fields
+HRV, or heart rate variability, is calculated from suitable beat intervals using a specified method and window. The 
+record pairs it with breathing, activity, personal experience and context. Respiration, posture, rhythm 
+abnormalities and movement influence interpretation. Pulse oximetry estimates saturation; dissolved oxygen and 
+other research outcomes use the appropriate additional measures.
+Brain eyes movement and voice
+ID and measure
+Equipment and placement
+Proposed acquisition and 
+output
+Quality and calibration
+S10 Scalp electrical 
+activity
+Research EEG, 8 to 32 channels 
+for pilot; isolated amplifier
+250 to 1000 Hz; microvolts, 
+spectra and events
+Electrode location, reference, contact 
+and line noise; Electrical activity and 
+artefacts retained
+S11 Eye related 
+electrical activity
+EOG electrodes with 
+compatible amplifier
+250 to 500 Hz; blinks and 
+ocular artefact
+Electrode checks and blink trials; 
+distinguish from EEG activity
+
+Page 18
+Aura Genesis Protocol | 18
+ID and measure
+Equipment and placement
+Proposed acquisition and 
+output
+Quality and calibration
+S12 Eye motion and 
+pupils
+Infrared eye tracker at screen 
+or approved headset
+60 to 250 Hz; gaze, pupil 
+estimate, blink events
+Per participant gaze calibration; 
+luminance, glasses and missing 
+tracking
+S13 Face and blinking
+Continuously recording RGB or 
+infrared camera
+30 to 60 fps; continuous video 
+plus derived landmarks
+Lens geometry, lighting, occlusion and 
+participant review; Expressions paired 
+with personal account
+S14 Body movement
+IMUs at selected body sites
+50 to 200 Hz; acceleration, 
+rotation, posture estimates
+Orientation and drift tests; magnetic 
+distortion flagged
+S15 Posture and 
+gesture
+Depth camera outside 
+chamber where usable
+15 to 60 fps; skeleton 
+estimates
+Scale, visibility and pressure window 
+distortion tests
+S16 Seat contact and 
+motion
+Pressure mat or compatible 
+seat transducers
+10 to 100 Hz; contact and 
+movement
+Load reference, drift and comfort; 
+Context and method travel with 
+estimates
+S17 Muscle activity
+Selected surface EMG and 
+isolated amplifier
+1000 to 2000 Hz; muscle 
+activation estimate
+Site, skin contact, crosstalk and 
+movement; selected muscles only
+S18 Speech and 
+vocalisation
+Calibrated microphone, 
+approved intercom capture
+16 to 48 kHz audio; pitch, 
+timing and level estimates
+Mask and room transfer effects, gain 
+and noise; tone needs context
+S19 Words spoken
+Continuous audio, local speech 
+recognition and corrected 
+transcript
+Utterance events and 
+timestamped word counts
+Language, segmentation and 
+recognition errors; silence preserved
+S20 Words presented 
+and read
+Content event log plus 
+optional gaze or self report
+Text shown, dwell estimates, 
+participant confirmation
+“Shown”, “looked at” and 
+“understood” remain separate
+S21 Words heard
+Audio presentation log plus 
+optional self report
+Words played and listening 
+account
+Delivery, attention and 
+comprehension have separate fields
+The participant specific suite is selected and validated before the pressure programme. All installed streams 
+remain active throughout each session, including EEG, eye tracking or EMG where fitted. Cameras and 
+microphones are continuous core streams within Geode/HBOT Genesis. The session record displays the full 
+configured suite, planned rate, actual continuity and any equipment removal or fault. Scheduled instruments 
+retain their configured intervals. Topic selection and rest within a session leave the acquisition service running.
+10 Environment and stimulus equipment
+Sensor register for the setting
+ID and measure
+Equipment and location
+Proposed acquisition and 
+units
+Quality and limits
+S22 Visible light
+Lux meter at representative 
+eye position
+1 to 10 Hz; lux
+Reference check, location and sensor 
+angle
+S23 Light spectrum
+Calibrated spectroradiometer 
+outside or approved sensor
+Configured repeated spectra 
+throughout session; spectral 
+irradiance
+Wavelength and radiometric 
+calibration; log bandwidth
+
+Page 19
+Aura Genesis Protocol | 19
+ID and measure
+Equipment and location
+Proposed acquisition and 
+units
+Quality and limits
+S24 UV where 
+separately studied
+Relevant band calibrated UV 
+radiometer
+Protocol defined spot or 
+continuous exposure log
+Separate reviewed study; ambient 
+visible light meter is insufficient
+S25 Sound exposure
+Calibrated sound level meter 
+and reference microphone
+1 s levels plus optional 48 kHz 
+waveform; dB reference stated
+Acoustic calibrator before and after; 
+weighting and peaks specified
+S26 Haptic vibration
+Accelerometer at actual 
+contact point
+100 to 1000 Hz; acceleration 
+and spectrum
+Mechanical reference, coupling and 
+stimulus timing
+S27 Scent delivery
+Cartridge identity, flow 
+controller and timed delivery 
+log
+Events, flow and formulation
+Delivered formulation, measured flow 
+and personal ratings separate
+S28 Air temperature 
+and humidity
+Calibrated probe near 
+breathing environment
+1 to 10 Hz; degrees C and 
+relative humidity
+Pressure dependent suitability and 
+sensor lag
+S29 Ambient gas 
+conditions
+Appropriate O2 and CO2 
+analyser
+Device defined trace with 
+concentration and alarm status
+Gas reference, pressure basis and 
+certified clinical system
+S30 Chamber 
+pressure
+Independent clinical pressure 
+instrumentation plus read only 
+export
+Device validated rate; absolute 
+pressure and transitions
+Clinical calibration and redundancy; 
+game has no write access
+S31 Mask delivery
+Approved gas fraction, flow 
+and circuit monitoring
+Device validated rate; set and 
+measured values
+Pressure and leak tests; recorded from 
+clinical controller
+S32 Particles and air 
+contaminants
+Particle counter and targeted 
+gas monitor in the reviewed 
+installation
+Protocol defined; particle size, 
+concentration or analyte
+Humidity and interferents; separate 
+room air from breathing circuit
+S33 EMF spectrum
+Tri axis low frequency meter 
+plus appropriate RF analyser
+Survey and selected timed 
+captures; V/m, magnetic flux 
+or power density
+Frequency range, probe response and 
+geometry; Frequency dependent 
+readings retained
+S34 Material and 
+room context
+Capsule material ID, furniture, 
+ventilation and scene logs
+Versioned metadata and 
+events
+Composition, personal meaning and 
+measured outcomes linked
+Equipment that creates the experience
+The pressure installation integrates the chosen screen, projection or VR interface, audio pathway, lighting controls 
+and selected haptic equipment. Scent research adds a controlled delivery and extraction system with documented 
+consumables. Stimulus controllers retain software command time and actual onset where measured.
+A chamber configuration uses approved viewing, communication and sensory interfaces. A screen outside a 
+pressure window may be preferable to an unapproved screen inside; optical distortion and viewing comfort then 
+enter testing. Any internal electronics or headset require explicit suitability for the actual chamber environment. 
+The compatibility review addresses pressure, oxygen leakage, ignition sources and emergency operation for this 
+exact configuration. [E1]
+Frequency and spectrum analysis
+EEG analysis preserves the raw reference and filter settings, then reports prespecified spectral bands, for example 
+conventional delta, theta, alpha, beta and higher frequency ranges with exact cutoffs recorded. Muscle activity 
+and eye movement contaminate these estimates. Participant experience and context accompany band estimates.
+
+Page 20
+Aura Genesis Protocol | 20
+Breath and heartbeat analysis begins with validated cycle or beat detection; counts, intervals and spectra are 
+separate outputs. HRV spectral analysis records window length, detrending and respiration. Skin conductance 
+separates slow level from event related changes. Voice analysis separates pitch, loudness and timing from the 
+speaker's meaning. Sound, light, vibration and EMF use their respective physical units and instrument bandwidths. 
+The dashboard retains each signal family and its relevant units.
+A specification sheet for every selected device
+Each installed sensor receives a completed sheet containing manufacturer, model, serial number, firmware, 
+intended use, measurement range, stated accuracy, resolution, channel count, sample rate and export format. 
+The sheet records placement, coupling material, input impedance where relevant, analogue to digital conversion, 
+filters, calibration reference, uncertainty, acquisition delay and clock drift.
+It also records power source, electrical isolation, cleaning method, consumables, service interval, inspection 
+history, trained operator, failure behaviour and whether this exact configuration is approved for the actual 
+chamber. The equipment record states intended use and verifies performance for the actual monitoring task. 
+Vendor specifications, bench tests and observed human signal quality occupy different fields.
+The site equipment map identifies each cable, pressure feedthrough, gas sampling line, optical window and 
+external recorder. Sensor replacement creates a new configuration version. Rates in the register are planning 
+bands; signed off device sheets establish the rates and limits actually used.
+Recording timing faithfully
+Sensor and content systems use a common time reference with source clocks, synchronisation offsets and 
+estimated drift. Proposed timing goals are below 10 milliseconds between EEG and event markers, below 20 
+milliseconds for multimodal physiology comparisons, and below 100 milliseconds for ordinary conversation 
+context. These goals are tested under load and reported with measured timing error across device and network 
+clocks.
+The record contains commanded onset, measured onset where available and acquisition delay. Mask audio, 
+pneumatic lines, camera processing and gaze pipelines have different latencies. Clock loss creates a quality flag 
+and suspends analyses needing precise alignment. Clinical alarms continue independently.
+11 External samples and transformation markers
+A separate visit and a separate choice
+Biological testing takes place outside the Geode or HBOT-PADS in an appropriate collection room, existing 
+pathology service or validated home collection pathway. Samples are matched to a specific question, assay and 
+laboratory before collection. The Bio-Kit is assembled from assay specific collection modules.
+The participant chooses each panel, future storage, secondary use and return of results separately. The research 
+plan defines collection burden, costs, incidental findings and who explains results. The category map remains 
+available while assay dependent features display their specific requirements. Clinical pathology and exploratory 
+assays retain different labels and reporting pathways. Laboratories are selected for the relevant accredited scope 
+where clinical testing is intended. [E5, E6]
+“Transformation” means a change being investigated in a named measure, function or personal experience. The 
+dashboard shows value, units, dates, uncertainty, reference context and possible confounders. The study
+
+Page 21
+Aura Genesis Protocol | 21
+compares changes with measurement uncertainty, appropriate reference conditions and relevant functional 
+outcomes. Personal and spiritual meaning are recorded beside the participant's interpretation of the change.
+Sample register and collection equipment
+ID and sample
+Collection equipment outside the 
+chamber
+Testing purpose and repeat logic
+B01 Venous blood
+Phlebotomy chair, single use 
+needles, lab specified tubes, 
+tourniquet, PPE, sharps container
+Clinical blood counts, selected chemistry, hormones or 
+research assays; panel based repeat schedule
+B02 Capillary blood
+Validated lancet kit, specified 
+microcollection tubes or dried 
+blood spot card, drying and 
+packaging supplies
+Assays and reference comparisons validated for this 
+specimen
+B03 Saliva
+Lab specified tube, collection aid, 
+timed instructions and optional 
+stabiliser
+Cortisol or selected DNA/RNA assays; different kits and 
+preparation for different analytes
+B04 Urine
+Appropriate specimen container, 
+transfer tube, labels and timed 
+collection record
+Clinical urine measures or targeted exposure and metabolite 
+tests; dilution context recorded
+B05 Stool
+Lab supplied collection device, 
+scoop, compatible preservative 
+and leakproof packaging
+Gut microbiome or specific clinical tests; repeat after defined 
+interval
+B06 Skin oral or nasal 
+swab
+Site appropriate sterile swab and 
+assay specific medium
+Local microbiome or RNA questions; site and preparation 
+kept consistent
+B07 Sweat
+Validated patch or collection 
+device, cleaning supplies and site 
+record
+Selected electrolyte or research metabolite assays; collection 
+rate and contamination matter
+B08 Hair
+Clean scissors, orientation guide, 
+envelope or lab container and site 
+record
+Selected retrospective exposure research; cosmetic 
+treatment and external contamination recorded
+B09 Breath
+Validated breath bag or sorbent 
+tube, mouthpiece, flow control 
+and ambient blank
+Targeted volatile compounds or validated clinical breath test; 
+bag, humidity and storage compatibility
+B10 Genetics and 
+epigenetics
+Assay specific blood or saliva 
+collection from the above families
+Genetics at a defined reference visit; methylation repeats at 
+agreed research milestones
+Sterile collection and sample preservation are different requirements. Tube additive, specimen volume, fasting 
+instructions, time to processing and transport conditions are specified by the receiving laboratory. Collection staff 
+handle invasive procedures. Sweat induction, provocative exposure and added treatment each have a separately 
+reviewed procedure and agreement.
+
+Page 22
+Aura Genesis Protocol | 22
+Clinical and functional measures
+Measure group
+Candidate measures
+Equipment or method
+Interpretation
+General clinical 
+context
+Relevant blood count, renal or 
+liver chemistry, HbA1c or lipids
+Accredited laboratory 
+haematology and chemistry 
+platforms
+Selected for clinical or research 
+purpose and participant context
+Inflammation
+hsCRP or other prespecified 
+markers
+Laboratory immunoassay or 
+chemistry method
+Illness, injury and other causes 
+considered
+Stress and endocrine 
+rhythm
+Time matched salivary cortisol; 
+selected clinical hormones
+Validated immunoassay or LC-
+MS/MS
+Time of day, medication and collection 
+context matter
+Oxygen and 
+ventilation
+Clinical blood gases or co-
+oximetry where indicated
+Appropriate sample and blood 
+gas analyser
+Selected clinical or research question
+Function and 
+experience
+Sleep, fatigue, wellbeing, daily 
+function, selected cognitive 
+tasks
+Diaries, appropriately licensed 
+instruments and clinician 
+administered tests
+Practice effects and burden recorded; 
+separate from personality lenses
+Physical function
+Grip, balance, timed mobility 
+where suitable
+Calibrated dynamometer, 
+standardised course and 
+trained assessor
+Mobility and health suitability 
+assessed individually
+Anthropometry
+Weight, height, optional body 
+composition
+Calibrated scale, stadiometer, 
+validated method
+Hydration and method affect 
+comparison; Participant body meaning 
+recorded separately
+Exploratory biological markers
+Research question
+Candidate assay
+External analysis equipment
+Main limitation
+Genetic background
+Defined genotyping or 
+sequencing
+DNA extraction, fluorometry, 
+PCR and sequencer
+Sequence supplies genetic context; 
+longitudinal assays track selected 
+changes
+Gene expression
+Targeted RNA or RNA 
+sequencing
+RNA stabilisation, extraction, 
+integrity check, RT-qPCR or 
+sequencer
+Tissue, cell mix, degradation and batch 
+effects
+Epigenetic change
+Specified methylation assay 
+and clock model
+Extraction, conversion 
+chemistry, array scanner or 
+sequencer
+Model and tissue dependent estimate; 
+ageing interpretation assessed 
+alongside other outcomes [E7]
+Telomere related 
+change
+Prespecified qPCR, flow-FISH 
+or other suitable method
+Validated PCR or cytometry 
+platform and controls
+Method variation and cell 
+composition; interpretation remains 
+exploratory
+Microbiome 
+composition
+16S marker sequencing or 
+shotgun metagenomics
+Extraction with appropriate 
+lysis, QC, sequencer and 
+bioinformatics
+Relative abundance, contamination 
+and protocol differences; RNA activity 
+is another assay
+Metabolic response
+Targeted metabolites or 
+exploratory metabolomics
+HPLC or LC-MS/MS with 
+standards and QC
+Diet, medication, collection time and 
+many comparisons
+Proteins and cell 
+populations
+Selected proteins or immune 
+cell panels
+Immunoassay platform or flow 
+cytometer
+Processing delay, antibody panels and 
+cell composition
+
+Page 23
+Aura Genesis Protocol | 23
+Research question
+Candidate assay
+External analysis equipment
+Main limitation
+Specific chemical 
+exposure
+Named metal or organic 
+chemical and appropriate 
+matrix
+ICP-MS for selected elements; 
+LC-MS/MS or GC-MS for 
+selected compounds
+Exposure interpreted with specimen, 
+timing and clinical context [E8]
+Breath compounds
+Defined volatile compound 
+panel
+Thermal desorption and GC-
+MS, or validated targeted 
+analyser
+Ambient air, storage and nonspecific 
+sources
+Sweat or hair 
+associations
+Specific analytes with validated 
+collection
+Ion analysis or mass 
+spectrometry as appropriate
+Surface contamination and uncertain 
+translation to systemic status
+DNA, microbiome DNA and RNA have distinct assay purposes. DNA supplies sequence or community composition; 
+RNA assays investigate expression in a defined specimen. Urine metabolites, stool sequencing and dried blood 
+spot assays each retain their validated specimen, method and interpretive context.
+Named exposure questions
+A targeted exposure panel starts with a plausible source and an appropriate specimen. Examples include blood 
+lead, a selected mercury assay, cadmium in a defined matrix or arsenic speciation where indicated. Organic 
+chemical panels might investigate named PFAS, pesticide metabolites or other compounds using a validated 
+method and suitable specimen. Total elemental concentrations and specific chemical species are different tests. 
+Seafood, supplements, workplace exposures and collection contamination enter interpretation where relevant.
+The assay sheet records analyte, matrix, collection kit, preparation, method, detection and quantification limits, 
+analytical range, uncertainty, interference checks and the reference population or clinical decision basis. Results 
+below a limit retain that status and its uncertainty. Sweat concentration is interpreted with collection rate, 
+contamination, specimen context and other relevant exposure measures. Research compares named changes and 
+health outcomes through the prespecified design.
+External collection room and laboratory register
+Equipment family
+Proposed location and role
+Procurement evidence and maintenance
+Collection station
+Clinic; adjustable chair, privacy, 
+hand hygiene and accessible 
+toilet
+Infection control procedure, trained staff and cleaning record
+Identity and labels
+Clinic; barcode printer, scanner 
+and sample manifests
+Dual identifier workflow using coded research IDs; label 
+adhesion tested
+Processing
+Laboratory or appropriately 
+equipped clinic; centrifuge, 
+pipettes, racks and aliquot tubes
+Defined centrifuge force and timing; pipette and temperature 
+checks
+Cold chain
+Qualified refrigerator, freezer 
+where needed, alarmed logger 
+and courier packaging
+Assay specific conditions, excursion handling and contingency 
+power
+Storage
+Laboratory biobank with mapped 
+positions and controlled access
+Inventory, consent status, retention date and destruction 
+workflow
+Extraction and 
+preparation
+Laboratory; nucleic acid 
+extraction, suitable containment 
+and clean work areas
+Contamination controls, recovery checks and separation of 
+workflows
+
+Page 24
+Aura Genesis Protocol | 24
+Equipment family
+Proposed location and role
+Procurement evidence and maintenance
+Nucleic acid QC
+Laboratory; fluorometer and 
+electrophoresis based quality 
+analyser
+Reference materials and assay acceptance limits
+Molecular analysis
+Laboratory; PCR, RT-qPCR, arrays 
+or sequencing
+Positive, negative and process controls; versioned pipeline
+Chemistry and 
+haematology
+Accredited partner laboratory
+Scope matched to requested tests, internal QC and external 
+quality assurance
+Mass spectrometry
+Specialist laboratory; LC-MS/MS, 
+GC-MS or ICP-MS
+Internal standards, calibration, blanks and matrix specific 
+validation
+Cytometry
+Specialist laboratory; selected 
+immune or telomere questions
+Panel and instrument controls, standardised analysis
+Breath analysis
+Collection room plus specialist lab
+Validated bags or sorbents, timing, ambient blanks and 
+method controls
+Safety and waste
+Collection site and lab; sharps, 
+spill supplies and biomedical 
+waste
+Local clinical procedures and trained personnel
+LIMS
+Laboratory information 
+management system and secure 
+result gateway
+Sample chain, audit history, result correction and authorised 
+export
+The initial equipment budget separates on site collection, processing actually performed on site and outsourced 
+testing. High cost analysers enter a laboratory partner's capability register. Device and assay specifications, service 
+arrangements and consumable costs precede any purchasing shortlist.
+Milestones and comparability
+A proposed schedule offers two baseline observations where practical, checkpoints around sessions 20 and 40, an 
+end visit around session 60 and an agreed follow up. Each panel has its own schedule: genetics once; clinical 
+markers where relevant; selected exploratory markers at baseline and end; acute saliva or breath studies only 
+around specified sessions. The schedule pairs each specimen with a defined question and relevant interval.
+Visits record date, time, time since session, diet or fasting where relevant, hydration, sleep, medication, recent 
+illness, exercise and other chosen context. The uniquely planned 60 session calendar supplies actual elapsed time 
+for every comparison and follow up.
+Matched specimen type, laboratory method and processing improve comparability. Samples from different 
+timepoints are balanced across analytical batches where feasible, with controls and analysts blinded to condition 
+where appropriate. The statistician defines detectable change and measurement error before calling a result 
+meaningful.
+A sample from invitation to result
+The agreed test order specifies assay, specimen, kit, collection conditions and receiving laboratory. Staff confirm 
+identity and current permission; collection generates a barcode and time record. Processing logs additive, volume, 
+delays, centrifugation or stabilisation and aliquots. Transport records custody and temperature where required. 
+Laboratory accession checks integrity and accepts, flags or rejects the specimen using its criteria.
+
+Page 25
+Aura Genesis Protocol | 25
+The result retains value, unit, method, uncertainty or detection limit, laboratory flags and release status. Clinically 
+relevant results follow an agreed clinician communication pathway. Exploratory outputs retain their research 
+label. The participant sees a comprehensible explanation. Agreed results enter the internal personal Aura with 
+private or secret access conditions and links to the originating sample and assay. Sample storage, deletion of 
+digital copies and destruction of remaining physical material have separate records.
+12 Continuous records and high value computation
+Capture the session and select the work
+Genesis retains the complete acquired pressure session in the internal personal archive. High value sampling 
+selects the moments for attention, feature extraction, model training and later retrieval. The archive and the 
+compact working model have different computational jobs.
+A correction, changed urge, important recollection, category declaration, Truth Engine trial or surprising response 
+may deserve additional analysis. The participant also marks a moment by voice. The selection process records the 
+reason, context and model version. Scheduled neutral windows provide a reference alongside salient events.
+A pipeline with traceable sources
+During Geode/HBOT Genesis sessions, continuous cameras, microphones and sensors write encrypted 
+timestamped chunks. Each chunk has a session ID, stream ID, sequence number, start and end, calibration 
+reference and continuity flags. Internal table rows link those objects to categories, chakra addresses and 
+subcategories. The table supplies the semantic address while the object store holds the large media and time 
+series bytes.
+Local processing extracts features, transcripts and event candidates. It connects them to the participant's 
+declarations without replacing the original contribution. Summaries, embeddings, probabilities and simulations 
+have separate authorship and version fields. An interpretation links back to the actual interval that informed it.
+Select useful moments by several measures
+Measure
+Information considered
+Review
+Personal relevance
+Participant marks, chosen 
+categories, values and current 
+question
+Participant selected priorities
+Learning value
+New vocabulary, correction, 
+recurring pattern or model 
+uncertainty
+Whether further detail improves a defined function
+Physiological context
+Changes and stability across the 
+installed streams
+Signal quality, baseline and competing explanations
+Time coverage
+Quiet, ordinary, salient and 
+research windows
+Coverage across the whole programme
+Cross category 
+connection
+Relationships among history, 
+resources, urges and actions
+Source references and participant interpretation
+Compute cost
+Data size, inference time, energy 
+and expected value
+Budget for immediate or queued analysis
+
+Page 26
+Aura Genesis Protocol | 26
+Measure
+Information considered
+Review
+Access scope
+Public/private/secret 
+interpretation and training grants
+Current internal policy
+The participant's relevant meaning remains part of the selection process. A physiologically intense moment may 
+be unimportant to their chosen task; a quiet sentence may change the entire interpretation of a category.
+Fidelity tests
+A compact model is compared with original records, participant reviewed interpretations and held out tasks. Tests 
+examine preserved vocabulary, memory retrieval, understanding of conditions, prediction calibration, response to 
+corrections and usefulness across past/present/best selves.
+Resource tests compare model size, latency and energy at the same task quality. The review reports where detail 
+was retained, simplified or left unresolved. Revisions update affected summaries and embeddings while 
+preserving source histories. The goal is effective quality at lower resolution, with measurable fidelity to the 
+person's contribution.
+13 Compute and the personal nanoLLM
+The system's layers
+Compute performs inference, signal processing, rendering, training and analysis. Memory holds active work; 
+storage retains the personal record; networking carries authorised jobs. Different components run on the 
+participant's devices, a local session workstation, a shared local node or another agreed environment.
+Component
+Function
+Connection to the personal Aura
+Chamber controller
+Operate the approved pressure 
+and atmosphere programme with 
+independent monitoring
+Read only export of permitted operating records
+Acquisition gateway
+Record the complete configured 
+Geode/HBOT Genesis streams
+Session bounded continuous chunks with reliable timing
+Matrix and category 
+service
+Manage tables, subcategories, 
+addresses and states
+Stable data identities and three self scopes
+Calendar and rules 
+service
+Assemble participant choices and 
+validate the route
+120 pressure hours, dependencies and actual progress
+Dialogue and 
+simulation
+Interpret, reflect, rehearse and 
+organise
+Scoped retrieval and participant reviewed outputs
+Truth Engine
+Learn baseline patterns and 
+evaluate probabilities
+Trial labels, calibration and statement linked estimates
+Personal nanoLLM
+Learn selected vocabulary, 
+context, preferences and 
+response style
+Versioned personal training datasets and evaluation
+Lab bridge
+Import agreed sample and assay 
+results
+Internal source linked biological records
+
+Page 27
+Aura Genesis Protocol | 27
+Component
+Function
+Connection to the personal Aura
+Permission and release 
+service
+Enforce interpretation, training, 
+action and publication scope
+Explicit person authored grants
+Research workspace
+Analyse separately agreed study 
+data
+Coded dataset, purpose, methods and access history
+The game and general AI observe chamber records through a read only interface. Treatment controls remain in 
+the installation's independently validated controller. Acquisition has its own resources and operating continuity, 
+including during slow inference or interrupted presentation.
+Training the nanoLLM from the minimum viable self
+The intended personal nanoLLM is a compact language model shaped by the participant's data. Its first training 
+contract states the useful tasks, minimum fields, approved source categories, private/secret access, expected 
+vocabulary and fidelity criteria. “Nano” names the design ambition for a small personal intelligence; the selected 
+model size follows task evidence and device resources.
+The pipeline prepares declaration and reflection pairs, approved summaries, category links, corrections, 
+contextual examples and desired response styles. Sensor streams contribute structured features and their source 
+references through a multimodal interface; continuous waveforms retain their archival representation. The 
+dataset keeps past, present and different best selves distinguishable.
+The participant reviews the proposed training scope and representative examples. Training then uses a selected 
+base model and appropriate adaptation method, such as a small adapter or fine tuning. Held out sessions and 
+tasks evaluate fidelity, context handling, uncertainty and response to correction before the model enters ordinary 
+use. A version card records sources, training method, licence, compute, evaluation and current limitations.
+One team with controlled information scopes
+The internal model receives information under the current policy. Secret material has an explicit interpretation 
+and training grant. Public facing interactions use a release limited context or model built from approved outward 
+data. Derived summaries, embeddings and model weights carry the restrictions of their source material.
+Separate adapters or model instances are candidate implementations for distinct scopes. The actual design tests 
+whether public outputs reveal internal information and whether access remains enforceable during inference. 
+Data permission is enforced by the runtime and output release service.
+Where work runs
+L0 is the person and their controlled private environment. A session host may process personal data within a 
+documented L0 arrangement. L1 describes chosen local cooperation; L2 regional collaboration; L3 wider 
+commons. The audiences and permissions are specified independently of where a machine sits. [P2, P6, P7]
+The missing middle is community scale compute between personal devices and hyperscale services. It offers 
+capacity for personal model work, research and creative production while keeping location, operators and terms 
+inspectable. External services receive a job only with the relevant participant grant. The destination, retained 
+inputs and model use terms are part of that agreement.
+
+Page 28
+Aura Genesis Protocol | 28
+Hardware envelopes for planning
+Profile
+Illustrative resources
+Workload to benchmark
+Personal node
+16 to 32 GB RAM, encrypted local 
+storage, available accelerator
+Compact inference, retrieval, permissions and everyday 
+continuity
+Session workstation
+32 to 64 GB RAM, GPU memory 
+selected for models and display, 
+separate acquisition storage
+Continuous capture, speech, signal processing and screen or 
+VR
+Local shared compute
+128 to 256 GB RAM, workload 
+sized accelerators and separated 
+participant environments
+Training, concurrent sessions and queued analysis
+Personal archive and 
+recovery
+Full recording capacity, 
+redundancy and tested 
+restoration
+Complete 120 hour archive, sources, models and permissions
+These envelopes are proposed planning values. Benchmarks on the actual models and hardware establish 
+capacity and concurrency. For illustration, 500 million parameters stored at 4 bits use roughly 250 MB of raw 
+weights; 1 billion use 500 MB before runtime overhead and context memory. Training memory is separately 
+budgeted. Unity or Unreal Engine are candidate presentation runtimes, with the record schema shared across 
+implementations.
+Continuous storage example
+Thirty two EEG channels at 500 samples per second with four bytes per stored sample generate about 461 MB in 
+two hours and 27.6 GB across 120 hours. One mono audio stream at 48,000 samples per second with two bytes 
+per sample generates about 691 MB per session and 41.5 GB per programme. A compressed video stream 
+averaging five megabits per second adds 4.5 GB per session and 270 GB per programme. Decimal units are used.
+Those three streams total approximately 339 GB per participant before the other sensors, multiple cameras, 
+laboratory files, model versions and metadata. Two comparable camera streams raise the example total to about 
+609 GB. One hundred participants with one such video stream require about 33.9 TB of primary data; three 
+retained copies require about 101.7 TB before headroom. Full continuous recording remains the planning basis. 
+High value selection reduces processing and working model size while the archive retains the whole acquired 
+session.
+Latency energy and failure handling
+Proposed targets are a visible input response within 100 milliseconds, a dialogue acknowledgement within 500 
+milliseconds and a useful first response within about two seconds for ordinary local queries. Longer work displays 
+progress and runs in a queue when immediate completion is unnecessary.
+Acquisition has resource priority over rendering, inference and training. Reserved memory, preallocated storage 
+and a durable queue support the complete stream. A low storage threshold triggers an operator readiness 
+response before entry; an unexpected fault records its actual gap and invokes the installation's reviewed 
+procedure. Treatment monitoring continues independently.
+Per session budgets include energy, GPU time, storage growth and network transfer. An illustrative 300 watt 
+average workstation load uses 0.6 kWh in two hours or 36 kWh in 120 hours. Chamber operation, cooling,
+
+Page 29
+Aura Genesis Protocol | 29
+laboratories and shared services have additional budgets. Local heat reuse is a separate building engineering 
+opportunity. [P8]
+14 The public private and secret selves
+One person three personal views
+The public self is what the person chooses to present to a specified audience. The private self includes personal 
+context shared with the Aura and trusted functions under their chosen conditions. The secret self includes 
+material held especially close, with finer control over interpretation, training, disclosure and access.
+These views overlap and change. A fact may move from secret to private after reflection, or from an internal 
+public draft to a released exterior facet after review. The person supplies the classification and revisits it. The 
+underlying source record preserves its own history, while derived views have current permissions.
+Capture stays inside
+All Genesis session data enters the internal personal horn torus chakra tables and linked encrypted archive. 
+Cameras, microphones and installed sensors record continuously throughout Geode/HBOT Genesis sessions. The 
+capture agreement covers that complete session record, including rest and intimate conversation.
+The person later decides which fields, summaries or clips enter the public external view. External publication uses 
+an explicit release action, after the person has reviewed the material and its context. Public scope, private 
+interpretation and secret access are distinct metadata from matrix geometry. Cryptographic storage, 
+authenticated access and runtime enforcement implement the intended protection.
+Recording in each phase
+Continuous camera and microphone recording belongs to Geode/HBOT Genesis. Later interaction uses deliberate 
+contributions and purpose specific permissions. Its records retain the same internal storage and participant 
+controlled release rules.
+Phase
+Camera and microphone use
+Capture boundary
+Preparation and time 
+between sessions
+Participant initiated or separately 
+authorised interaction
+Chosen input, purpose and start and stop conditions
+Geode/HBOT Genesis 
+session
+Continuous recording throughout 
+the defined session, including rest 
+and quiet
+Genesis session start and stop receipts, with continuity 
+events
+Twin socialising and 
+later adventures
+Participant initiated or separately 
+authorised recording for a chosen 
+interaction
+Separate grant, devices, duration and visible recording state
+Permissions with specific purposes
+Purpose
+Decision before use
+Record
+Pressure session 
+capture
+Informed agreement to 
+continuous internal recording
+Session scope, installed suite and supported exit procedure
+
+Page 30
+Aura Genesis Protocol | 30
+Purpose
+Decision before use
+Record
+Recording outside 
+Genesis sessions
+Participant initiated or separately 
+authorised camera or microphone 
+use
+Input, purpose, devices, duration and start and stop 
+conditions
+Personal interpretation
+Which internal functions read the 
+selected categories and secret 
+material
+Function, inputs, location and expiry
+Personal model 
+training
+Dataset, category coverage, 
+source versions and secret scope
+Training approval and model version
+Truth Engine
+Baseline exercise, subsequent 
+analysis and function 
+requirements
+Research agreement, calibration and completion states
+Biological tests
+Specific panel, specimen, results 
+and sample handling
+Collection and assay agreement
+Biobank
+Remaining material, retention 
+and future uses
+Storage scope and destruction plan
+Study contribution
+Described research subset and 
+recipients
+Dataset release and research purpose
+Cultural use
+Relevant custodial conditions and 
+participant agreement
+Access and reuse conditions
+Outward profile
+Exact fields, audience and 
+intended presentation
+Participant approved release manifest
+External tool action
+Action, resources, data, recipient 
+and review
+Time limited tool grant and outcome
+A participant authorised release
+The person selects a category or claim, chooses its outward meaning, reviews source context and excludes 
+internal details from the release selection. The service checks third party and cultural conditions, shows a preview, 
+and records the person's approval. It then writes the permitted representation to the external view or sends it to 
+the named recipient.
+A release carries author, date, source version, purpose, audience, expiry where appropriate and correction route. 
+Probability results also carry their model and evaluation scope. The participant sees which disclosures are current, 
+superseded or revoked for future access.
+Enforcement and recovery
+Encryption at rest and in transit protects records during storage and transfer. Separate keys, authenticated roles, 
+scoped processes and access logs govern live use. Secret material receives explicitly bounded grants. Site staff, 
+researchers, support services and external tools each have a defined view for their work.
+The recovery plan records trusted devices, backup locations, key recovery choices and restoration tests. 
+Participant identity mapping is separated from research identifiers. Physical sample access follows its own 
+inventory and consent record. Health and genetic information are handled according to the applicable privacy 
+arrangements. [E9]
+
+Page 31
+Aura Genesis Protocol | 31
+Derived data and revisions
+Transcripts, embeddings, probabilities, summaries, adapters and model weights inherit source restrictions. A 
+correction updates the current interpretation, invalidates dependent outputs and prompts model revision where 
+needed. The original contribution remains inspectable as history under the person's policy.
+Withdrawal stops future study participation and external research uses according to the disclosed agreement. 
+Ending a pressure session uses supported safe egress. The person retains their own internal record and chooses 
+its ongoing personal use. Study retention, previously released copies and physical samples each have a separately 
+explained withdrawal process. [E2]
+Cooperation at larger scales
+A person may choose federation, local research or a wider commons contribution. The release is defined before 
+data or model updates leave the internal environment. Secure aggregation and other privacy methods are 
+assessed for the intended job because voice, genetics, rare stories and model updates may disclose identity or 
+private content.
+Public storage, content hashes and credential systems have a documented disclosure footprint. Participant 
+authorised outward facts are separated from the underlying private archive. Integrity signatures describe origin 
+and unchanged content; supporting evidence and the person reviewed meaning travel with the claim.
+15 Study design and evaluation
+An adult feasibility study
+The first study examines whether the category experience, continuous capture, three self scopes, calendar and 
+twin relationship are understandable and usable. It measures participant experience, equipment continuity, 
+consent comprehension, correction uptake, personal model fidelity, sample burden, accessibility and the handling 
+of disagreement.
+Adults enrol under a reviewed protocol with clear information about the recording model and voluntary research 
+participation. The study defines eligibility, pressure programme, supervision, emergency response, outcomes and 
+analysis before enrolment. Research governance follows the applicable NHMRC framework and local institutional 
+process. [E2]
+Questions made testable
+Question
+Proposed test
+Evidence retained
+Category organisation
+Follow a declaration into its table, 
+addresses and later dialogue
+Stable IDs, context and participant review
+Continuous capture
+Reconcile stream sequence 
+numbers and actual pressure 
+intervals
+Full archive and explained interruptions
+Minimum viable self
+Test defined functions with held 
+out category records
+Coverage, fidelity and unresolved fields
+Personal nanoLLM
+Compare model versions on the 
+same task set
+Training inputs, evaluations and resource cost
+
+Page 32
+Aura Genesis Protocol | 32
+Question
+Proposed test
+Evidence retained
+Truth Engine
+Evaluate relevant labels on held 
+out sessions
+False positives, false negatives, calibration and context
+Three selves
+Test interpretation and release 
+boundaries
+Grants, actual access and outward content
+Guided recollection
+Review cues, spontaneous 
+accounts and later corroboration
+Source tracking, participant meaning and prompt provenance
+Calendar rules
+Validate planned route and 
+reproduce actual progress
+Rule versions and qualifying pressure time
+Biological change
+Compare named assays at 
+planned milestones
+Processing, quality, uncertainty and relevant outcomes
+Partnership
+Test useful tasks, disagreement 
+repair and initiative
+Interaction history and participant assessment
+Comparative research
+A later study defines a suitable comparator for the specific question. It might compare dialogue approaches, 
+category sequences, sensory content, model configurations or reviewed pressure related interventions. 
+Outcomes, randomisation, blinding where feasible and analysis are specified before results are known.
+Topic and pace adaptation operate within the participant's validated calendar. Fixed baseline trials preserve their 
+experimental sequence. Changes affecting exposure, comparability or consent follow the relevant protocol 
+review. Baseline sensor probabilities and deeper personal meaning retain their distinct evaluation methods.
+Biological and engineering interpretation
+Assays retain units, specimen type, batch, detection limits and method. The study specifies which measures are 
+clinical, which exploratory and which are primary outcomes. It records confounders, missingness, multiplicity and 
+timing. A repeat measurement's expected variability is part of the change interpretation.
+Device rates, accuracy, time alignment and storage are tested in the actual pressure installation. Research logs 
+preserve faults and physical removal. A measured failure becomes engineering evidence and an action under the 
+installation's operating procedure.
+Scope for implementation
+The pressure and oxygen programme, equipment integration and intended medical functions receive qualified 
+review. The product's intended purpose determines the relevant medical device pathway. Changes to diagnosis, 
+treatment guidance or clinical monitoring functions are reviewed as part of development. [E10]
+The study contributes evidence for the actual configuration, participants and tasks tested. Participant accounts 
+remain an essential outcome alongside measured change: how a belief, relationship or self story develops is part 
+of what Genesis investigates.
+
+Page 33
+Aura Genesis Protocol | 33
+16 Travel and the Aura Passport hypothesis
+Three periods of travel
+Before Genesis, remembered travel provides material for the twin: places visited, reasons for going, encounters, 
+lessons, resources, risks, attractions and repulsions. During Genesis, those journeys are recalled and reflected on 
+through the internal category system. After the pressure programme and relevant twin socialising, new travel 
+becomes a chosen real world adventure.
+Travel is one life category among many. A short trip nearby, migration, a family visit, a long backpacking journey 
+or a remembered childhood outing may each carry important personal meaning. The model connects place, 
+history, resourcefulness, relationships and preferred futures. [R1, R2]
+Tools for later travel
+The team may use maps, route research, weather, translation, budgeting, accessibility information, booking tools 
+or destination research under specific permissions. A task names its purpose, data, costs, actions and review. 
+Existing Matrix Studio journey and timing records provide useful starting structures for that future work.
+A declaration about a desired destination is recorded as an intention. Preparing a route, contacting a service and 
+making a booking each receive their own task state and permissions. The person and Aura practise these 
+distinctions during twin socialising before using them on a real journey.
+The Aura Passport
+The Aura Passport is a future travel and entry hypothesis. It explores whether a municipality or country might 
+define minimum viable public profile conditions, including specified content completed under Truth Engine 
+conditions, as part of deciding entry or visas.
+In this hypothesis, the participant decides whether to prepare the relevant public self and submit an application. 
+The jurisdiction defines the requested fields and entry rules. A credential states exactly which profile elements 
+were completed, under which process, using which baseline and at what date. The recipient evaluates those 
+claims according to its own disclosed process.
+The concept concerns future assessment of entry and participation through a person authorised public profile. 
+The relevant evidence remains narrowly specified, with probability and verification conditions visible. The internal 
+private and secret records stay under the person's permission controls.
+A future credential flow
+Step
+Person or system action
+Evidence or permission
+Destination publishes 
+conditions
+Define fields, validity period and 
+assessment process
+Dated jurisdiction rule set
+Participant considers 
+the route
+Decide whether to prepare and 
+submit the requested public 
+profile
+Voluntary application choice
+Profile work is 
+completed
+Satisfy relevant category and 
+Truth Engine requirements
+Versioned completion records
+
+Page 34
+Aura Genesis Protocol | 34
+Step
+Person or system action
+Evidence or permission
+Credential is prepared
+State the specific claim and 
+process
+Issuer, evidence scope, uncertainty and date
+Participant reviews 
+disclosure
+Approve exactly what the 
+recipient receives
+Release manifest and recipient
+Recipient assesses 
+entry
+Apply its declared conditions and 
+review process
+Decision, reasons and correction or appeal route
+This is a design hypothesis for future institutions. Present visa procedures retain their actual current rules until a 
+jurisdiction adopts a different process. Adoption and decision rules remain future choices for the participating 
+jurisdictions.
+Practical design questions
+Development examines reliability of baseline evidence, cultural and disability differences, mistaken classifications, 
+data minimisation, time limits, dispute handling and alternative evidence routes. A person is represented through 
+a changing public profile and contextual claims; long term institutional fairness is an explicit research question.
+Device continuity, personal backups and session archives have their own names and export formats. The Aura 
+Passport names this entry credential hypothesis. The Genesis calendar develops the twin at the selected 
+installation, using remembered travel and later future planning.
+17 After Genesis and twin socialising
+A chosen next chapter
+The end of the pressure programme includes a participant chosen closing review or ceremony. The person revisits 
+important categories, outstanding questions, changed stories and the twin's developing abilities. Music, personal 
+symbols, quiet or a simple conversation give the transition a fitting form.
+Twin socialising follows with a defined set of everyday functions and permissions. The team practises timing, 
+initiative, memory use, correction and meaningful help in ordinary circumstances. Readiness is recorded for each 
+intended function. New travel and wider quests follow the relevant socialising work.
+The person chooses what to contribute through these interactions. Camera and microphone recording follows 
+separate participant initiated or approved permissions for each chosen use, with visible start and stop conditions.
+Larger adventures
+Quest family
+Example
+Information and permission
+Care and wellbeing
+Support an agreed routine or 
+meaningful activity
+Relevant context and the particular assistance grant
+Culture and memory
+Revisit a place or contribute a 
+permitted story
+Participant and custodial conditions
+Learning and work
+Try a skill, organise a project or 
+rehearse a conversation
+Goals, resources and agreed role
+
+Page 35
+Aura Genesis Protocol | 35
+Quest family
+Example
+Information and permission
+Music and media
+Create a song, book scene or 
+short film
+Authorship, selected sources and sharing choices
+Community
+Join care, gardening, mentoring 
+or another voluntary contribution
+Appropriate contribution record and participant permission
+Environment
+Explore a local digital twin or 
+citizen science task
+Observation, place and data use agreement
+Civic reflection
+Examine a public issue or possible 
+shared future
+Chosen category, sources and context
+Travel
+Prepare and undertake a chosen 
+journey
+Task specific tools, budget and disclosure
+C-hours record verified voluntary human contribution in time units, with one verified hour recorded once. 
+Communities choose recognition, thanks and reciprocal opportunities. The programme keeps monetary budgets, 
+employment and assets in their own accounts. [P5]
+GAJRA Earth offers the wider ambition of Joyful Responsible Abundance. The Web3 Sensorium and Sovereign 
+Space Builder connect personal intelligence with places, shared capability and community work. Entry into those 
+adventures follows interest, invitation, suitable prerequisites and chosen permissions. [P6, P7, P8]
+18 Production plan and acceptance criteria
+Build reviewable parts of the intended system
+Stage
+Deliverable
+Evidence for progress
+Design review
+Category contracts, individual 
+scheduling rules, three self model 
+and relationship plan
+Participant, clinical, engineering, cultural and laboratory 
+review
+Matrix prototype
+Category declarations, stable 
+addresses, states and release 
+preview
+Faithful mapping to current studio records
+Capture bench work
+Complete suite, synchronisation 
+and continuous storage pipeline
+Reference measurements, timing and failure handling
+Chamber integration
+Exact permitted equipment 
+configuration and read only 
+controller bridge
+Pressure, oxygen, electrical, materials and emergency review
+Adult feasibility study
+Reviewed pressure programme 
+and continuous private recording
+Consent, usability, burden, safety and technical continuity
+NanoLLM development
+Participant reviewed training set 
+and compact personal model
+Held out fidelity, corrections and scope enforcement
+Twin socialising
+Bounded everyday tasks and 
+relationship practice
+Useful timing, permissions and disagreement repair
+Comparative research
+Prespecified controlled questions 
+and selected assays
+Suitable evidence for actual outcomes
+
+Page 36
+Aura Genesis Protocol | 36
+Stage
+Deliverable
+Evidence for progress
+Repeatable delivery
+Manufactured or site adapted 
+configuration, training and 
+support
+Configuration specific performance and maintenance
+A screen prototype or ordinary room bench rehearsal develops components before their pressure integration. The 
+120 hour Genesis programme is implemented through the verified pressure configuration and individual 
+operating plan.
+Capture and sovereignty acceptance
+A pressure session produces continuous camera, microphone and installed sensor records across declaration, rest 
+and quiet. Topic changes preserve stream continuity. Physical removal, fault and emergency egress produce 
+explicit timestamped states. The archive and acquisition service survive a stalled dialogue process within their 
+validated fault plan.
+The Genesis session's stop receipt closes its continuous camera and microphone capture. Preparation, between 
+session interaction, twin socialising and later travel each use their separately approved inputs and recording 
+boundaries. Acceptance checks exercise both session closure and a participant initiated recording outside Genesis.
+Every source interval resolves to an internal table and object reference. Public, private and secret policies are 
+enforced through actual access tests. An external facet remains empty until the participant approves a release. 
+Secret material stays within its granted runtime and training scope. An export includes sources, versions, 
+addresses, permission history and recovery information.
+Category and calendar acceptance
+A current studio record keeps its table and row ID when imported. The participant creates a new category and 
+links it to multiple chakra perspectives. A visited category retains unchecked new interpretations. Past, present 
+and condition specific best selves remain distinguishable. Each gated function displays its exact requirements, 
+including Truth Engine work where relevant.
+Drag and drop and voice commands produce the same schedule structure. Casual, normal, fast and individually 
+supported pacing retain their definitions. The validator checks 120 planned pressure hours, complete capture, 
+prerequisites, actual progress and participant approval. A revised route preserves its earlier version and remaining 
+work.
+Meaning and partnership acceptance
+A declaration retains the person's own words and context. Love language exploration records remembered 
+affection and present urge separately. A personal or fringe idea retains the person's meaning and role in their 
+actions. Guided rest records prompts and spontaneous recollections with their provenance.
+The Aura explains the sources of a proposal, accepts correction and demonstrates that the correction changes 
+relevant behaviour. Truth Engine probabilities retain context and calibration; deeper reflections remain available 
+alongside them. The team completes a bounded task, repairs a disagreement and respects its current tool grants 
+during socialising.
+
+Page 37
+Aura Genesis Protocol | 37
+Site and delivery roles
+The delivery plan appoints game and accessibility design, software and security engineering, participant 
+involvement, appropriate hyperbaric clinical and technical expertise, research coordination, laboratory science, 
+statistics and relevant cultural custodians.
+The site pack includes configuration IDs, operating procedures, equipment sheets, cleaning, calibration, time 
+synchronisation, category schema, calendar rules, research agreements, sample manuals, result handling, model 
+evaluation, release controls and restoration drills. Deployment status follows the evidence and approvals for that 
+specific configuration.
+19 Technical records and category authoring
+Records for a faithful personal system
+Record
+Essential fields
+Self view
+Public/private/secret scope, definition, context and current policy
+Category contract
+Category and subcategory IDs, fields, labels, schema and completion rules
+Declaration
+Original words, time viewpoint, polarity, context, resources and source interval
+Consent receipt
+Purpose, data use, version, date, supported withdrawal and research scope
+Pressure session
+Planned and actual conditions, eligible time, configuration and continuity
+Later interaction capture
+Participant initiation or grant, phase, purpose, inputs, devices and start and stop 
+receipts
+Stream chunk
+Sensor, rate, sequence, time, quality, calibration and encrypted object reference
+Matrix link
+Shell, internal side, address kind, facet or stack, table ID and row ID
+Reflection
+Lens, past/present/best self, conditions, interpretation and revisions
+Recollection
+Prompt, spontaneous account, confidence, imagery and later evidence
+Truth trial
+Question, cue, source answer, intended response and aligned interval
+Probability result
+Statement, task, baseline, model, calibration, alternatives and uncertainty
+Calendar
+Cards, pace, dependencies, validation, approval and actual progress
+Sample and assay
+Coded ID, specimen, custody, method, result, quality and release state
+Model version
+Sources, training scope, adaptation, evaluation, resource budget and policy
+Team agreement
+Task, roles, initiative, tone, context, tool grants and review
+External release
+Selected content, recipient, permission, source versions and expiry
+Travel credential
+Destination rules, narrow claim, issuer, Truth Engine conditions and application 
+permission
+Source records, derived features and large media objects retain separate identities. Laboratory interfaces 
+preserve original reports and units alongside normalised fields. Sequence datasets retain suitable contextual 
+metadata, informed by MIxS. [E11]
+
+Page 38
+Aura Genesis Protocol | 38
+A broad category example
+The participant opens Family and belonging, chooses a subcategory and describes a relationship. The Aura records 
+the declaration, its category path and the complete source interval. Past, present and possible best self views 
+offer ways to revisit it. The participant may explore attraction, tension, available time, inherited expectations or 
+something else that emerges.
+Guided rest might bring another memory into view. A later dialogue links it to the earlier declaration and asks 
+what changed. The participant marks the material private or secret, reviews the interpretation and chooses a next 
+category. The calendar and model update their coverage states independently.
+A detailed baseline example
+The Truth Engine card supplies a fixed trial sequence with obvious questions and instructed truthful or false 
+answers. The participant sees the purpose and agreement. Each cue and response is aligned to the continuous 
+source streams, then used in the approved training or evaluation split. The resulting probability model has a 
+narrow task definition and evaluation record.
+Category and activity templates
+A category template names its source dataset, subcategories, participant labels, example prompts, 
+past/present/best self fields, polarity dimensions, context, sources, model use policy and review states. An activity 
+template adds duration, pacing variants, display options, interaction needs and transitions.
+A gated function names its prerequisites and validation. Research activities add protocol ID, experimental 
+sequence, outcomes and agreement. Guided recollection adds prompt provenance and source checking fields. 
+External tool work adds its grant and action record. All activities in a pressure session resolve to the same 
+continuous internal recording model.
+20 Sources and design provenance
+Governing design and project sources
+The Edition 2 design defines the full pressure duration, continuous personal recording, public/private/secret 
+selves, category led calendar, Truth Engine dependent functions, twin socialising and Aura Passport hypothesis. 
+Historical project documents contribute the surrounding concepts; these current definitions govern 
+implementation.
+P1. AURA GEODE to MACRO. Geode, PADS, AuraOS, dialogue, sensing, biological sampling and the 60 session 
+architecture.
+P2. Joyful Responsible Abundance Human and SI Alignment Revised, edition 1. Relationship, self alignment, 
+continuity, meaning and local compute.
+P3. Clinical Research Path for Aura of Dementia. Clinical translation, feasibility, governance and adult support 
+context.
+P4. 82 Claytons Road Anglican Partnership Proposal, edition 5. Proposed place, care partnership, immersive 
+reflection and memory palaces.
+P5. C Hour Joyful Responsible Abundance Plan, planning edition 5, 23 September 2026. Verified voluntary time 
+and community chosen recognition, with financial accounting separate.
+
+Page 39
+Aura Genesis Protocol | 39
+P6. Web3 Sensorium for Science Debate. Private nodes, contextual sensing, scientific environments and 
+provenance.
+P7. Sovereign Space Builder part 2 Full System Specification. Offline first nodes, typed records, L0 to L3 
+cooperation and custodial access.
+P8. UNGA81 Joyful Responsible Abundance Refined, edition 5. Wider alignment, cooperative infrastructure and 
+missing middle compute.
+P9. Oceania Health and AI Surge Plan. Wider infrastructure ambition and delivery context.
+P10. Protopian Gambit Captions. Narrative context and Genesis references.
+Aura Matrix Studio inspected for this edition
+Repository snapshot 2232f1d69cc90a6598953223f841441b708d8d9a was inspected on 13 October 2026. It 
+supplies concrete category, schema and allocation examples. Genesis extends the developing deeper layers, 
+continuous pressure recording, model training and actual permissions through the specifications above.
+R1. README and Know Thy Self direction. 
+https://github.com/auraofintelligence/aura-matrix-studio/blob/2232f1d69cc90a6598953223f841441b708d8d9a/
+README.md
+R2. Dataset catalogue. 
+https://github.com/auraofintelligence/aura-matrix-studio/blob/2232f1d69cc90a6598953223f841441b708d8d9a/
+DATASET-CATALOGUE.md
+R3. QuickStart data and dataset schema. 
+https://github.com/auraofintelligence/aura-matrix-studio/blob/2232f1d69cc90a6598953223f841441b708d8d9a/
+quickstart-data.js
+R4. Dataset allocation and spatial address implementation. https://github.com/auraofintelligence/aura-matrix-
+studio/blob/2232f1d69cc90a6598953223f841441b708d8d9a/dataset-allocation.js
+R5. Dating categories, polarity dimensions and love languages. https://github.com/auraofintelligence/aura-matrix-
+studio/blob/2232f1d69cc90a6598953223f841441b708d8d9a/dating-data.js
+R6. Friendship categories and life collections. 
+https://github.com/auraofintelligence/aura-matrix-studio/blob/2232f1d69cc90a6598953223f841441b708d8d9a/
+friendship-data.js
+R7. Development plan for agents, scope, encryption and tools. https://github.com/auraofintelligence/aura-matrix-
+studio/blob/2232f1d69cc90a6598953223f841441b708d8d9a/DEVELOPMENT-PLAN.md
+External evidence checked on 13 October 2026
+E1. Therapeutic Goods Administration. Risk of fire during use of hyperbaric chambers, safety advisory, 10 October 2025. 
+Device instructions, training and environment compatibility guide chamber integration. 
+https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/risk-fire-during-use-hyperbaric-chambers
+E2. NHMRC. National Statement on Ethical Conduct in Human Research 2025. The current statement and institutional 
+procedures guide consent and research review. https://www.nhmrc.gov.au/about-us/publications/national-statement-
+ethical-conduct-human-research-2025
+E3. National Research Council. The Polygraph and Lie Detection, 2003. Informs the design and evaluation of physiological 
+deception estimates. https://www.nationalacademies.org/read/10420/chapter/2
+
+Page 40
+Aura Genesis Protocol | 40
+E4. Therapeutic Goods Administration. Limitations of pulse oximeters and the effect of skin pigmentation, 2022. Supports 
+recording device limitations and context. https://www.tga.gov.au/news/safety-updates/limitations-pulse-oximeters-and-
+effect-skin-pigmentation
+E5. NATA. Human Pathology ISO 15189 Laboratory Accreditation. Laboratory scope is matched to clinical testing. 
+https://nata.com.au/accreditation/medical-laboratory-accreditation-iso-15189/
+E6. Australian Commission on Safety and Quality in Health Care. Requirements for Medical Testing for Human Genetic 
+Variation, fourth edition, 2025. Guides planning of clinical genetic testing pathways. 
+https://www.safetyandquality.gov.au/resources/requirements-medical-testing-human-genetic-variation-fourth-edition-2025
+E7. Nature Medicine. Validation of biomarkers of aging, 2024. Supports attention to intended use and validation before 
+clinical interpretation. https://www.nature.com/articles/s41591-023-02784-9
+E8. CDC. About the National Exposure Report. Informs interpretation of named exposure measures and their health context. 
+https://www.cdc.gov/environmental-exposure-report/about/index.html
+E9. Office of the Australian Information Commissioner. Guide to Health Privacy, introduction and key concepts. Health, 
+genetic and linked sample information require appropriate handling. https://www.oaic.gov.au/privacy/privacy-guidance-for-
+organisations-and-government-agencies/health-service-providers/guide-to-health-privacy/introduction-and-key-concepts
+E10. Therapeutic Goods Administration. Understanding how we regulate software based medical devices, 24 February 2026. 
+Intended purpose guides regulatory assessment. https://www.tga.gov.au/resources/guidance/understanding-how-we-
+regulate-software-based-medical-devices
+E11. Genomic Standards Consortium. Minimum Information about any x Sequence. Supports contextual metadata for 
+sequence records. https://genomicsstandardsconsortium.github.io/mixs/
+E12. Garry, M., Manning, C. G., Loftus, E. F. and Sherman, S. J. Imagination inflation, 1996. Informs open prompts and 
+provenance for guided recollection. https://pubmed.ncbi.nlm.nih.gov/24213869/
+Numeric sensing bands, timing goals, hardware envelopes and resource budgets are proposed planning 
+specifications. Bench measurement, device selection and the defined adult feasibility study establish performance 
+for the actual implementation. Personal meaning, biological change and computational fidelity each retain their 
+appropriate evaluation records.

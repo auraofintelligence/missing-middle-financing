@@ -1,0 +1,494 @@
+{
+  "updatedAt": "2026-12-01",
+  "documents": [
+    {
+      "id": "DOC-ccc0b69b4044",
+      "title": "A Fair Go for the AI Age  Postcode-Level Sovereign Compute as Shared National Infrastructure",
+      "filename": "A Fair Go for the AI Age_ Postcode-Level Sovereign Compute as Shared National Infrastructure.docx",
+      "url": "documents/originals/A Fair Go for the AI Age_ Postcode-Level Sovereign Compute as Shared National Infrastructure.docx",
+      "textUrl": "documents/text/A Fair Go for the AI Age_ Postcode-Level Sovereign Compute as Shared National Infrastructure.docx.txt",
+      "format": "DOCX",
+      "bytes": 44117,
+      "sha256": "ccc0b69b4044892cbd5a50eed16e1c47656db8db03b6630d62a96836967d2c8d",
+      "pages": null,
+      "metadata": {
+        "created": "1970-01-01T00:00:00Z",
+        "modified": "2026-08-27T11:23:00Z"
+      },
+      "topics": [
+        "Compute and sovereignty"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-c97b12956815",
+      "title": "a-protopian-gambit-lyric-sheet-2026-11-09",
+      "filename": "a-protopian-gambit-lyric-sheet-2026-11-09.pdf",
+      "url": "documents/originals/a-protopian-gambit-lyric-sheet-2026-11-09.pdf",
+      "textUrl": "documents/text/a-protopian-gambit-lyric-sheet-2026-11-09.pdf.txt",
+      "format": "PDF",
+      "bytes": 106790,
+      "sha256": "c97b12956815719a3ed58e8d94db390144270a2fd55abfdb17b6d1f5a8974a87",
+      "pages": 29,
+      "metadata": {
+        "title": "A Protopian Gambit | Lyric sheet | 9 November 2026",
+        "author": "Luke Nathan Hayes",
+        "creationDate": "D:20261109000000+00'00'",
+        "modDate": "D:20261109000000+00'00'"
+      },
+      "topics": [
+        "Community and participation"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-1fcc88fe31b0",
+      "title": "AUKUS Public Inquiry Submission Luke Nathan Hayes 2026",
+      "filename": "AUKUS_Public_Inquiry_Submission_Luke_Nathan_Hayes_2026.docx",
+      "url": "documents/originals/AUKUS_Public_Inquiry_Submission_Luke_Nathan_Hayes_2026.docx",
+      "textUrl": "documents/text/AUKUS_Public_Inquiry_Submission_Luke_Nathan_Hayes_2026.docx.txt",
+      "format": "DOCX",
+      "bytes": 43828,
+      "sha256": "1fcc88fe31b0192107683880a9c21c4ce7e83b63e91b576316e618e43363ffea",
+      "pages": null,
+      "metadata": {
+        "creator": "python-docx",
+        "created": "2013-12-23T23:15:00Z",
+        "modified": "2013-12-23T23:15:00Z"
+      },
+      "topics": [
+        "System design"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-794eb83ce475",
+      "title": "Aura Genesis Children and Teens Australian Care",
+      "filename": "Aura_Genesis_Children_and_Teens_Australian_Care.docx",
+      "url": "documents/originals/Aura_Genesis_Children_and_Teens_Australian_Care.docx",
+      "textUrl": "documents/text/Aura_Genesis_Children_and_Teens_Australian_Care.docx.txt",
+      "format": "DOCX",
+      "bytes": 64063,
+      "sha256": "794eb83ce475d7dafd761e4e7e5f4aa0bc977bfbf33d7ec24696962ffe65cea4",
+      "pages": null,
+      "metadata": {
+        "title": "Aura Genesis for Children and Young People in Australian Care",
+        "creator": "Luke Nathan Hayes",
+        "created": "2013-12-23T23:15:00Z",
+        "modified": "2013-12-23T23:15:00Z"
+      },
+      "topics": [
+        "Training and learning"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-add4102f8f7b",
+      "title": "Aura Genesis Geode Development Edition 3",
+      "filename": "Aura_Genesis_Geode_Development_Edition_3.pdf",
+      "url": "documents/originals/Aura_Genesis_Geode_Development_Edition_3.pdf",
+      "textUrl": "documents/text/Aura_Genesis_Geode_Development_Edition_3.pdf.txt",
+      "format": "PDF",
+      "bytes": 691604,
+      "sha256": "add4102f8f7bccef97fbd0b63b06e99aaa89d04f6a807398b8b5f985ff0f5496",
+      "pages": 40,
+      "metadata": {},
+      "topics": [
+        "Training and learning"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-9bdd89c91d00",
+      "title": "Aura Genesis Protocol Game Design Document V2",
+      "filename": "Aura_Genesis_Protocol_Game_Design_Document_V2.pdf",
+      "url": "documents/originals/Aura_Genesis_Protocol_Game_Design_Document_V2.pdf",
+      "textUrl": "documents/text/Aura_Genesis_Protocol_Game_Design_Document_V2.pdf.txt",
+      "format": "PDF",
+      "bytes": 755061,
+      "sha256": "9bdd89c91d002ed39f03abf23177f127f5147535133229087b0620e61d826a54",
+      "pages": 40,
+      "metadata": {},
+      "topics": [
+        "Training and learning"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-ecc1a96e88ea",
+      "title": "Aura of Intelligence Adaptive Whole of Life Support",
+      "filename": "Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+      "url": "documents/originals/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx",
+      "textUrl": "documents/text/Aura_of_Intelligence_Adaptive_Whole_of_Life_Support.docx.txt",
+      "format": "DOCX",
+      "bytes": 68043,
+      "sha256": "ecc1a96e88ea0364378601379f96b8156d08b06045fc57bff433d113aca68822",
+      "pages": null,
+      "metadata": {
+        "title": "Aura of Intelligence for Adaptive Whole of Life Support",
+        "creator": "Luke Nathan Hayes",
+        "created": "2013-12-23T23:15:00Z",
+        "modified": "2013-12-23T23:15:00Z"
+      },
+      "topics": [
+        "Local services and resilience"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-6d0866a7bb05",
+      "title": "Aura of Intelligence Disaster Resilience and Recovery",
+      "filename": "Aura_of_Intelligence_Disaster_Resilience_and_Recovery.docx",
+      "url": "documents/originals/Aura_of_Intelligence_Disaster_Resilience_and_Recovery.docx",
+      "textUrl": "documents/text/Aura_of_Intelligence_Disaster_Resilience_and_Recovery.docx.txt",
+      "format": "DOCX",
+      "bytes": 74943,
+      "sha256": "6d0866a7bb057717bf2ed6ce47b4c4f4bc762717560aa7c598171a895295bb39",
+      "pages": null,
+      "metadata": {
+        "title": "Aura of Intelligence for Disaster Resilience and Recovery",
+        "creator": "Luke Nathan Hayes",
+        "created": "2013-12-23T23:15:00Z",
+        "modified": "2013-12-23T23:15:00Z"
+      },
+      "topics": [
+        "Local services and resilience"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-811f7690e569",
+      "title": "Aura of Intelligence Tourism and Domestic Travel",
+      "filename": "Aura_of_Intelligence_Tourism_and_Domestic_Travel.docx",
+      "url": "documents/originals/Aura_of_Intelligence_Tourism_and_Domestic_Travel.docx",
+      "textUrl": "documents/text/Aura_of_Intelligence_Tourism_and_Domestic_Travel.docx.txt",
+      "format": "DOCX",
+      "bytes": 78042,
+      "sha256": "811f7690e5690af08f74fec4e1031ffe517dd6a6fd0976bd248e006ee56cbe22",
+      "pages": null,
+      "metadata": {
+        "title": "Aura of Intelligence for Tourism and Domestic Travel",
+        "creator": "Luke Nathan Hayes",
+        "created": "2013-12-23T23:15:00Z",
+        "modified": "2013-12-23T23:15:00Z"
+      },
+      "topics": [
+        "Local services and resilience"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-13bb521a9f75",
+      "title": "Aura Teacher Training 60 Days",
+      "filename": "Aura_Teacher_Training_60_Days.pdf",
+      "url": "documents/originals/Aura_Teacher_Training_60_Days.pdf",
+      "textUrl": "documents/text/Aura_Teacher_Training_60_Days.pdf.txt",
+      "format": "PDF",
+      "bytes": 458131,
+      "sha256": "13bb521a9f754aedb2cb88c5af981efa778bd7ec844297d92d7256534ea2418c",
+      "pages": 60,
+      "metadata": {},
+      "topics": [
+        "Training and learning"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-56eb762e28b1",
+      "title": "C-Hour-Joyful-Responsible-Abundance-Plan",
+      "filename": "C-Hour-Joyful-Responsible-Abundance-Plan.pdf",
+      "url": "documents/originals/C-Hour-Joyful-Responsible-Abundance-Plan.pdf",
+      "textUrl": "documents/text/C-Hour-Joyful-Responsible-Abundance-Plan.pdf.txt",
+      "format": "PDF",
+      "bytes": 455417,
+      "sha256": "56eb762e28b1a4c759312694035ebc9bb8f87b3ce045b4d120d76b8c934542db",
+      "pages": 43,
+      "metadata": {},
+      "topics": [
+        "Community and participation"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-1d936a8432cb",
+      "title": "Do Not Put All Our Eggs in One Basket",
+      "filename": "Do Not Put All Our Eggs in One Basket.docx",
+      "url": "documents/originals/Do Not Put All Our Eggs in One Basket.docx",
+      "textUrl": "documents/text/Do Not Put All Our Eggs in One Basket.docx.txt",
+      "format": "DOCX",
+      "bytes": 41427,
+      "sha256": "1d936a8432cb88c323010b0ca01fc497c8318c73356e63b49a6b2edf1c8c54c1",
+      "pages": null,
+      "metadata": {
+        "created": "1970-01-01T00:00:00Z",
+        "modified": "1970-01-01T00:00:00Z"
+      },
+      "topics": [
+        "Compute and sovereignty"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-126f13dcdba6",
+      "title": "Escape-Room-Network-Business-Plan (1)",
+      "filename": "Escape-Room-Network-Business-Plan (1).pdf",
+      "url": "documents/originals/Escape-Room-Network-Business-Plan (1).pdf",
+      "textUrl": "documents/text/Escape-Room-Network-Business-Plan (1).pdf.txt",
+      "format": "PDF",
+      "bytes": 4923834,
+      "sha256": "126f13dcdba6db00f650af895a5b5766c69d8b324dfc98f01f972dc234103c57",
+      "pages": 27,
+      "metadata": {
+        "title": "Escape Room Team Building ROUND ONE",
+        "author": "Luke Nathan Hayes",
+        "creationDate": "D:20261030135645+10'00'",
+        "modDate": "D:20261030135645+10'00'"
+      },
+      "topics": [
+        "Local services and resilience"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-f62ae877f90e",
+      "title": "Fiji Australia Vuvale Union Submission Luke Nathan Hayes 2026",
+      "filename": "Fiji_Australia_Vuvale_Union_Submission_Luke_Nathan_Hayes_2026.docx",
+      "url": "documents/originals/Fiji_Australia_Vuvale_Union_Submission_Luke_Nathan_Hayes_2026.docx",
+      "textUrl": "documents/text/Fiji_Australia_Vuvale_Union_Submission_Luke_Nathan_Hayes_2026.docx.txt",
+      "format": "DOCX",
+      "bytes": 52947,
+      "sha256": "f62ae877f90e437583d9ecc2db29f3b11f20253c05b6feda573d7e694c3e8af0",
+      "pages": null,
+      "metadata": {
+        "title": "Fiji-Australia Vuvale Union: Building Economies - Life, Action and Unity through Joyful Responsible Abundance",
+        "creator": "Luke Nathan Hayes",
+        "created": "2013-12-23T23:15:00Z",
+        "modified": "2026-08-29T12:04:00Z"
+      },
+      "topics": [
+        "Community and participation"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-98808995041d",
+      "title": "Installing-the-Missing-Middle-Plan",
+      "filename": "Installing-the-Missing-Middle-Plan.docx",
+      "url": "documents/originals/Installing-the-Missing-Middle-Plan.docx",
+      "textUrl": "documents/text/Installing-the-Missing-Middle-Plan.docx.txt",
+      "format": "DOCX",
+      "bytes": 392914,
+      "sha256": "98808995041d5517ebc9bb481de59e19e6a2695124324dc1d378a51e645c9640",
+      "pages": null,
+      "metadata": {
+        "title": "Installing the Missing Middle",
+        "creator": "Luke Nathan Hayes",
+        "created": "2013-12-23T23:15:00Z",
+        "modified": "2026-11-23T15:18:00Z"
+      },
+      "topics": [
+        "Compute and sovereignty"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-358c889bf48d",
+      "title": "Installing-the-Missing-Middle-Plan",
+      "filename": "Installing-the-Missing-Middle-Plan.pdf",
+      "url": "documents/originals/Installing-the-Missing-Middle-Plan.pdf",
+      "textUrl": "documents/text/Installing-the-Missing-Middle-Plan.pdf.txt",
+      "format": "PDF",
+      "bytes": 561262,
+      "sha256": "358c889bf48df051d4efcda2043d59ce8c20a060b7e30885af86af8dd8266f4b",
+      "pages": 21,
+      "metadata": {
+        "title": "Installing the Missing Middle",
+        "author": "Luke Nathan Hayes",
+        "creationDate": "D:20261029102747Z'"
+      },
+      "topics": [
+        "Compute and sovereignty"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-0742adaa24d1",
+      "title": "Luke Hayes and the Systems for Joyful Responsible Abundance",
+      "filename": "Luke_Hayes_and_the_Systems_for_Joyful_Responsible_Abundance.docx",
+      "url": "documents/originals/Luke_Hayes_and_the_Systems_for_Joyful_Responsible_Abundance.docx",
+      "textUrl": "documents/text/Luke_Hayes_and_the_Systems_for_Joyful_Responsible_Abundance.docx.txt",
+      "format": "DOCX",
+      "bytes": 109280,
+      "sha256": "0742adaa24d1ee7072873382bdebcd464560dd712a57fbd79f3c5aa5e01fd97a",
+      "pages": null,
+      "metadata": {
+        "title": "Luke Hayes and the Systems for Joyful Responsible Abundance",
+        "creator": "Luke Catalyst Nathan Hayes",
+        "created": "2013-12-23T23:15:00Z",
+        "modified": "2013-12-23T23:15:00Z"
+      },
+      "topics": [
+        "Community and participation"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-39ee82317355",
+      "title": "Luke Hayes and the Systems for Joyful Responsible Abundance Voice Reading Edition",
+      "filename": "Luke_Hayes_and_the_Systems_for_Joyful_Responsible_Abundance_Voice_Reading_Edition.docx",
+      "url": "documents/originals/Luke_Hayes_and_the_Systems_for_Joyful_Responsible_Abundance_Voice_Reading_Edition.docx",
+      "textUrl": "documents/text/Luke_Hayes_and_the_Systems_for_Joyful_Responsible_Abundance_Voice_Reading_Edition.docx.txt",
+      "format": "DOCX",
+      "bytes": 109892,
+      "sha256": "39ee82317355a11b8f3b6b2429311c6c056c7d3d86f5c011fc03bf9b43cebe73",
+      "pages": null,
+      "metadata": {
+        "title": "Luke Hayes and the Systems for Joyful Responsible Abundance Voice Reading Edition",
+        "creator": "Luke Catalyst Nathan Hayes",
+        "created": "2013-12-23T23:15:00Z",
+        "modified": "2013-12-23T23:15:00Z"
+      },
+      "topics": [
+        "Community and participation"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-60291502aa0f",
+      "title": "Sovereign Space Builder  Full System Specification",
+      "filename": "Sovereign Space Builder_ Full System Specification.pdf",
+      "url": "documents/originals/Sovereign Space Builder_ Full System Specification.pdf",
+      "textUrl": "documents/text/Sovereign Space Builder_ Full System Specification.pdf.txt",
+      "format": "PDF",
+      "bytes": 923576,
+      "sha256": "60291502aa0faca90af9bc8e9893d8aa91a17b94bb75d8fec47c61cfea65a173",
+      "pages": 64,
+      "metadata": {
+        "title": "Sovereign Space Builder: Full System Specification"
+      },
+      "topics": [
+        "Compute and sovereignty"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-5bf89cf347e4",
+      "title": "Straddie Sovereign Wealth Fund & “Civilisation of Sand” – Research Brief (-4m)",
+      "filename": "Straddie Sovereign Wealth Fund & “Civilisation of Sand” – Research Brief (-4m).pdf",
+      "url": "documents/originals/Straddie Sovereign Wealth Fund & “Civilisation of Sand” – Research Brief (-4m).pdf",
+      "textUrl": "documents/text/Straddie Sovereign Wealth Fund & “Civilisation of Sand” – Research Brief (-4m).pdf.txt",
+      "format": "PDF",
+      "bytes": 374559,
+      "sha256": "5bf89cf347e486d788529aa95ba393f709c6df42c0635318b8101eb529884f77",
+      "pages": 25,
+      "metadata": {
+        "title": "Straddie Sovereign Wealth Fund & “Civilisation of Sand” – Research Brief",
+        "author": "ChatGPT Deep Research",
+        "creationDate": "D:20250713011304-07'00'",
+        "modDate": "D:20250713011304-07'00'"
+      },
+      "topics": [
+        "Compute and sovereignty"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-4622c534ceb4",
+      "title": "superintelligence-and-australian-sovereignty",
+      "filename": "superintelligence-and-australian-sovereignty.docx",
+      "url": "documents/originals/superintelligence-and-australian-sovereignty.docx",
+      "textUrl": "documents/text/superintelligence-and-australian-sovereignty.docx.txt",
+      "format": "DOCX",
+      "bytes": 92477,
+      "sha256": "4622c534ceb4a6d9bfa939543360bad7df67d5a2fca51b8ee7c39671e1687652",
+      "pages": null,
+      "metadata": {
+        "title": "The Super Intelligence race and Australian sovereignty",
+        "creator": "Prepared for Luke Nathan Hayes",
+        "created": "2026-11-05T00:00:00Z",
+        "modified": "2026-11-05T00:00:00Z"
+      },
+      "topics": [
+        "Compute and sovereignty"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-0f1e22a671f0",
+      "title": "UNGA81 Joyful Responsible Abundance Refined",
+      "filename": "UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+      "url": "documents/originals/UNGA81_Joyful_Responsible_Abundance_Refined.pdf",
+      "textUrl": "documents/text/UNGA81_Joyful_Responsible_Abundance_Refined.pdf.txt",
+      "format": "PDF",
+      "bytes": 112210,
+      "sha256": "0f1e22a671f010a9b9e285aa52c9c81e7d0469c422ce535bb5eee7f2e4555f14",
+      "pages": 8,
+      "metadata": {},
+      "topics": [
+        "Community and participation"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-ba12692097ec",
+      "title": "Verse Box Trial Proposal Version 1",
+      "filename": "Verse_Box_Trial_Proposal_Version_1.pdf",
+      "url": "documents/originals/Verse_Box_Trial_Proposal_Version_1.pdf",
+      "textUrl": "documents/text/Verse_Box_Trial_Proposal_Version_1.pdf.txt",
+      "format": "PDF",
+      "bytes": 112941,
+      "sha256": "ba12692097ecdcb2385d022e83b9d4e9e4e1bcf665702dae444ebfafb6a99fb7",
+      "pages": 26,
+      "metadata": {
+        "title": "Verse Box: A fair go in the age of superintelligence",
+        "author": "Luke Nathan Hayes / Aura of Intelligence"
+      },
+      "topics": [
+        "System design"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    },
+    {
+      "id": "DOC-f3808a7e5726",
+      "title": "Web3 Sensorium for Science Debate",
+      "filename": "Web3 Sensorium for Science Debate.pdf",
+      "url": "documents/originals/Web3 Sensorium for Science Debate.pdf",
+      "textUrl": "documents/text/Web3 Sensorium for Science Debate.pdf.txt",
+      "format": "PDF",
+      "bytes": 604459,
+      "sha256": "f3808a7e57262f416d792639080e68b6010fcb1c53573cac9d8ea9d829a30122",
+      "pages": 37,
+      "metadata": {
+        "title": "Web3 Sensorium for Science Debate"
+      },
+      "topics": [
+        "Local services and resilience"
+      ],
+      "extraction": "text available",
+      "origin": "User supplied project document"
+    }
+  ]
+}

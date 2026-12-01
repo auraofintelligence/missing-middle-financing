@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#163e3a">
+  <meta name="description" content="Explore community ownership of shared computing, labs and learning. Connected finance, award-based work, training and agreement calculators for Installing the Missing Middle.">
+  <meta property="og:title" content="Missing Middle Financing">
+  <meta property="og:description" content="Community-owned capability. A local financial plan you can understand and change.">
+  <meta property="og:type" content="website">
+  <title>Missing Middle Financing | Community-owned capability</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/site.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the report</a>
+  <header class="site-header">
+    <a href="#report" class="brand" aria-label="Missing Middle Financing home"><img src="favicon.svg" width="42" height="42" alt=""><span>Missing Middle<strong>Financing</strong></span></a>
+    <nav aria-label="Main navigation" id="main-nav">
+      <a href="#report" data-page="report">The report</a>
+      <a href="#node" data-page="node">Your node</a>
+      <a href="#people" data-page="people">People & learning</a>
+      <a href="#agreements" data-page="agreements">Agreements</a>
+      <a href="#evidence" data-page="evidence">Evidence</a>
+      <a href="#documents" data-page="documents">Documents</a>
+    </nav>
+    <a class="repository-link" href="https://github.com/auraofintelligence/missing-middle-financing" target="_blank" rel="noopener">GitHub</a>
+  </header>
+  <div class="plan-bar" id="plan-bar">
+    <div class="plan-identity"><span class="eyebrow">YOUR WORKING PLAN</span><span id="plan-name">My local node</span><span class="quiet" id="save-status">Saved on this device</span></div>
+    <div class="plan-actions">
+      <button class="button small ghost" data-action="open-examples">Choose an example</button>
+      <button class="button small ghost" data-action="import">Open a plan</button>
+      <button class="button small primary" data-action="save-plan">Save plan</button>
+      <button class="button small outline" data-action="spreadsheet">Spreadsheet · XML</button>
+    </div>
+  </div>
+  <main id="main" tabindex="-1"><div class="loading-state"><span class="eyebrow">INSTALLING THE MISSING MIDDLE</span><h1>A local share in the AI age.</h1><p>Preparing the connected calculators and your document library.</p></div></main>
+  <footer class="site-footer"><div><strong>Installing the Missing Middle</strong><p>A community research laboratory, learning place and productive computing utility, by design.</p><p class="fine">Ready SET Co-op · Strange But True · Aura of Intelligence</p></div><div class="footer-links"><a href="#documents">Source documents</a><a href="#evidence">Laws and references</a><a href="#licence">Strange But True licence</a><a href="https://readysetco-op.com/" target="_blank" rel="noopener">Ready SET Co-op</a></div><p class="fine footer-date">Edition 2 · 1 December 2026<br>Amounts in Australian dollars, excluding recoverable GST.</p></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="examples-dialog" aria-labelledby="examples-title"><div class="dialog-top"><div><span class="eyebrow">START FROM A DIFFERENT ARRANGEMENT</span><h2 id="examples-title">Choose a starting point</h2></div><button class="icon-button" data-action="close-dialog" aria-label="Close examples">×</button></div><p>Each example is editable. Save your current plan before replacing it.</p><div id="example-list" class="example-list"></div><div class="dialog-bottom"><button class="button outline" data-action="save-plan">Save current plan</button><button class="button ghost" data-action="close-dialog">Keep working here</button></div></dialog>
+  <input id="import-file" type="file" accept=".json,.xml" hidden>
+  <noscript><section class="page-section"><h2>Use the interactive report</h2><p>Enable JavaScript to change the calculators. Original documents are available in the <a href="https://github.com/auraofintelligence/missing-middle-financing/tree/main/public/documents/originals">repository’s source document folder</a>.</p></section></noscript>
+</body>
+</html>

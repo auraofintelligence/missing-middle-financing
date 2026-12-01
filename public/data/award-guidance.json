@@ -1,0 +1,286 @@
+{
+  "updatedAt": "2026-12-01",
+  "title": "Paid work: verified award base plus 0–15%",
+  "policy": {
+    "base": "The applicable award or enterprise-agreement classification for the actual work.",
+    "premiumMinPct": 0,
+    "premiumMaxPct": 15,
+    "premiumExplanation": "The co-operative chooses a premium between 0% and 15% above the verified base rate. Required entitlements and any higher legally binding minimum remain payable.",
+    "rateDefault": null,
+    "rateStatus": "No role has a verified pay rate in this planning dataset.",
+    "superPct": 12,
+    "superBasis": "Qualifying earnings for payments from 1 July 2026; verify each component and worker.",
+    "superTiming": "Generally received by the fund within seven business days after payday; check statutory exceptions.",
+    "cHour": "Community participation has its own ledger and purpose. Employment status follows the actual relationship; employee hours and required employee training belong in payroll."
+  },
+  "costInputs": [
+    {
+      "key": "awardRate",
+      "label": "Verified ordinary hourly base",
+      "unit": "AUD/hour",
+      "default": null,
+      "meaning": "The current minimum for the identified award or agreement and classification.",
+      "evidence": "Award clause or pay guide, effective date, duties and classification review."
+    },
+    {
+      "key": "premiumPct",
+      "label": "Co-operative pay premium",
+      "unit": "%",
+      "minimum": 0,
+      "maximum": 15,
+      "meaning": "The chosen addition to the verified base hourly rate.",
+      "evidence": "Approved remuneration policy and employment contract."
+    },
+    {
+      "key": "paidHours",
+      "label": "Paid hours",
+      "unit": "hours/year",
+      "meaning": "Paid ordinary hours, including required work-related training; paid annual leave is already within ordinary full-year pay for permanent employees.",
+      "evidence": "Employment fraction, work pattern and roster."
+    },
+    {
+      "key": "casualLoadingPct",
+      "label": "Casual loading",
+      "unit": "%",
+      "meaning": "The casual loading required by the applicable instrument, with its specified interaction with other rates.",
+      "evidence": "Current award or agreement and employment type."
+    },
+    {
+      "key": "penaltiesAnnual",
+      "label": "Overtime, penalties and allowances",
+      "unit": "AUD/year",
+      "meaning": "Additional annual costs from the actual roster, duties and industrial instrument.",
+      "evidence": "Roster-based pay calculation; do not simply apply every loading to all hours."
+    },
+    {
+      "key": "leaveLoadingPct",
+      "label": "Applicable leave loading",
+      "unit": "%",
+      "meaning": "Loading on the relevant leave payments where required, separate from the ordinary paid leave already included in salary.",
+      "evidence": "Award or agreement and applicable leave hours."
+    },
+    {
+      "key": "superEarningsPct",
+      "label": "Share of modelled pay treated as qualifying earnings",
+      "unit": "%",
+      "meaning": "A planning allocation of wage components to the super calculation; final payroll must use the statutory component-by-component rules.",
+      "evidence": "Payroll earnings mapping and worker eligibility."
+    },
+    {
+      "key": "employerCostAllowance",
+      "label": "Other employer costs",
+      "unit": "AUD/year or selected %",
+      "meaning": "Workers compensation, applicable payroll tax, recruitment, training, leave cover and other identified costs.",
+      "evidence": "Insurance quote, payroll-tax grouping assessment and staffing plan."
+    }
+  ],
+  "roles": [
+    {
+      "id": "ROLE-01",
+      "name": "AI, software, engineering or scientific professional",
+      "candidateSourceIds": [
+        "AWARD-01"
+      ],
+      "classification": null,
+      "rateAUD": null,
+      "rateVerified": false,
+      "check": "Confirm professional duties, qualifications or equivalent experience and award coverage."
+    },
+    {
+      "id": "ROLE-02",
+      "name": "VET trainer, assessor or post-secondary teacher",
+      "candidateSourceIds": [
+        "AWARD-02"
+      ],
+      "classification": null,
+      "rateAUD": null,
+      "rateVerified": false,
+      "check": "Confirm provider industry, teaching duties, classification, workload provisions and any enterprise agreement."
+    },
+    {
+      "id": "ROLE-03",
+      "name": "Administration, membership and finance support",
+      "candidateSourceIds": [
+        "AWARD-03",
+        "AWARD-02"
+      ],
+      "classification": null,
+      "rateAUD": null,
+      "rateVerified": false,
+      "check": "Confirm mainly clerical duties and whether an industry award supplies the appropriate classification."
+    },
+    {
+      "id": "ROLE-04",
+      "name": "Electrical, electronic or communications installation",
+      "candidateSourceIds": [
+        "AWARD-04"
+      ],
+      "classification": null,
+      "rateAUD": null,
+      "rateVerified": false,
+      "check": "Check contracting coverage, trade or apprentice classification, licences, travel, tools and on-call obligations."
+    },
+    {
+      "id": "ROLE-05",
+      "name": "Physical-security service",
+      "candidateSourceIds": [
+        "AWARD-05"
+      ],
+      "classification": null,
+      "rateAUD": null,
+      "rateVerified": false,
+      "check": "Check industry and employment arrangement; in-house security needs its own coverage assessment."
+    },
+    {
+      "id": "ROLE-06",
+      "name": "Cyber operations, lab support or deployment technician",
+      "candidateSourceIds": [
+        "AWARD-01",
+        "AWARD-04"
+      ],
+      "classification": null,
+      "rateAUD": null,
+      "rateVerified": false,
+      "check": "These are investigation starting points. Technical duties may require a different award; identify the employer industry and actual work first."
+    },
+    {
+      "id": "ROLE-07",
+      "name": "Community facilitator or member-service worker",
+      "candidateSourceIds": [],
+      "classification": null,
+      "rateAUD": null,
+      "rateVerified": false,
+      "check": "Assess actual services and employer industry to find coverage; do not assign an award from the title alone."
+    }
+  ],
+  "process": [
+    "Write the actual duties and employer industry.",
+    "Check an enterprise agreement and relevant award coverage.",
+    "Select classification, employment type and current rate.",
+    "Apply the chosen 0–15% premium.",
+    "Cost the roster and all applicable entitlements.",
+    "Verify super, insurance, payroll tax and payment timing."
+  ],
+  "sources": [
+    {
+      "id": "AWARD-01",
+      "title": "Professional Employees Award 2020",
+      "code": "MA000065",
+      "url": "https://www.fairwork.gov.au/awards-and-agreements/awards/award-summary/ma000065-summary",
+      "type": "award-guidance",
+      "sections": [
+        "Coverage and professional definitions",
+        "Classification and pay clauses in the current award"
+      ],
+      "note": "Assess professional IT, engineering and scientific duties, qualifications or equivalent experience, industry coverage and exclusions.",
+      "checkedAt": "2026-12-01",
+      "jurisdiction": "Commonwealth",
+      "rateVerified": false
+    },
+    {
+      "id": "AWARD-02",
+      "title": "Educational Services (Post-Secondary Education) Award 2020",
+      "code": "MA000075",
+      "url": "https://awards.fairwork.gov.au/MA000075.html",
+      "type": "modern-award",
+      "sections": [
+        "clause 4: coverage",
+        "Schedules A, B and C: classification structures"
+      ],
+      "note": "A candidate for covered post-secondary VET, teaching and support roles; use the actual employer and duties.",
+      "checkedAt": "2026-12-01",
+      "jurisdiction": "Commonwealth",
+      "rateVerified": false
+    },
+    {
+      "id": "AWARD-03",
+      "title": "Clerks—Private Sector Award 2020",
+      "code": "MA000002",
+      "url": "https://awards.fairwork.gov.au/ma000002.html",
+      "type": "modern-award",
+      "sections": [
+        "clause 4: coverage",
+        "clause 16: minimum rates",
+        "Schedule A: classifications"
+      ],
+      "note": "A candidate for mainly clerical private-sector work; an applicable industry award can instead provide clerical classifications.",
+      "checkedAt": "2026-12-01",
+      "jurisdiction": "Commonwealth",
+      "rateVerified": false
+    },
+    {
+      "id": "AWARD-04",
+      "title": "Electrical, Electronic and Communications Contracting Award 2020",
+      "code": "MA000025",
+      "url": "https://awards.fairwork.gov.au/MA000025.html",
+      "type": "modern-award",
+      "sections": [
+        "clause 4: coverage",
+        "clause 16: minimum rates and classifications",
+        "clause 18: allowances",
+        "clause 20: overtime and penalties"
+      ],
+      "note": "Check the contracting industry and actual work. Electrical licensing is a separate requirement.",
+      "checkedAt": "2026-12-01",
+      "jurisdiction": "Commonwealth",
+      "rateVerified": false
+    },
+    {
+      "id": "AWARD-05",
+      "title": "Security Services Industry Award 2020",
+      "code": "MA000016",
+      "url": "https://awards.fairwork.gov.au/MA000016.html",
+      "type": "modern-award",
+      "sections": [
+        "clause 4: coverage",
+        "Schedule A: classifications",
+        "clauses 15, 17, 19 and 20: rates, allowances, overtime and penalties"
+      ],
+      "note": "A candidate for covered physical-security service work; a cyber role or any in-house guard is not automatically covered.",
+      "checkedAt": "2026-12-01",
+      "jurisdiction": "Commonwealth",
+      "rateVerified": false
+    },
+    {
+      "id": "AWARD-06",
+      "title": "Queensland payroll tax rates and grouping",
+      "code": null,
+      "url": "https://qro.qld.gov.au/payroll-tax/calculate/rates-thresholds/",
+      "type": "regulator-guidance",
+      "sections": [
+        "Rates and thresholds",
+        "Grouping"
+      ],
+      "note": "Estimate from taxable wages and the relevant group, deductions and levies. Separate entities can be grouped.",
+      "relatedUrls": [
+        "https://qro.qld.gov.au/payroll-tax/grouping/overview/"
+      ],
+      "checkedAt": "2026-12-01",
+      "jurisdiction": "Queensland",
+      "rateVerified": false
+    },
+    {
+      "id": "AWARD-07",
+      "title": "WorkCover Queensland — Insurance and premium",
+      "code": null,
+      "url": "https://www.workcoverqld.com.au/insurance-and-premium",
+      "type": "regulator-guidance",
+      "sections": [
+        "Employer cover and premiums"
+      ],
+      "note": "Use the actual worker coverage and premium basis rather than treating insurance as part of the award wage.",
+      "checkedAt": "2026-12-01",
+      "jurisdiction": "Queensland",
+      "rateVerified": false
+    }
+  ],
+  "legalSourceIds": [
+    "LEG-10",
+    "LEG-11",
+    "LEG-12",
+    "LEG-13",
+    "LEG-22",
+    "LEG-23",
+    "LEG-44"
+  ]
+}

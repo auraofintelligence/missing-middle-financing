@@ -1,0 +1,1522 @@
+{
+  "updatedAt": "2026-12-01",
+  "schemaVersion": "1.0",
+  "scope": "Australian community compute financing, with Queensland pilot implementation and Commonwealth funding. Each record identifies a relevant legal or programme question; applicability must be established for the particular entity and transaction.",
+  "currency": "AUD",
+  "sourcePolicy": "Official legislation, regulators, government programme administrators and public audit evidence. Summaries are paraphrases; full official texts are not bundled in this registry.",
+  "effectiveDatePolicy": "An effectiveDate is supplied only where a relevant commencement or observed compilation date was identified. checkedAt records research, not a certification that every section has been legally reviewed.",
+  "sources": [
+    {
+      "id": "LEG-01",
+      "title": "Co-operatives National Law (Queensland)",
+      "topic": "Co-operative ownership and capital",
+      "type": "law",
+      "jurisdiction": "Queensland",
+      "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2020-cnl",
+      "sections": [
+        "ss 17–19: registration and co-operative types",
+        "ss 145–146: active membership",
+        "ss 345–354: co-operative capital units",
+        "ss 355–359: surplus and assets"
+      ],
+      "summary": "The registered rules determine membership, share capital and permitted distributions. CCUs have their own issue, approval and redemption requirements; holding a CCU alone does not make its holder a member.",
+      "appliesWhen": [
+        "A Queensland co-operative owns, operates or finances a node."
+      ],
+      "modelImplications": [
+        "Choose distributing or non-distributing rules before promising member returns.",
+        "Record member shares, CCUs, debt and service subscriptions separately.",
+        "Model CCU redemption timing from approved issue terms."
+      ],
+      "agentTasks": [
+        "Map proposed member benefits to registered rules.",
+        "Prepare CCU terms, member resolution and Registrar submission where applicable."
+      ],
+      "tags": [
+        "cooperative-governance",
+        "member-capital",
+        "capital-units"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "authorityNote": "Applied in Queensland by s 4 of the Co-operatives National Law Act 2020; use the Queensland applied law and local application provisions.",
+      "isProposal": false,
+      "authorityLevel": "primary-legislation"
+    },
+    {
+      "id": "LEG-02",
+      "title": "Co-operatives National Regulation (Queensland)",
+      "topic": "Co-operative financing definitions",
+      "type": "regulation",
+      "jurisdiction": "Queensland",
+      "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2013-cnr",
+      "sections": [
+        "reg 1.3: prescribed documents excluded from debenture definition",
+        "Financial reporting and disclosure provisions relevant to the instrument"
+      ],
+      "summary": "The regulation supplies prescribed exceptions and requirements alongside the National Law. Instrument classification depends on the actual terms and recipient, including any relevant prescribed exclusion.",
+      "appliesWhen": [
+        "A co-operative raises financial accommodation or issues securities."
+      ],
+      "modelImplications": [
+        "Do not infer an offer exemption merely from a fixed return or a community purpose."
+      ],
+      "agentTasks": [
+        "Classify the instrument and document the exact relied-on exclusion or disclosure route."
+      ],
+      "tags": [
+        "capital-units",
+        "securities-offers",
+        "cooperative-governance"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "isProposal": false,
+      "authorityLevel": "delegated-legislation"
+    },
+    {
+      "id": "LEG-03",
+      "title": "Corporations Act 2001",
+      "topic": "Investment offers and financial services",
+      "type": "law",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.legislation.gov.au/C2004A00818/latest/text",
+      "sections": [
+        "Chapter 5C: managed investment schemes",
+        "Part 6D.2 and s 708: disclosure and exclusions",
+        "s 761G: retail/wholesale classification",
+        "s 911A: financial services licensing"
+      ],
+      "summary": "The legal structure, investor category and activity determine disclosure, scheme and licensing obligations. A capped return changes economics but does not itself establish an offer or licensing exemption.",
+      "appliesWhen": [
+        "An offer, pooled investment or financial service falls within the Act; consider interactions with co-operative legislation."
+      ],
+      "modelImplications": [
+        "Keep proposed investments unavailable for subscription until the chosen lawful offer route and issuer authority are settled."
+      ],
+      "agentTasks": [
+        "Prepare an instrument-classification memo.",
+        "Identify retail/wholesale evidence, disclosure documents and any required licence or authorised service provider."
+      ],
+      "tags": [
+        "securities-offers",
+        "capital-units",
+        "secured-loans"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "versionNote": "The source index showed a compilation transition at 30 November 2026. Resolve the latest operative compilation before relying on an offer provision.",
+      "isProposal": false,
+      "authorityLevel": "primary-legislation"
+    },
+    {
+      "id": "LEG-04",
+      "title": "Personal Property Securities Act 2009",
+      "topic": "Loan security and priority",
+      "type": "law",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.legislation.gov.au/C2009A00130/latest/text",
+      "sections": [
+        "s 12: security interests",
+        "ss 19–21: attachment, enforceability and perfection",
+        "s 55: default priority rules"
+      ],
+      "summary": "Security over equipment and other personal property requires a properly identified interest, enforceable documentation and the relevant perfection and priority steps.",
+      "appliesWhen": [
+        "A financier, equipment lessor or supplier takes a security interest."
+      ],
+      "modelImplications": [
+        "Model secured and unsecured tranches separately, including enforcement and priority terms."
+      ],
+      "agentTasks": [
+        "Search collateral and debtor details.",
+        "Prepare security agreement, registration, priority arrangements and release workflow."
+      ],
+      "tags": [
+        "secured-loans",
+        "capital-control"
+      ],
+      "effectiveDate": "2024-10-14",
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "dateMeaning": "Latest compilation commencement observed",
+      "isProposal": false,
+      "authorityLevel": "primary-legislation"
+    },
+    {
+      "id": "LEG-05",
+      "title": "Income Tax Assessment Act 1997 — income-tax exemption",
+      "topic": "Entity tax status",
+      "type": "law",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.legislation.gov.au/C2004A05138/latest/text",
+      "sections": [
+        "Division 50",
+        "ss 50-1, 50-5 and 50-47",
+        "ss 50-50 to 50-70 as applicable",
+        "Subdivision 50-B"
+      ],
+      "summary": "Exemption depends on an eligible entity category and its conditions. Charitable, educational or scientific purposes require the relevant statutory tests and, where applicable, registration and endorsement.",
+      "appliesWhen": [
+        "An entity claims that its ordinary or statutory income is exempt."
+      ],
+      "modelImplications": [
+        "Set tax exemption only for an identified entity with a documented legal basis.",
+        "Keep taxable trading entities and exempt recipients distinct in the accounts."
+      ],
+      "agentTasks": [
+        "Test entity purpose, activities, governing rules, distributions and endorsement requirements."
+      ],
+      "tags": [
+        "charity-tax",
+        "cooperative-governance"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "isProposal": false,
+      "authorityLevel": "primary-legislation"
+    },
+    {
+      "id": "LEG-06",
+      "title": "ACNC — Not-for-profit requirement",
+      "topic": "Not-for-profit governance",
+      "type": "regulator-guidance",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.acnc.gov.au/for-charities/start-charity/not-for-profit",
+      "sections": [
+        "Not-for-profit governing documents and operation"
+      ],
+      "summary": "A not-for-profit may earn a surplus and pay reasonable operating costs, but applies its resources to its purposes rather than distributing private profits to members.",
+      "appliesWhen": [
+        "A charitable or other not-for-profit entity forms part of the ownership or service structure."
+      ],
+      "modelImplications": [
+        "Describe the actual beneficiary and purpose of each payment.",
+        "Member dividends and charitable funding need a structure consistent with each entity’s rules."
+      ],
+      "agentTasks": [
+        "Review purpose, non-distribution and winding-up clauses.",
+        "Document arm’s-length related-entity transactions."
+      ],
+      "tags": [
+        "charity-tax",
+        "cooperative-governance"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "isProposal": false,
+      "authorityLevel": "official-guidance"
+    },
+    {
+      "id": "LEG-07",
+      "title": "ATO — Deductible gift recipient endorsement",
+      "topic": "Tax-deductible gifts",
+      "type": "regulator-guidance",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.ato.gov.au/businesses-and-organisations/not-for-profit-organisations/getting-started/getting-endorsed-for-tax-concessions-or-as-a-dgr/is-my-organisation-eligible-for-dgr-endorsement",
+      "sections": [
+        "Income Tax Assessment Act 1997 Division 30",
+        "Applicable DGR category and endorsement conditions"
+      ],
+      "summary": "DGR status comes from an eligible endorsed category or specific tax-law listing. Charity registration and income-tax exemption are separate questions from donor deductibility.",
+      "appliesWhen": [
+        "A donor is offered an income-tax deduction for a contribution."
+      ],
+      "modelImplications": [
+        "Show donation deductibility only for the identified endorsed recipient or fund and qualifying gift.",
+        "Sponsorship providing commercial benefits needs its own tax treatment."
+      ],
+      "agentTasks": [
+        "Verify ABN, endorsement scope, relevant category and receipt wording."
+      ],
+      "tags": [
+        "charity-tax",
+        "philanthropy"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "relatedUrls": [
+        "https://www.acnc.gov.au/tools/factsheets/deductible-gift-recipients-dgr-and-acnc"
+      ],
+      "isProposal": false,
+      "authorityLevel": "official-guidance"
+    },
+    {
+      "id": "LEG-08",
+      "title": "Income Tax Assessment Act 1936 — co-operative companies",
+      "topic": "Co-operative tax treatment",
+      "type": "law",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.legislation.gov.au/C1936A00027/latest/text",
+      "sections": [
+        "ss 117–120",
+        "s 118: member business test",
+        "s 120(1)(c): restricted government-loan provision"
+      ],
+      "summary": "The tax definition of a co-operative company has its own conditions. Qualifying distributions can receive specific treatment; a registered co-operative is not automatically income-tax exempt.",
+      "appliesWhen": [
+        "A co-operative seeks treatment under Division 9 of Part III."
+      ],
+      "modelImplications": [
+        "Test member-business and distribution conditions before modelling deductions.",
+        "The government-loan principal deduction has a narrow commodity-supplier context; do not assume a compute-service co-operative qualifies."
+      ],
+      "agentTasks": [
+        "Prepare a tax-structure assessment and classify each member rebate, dividend and financing payment."
+      ],
+      "tags": [
+        "charity-tax",
+        "member-capital",
+        "cooperative-governance"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "isProposal": false,
+      "authorityLevel": "primary-legislation"
+    },
+    {
+      "id": "LEG-09",
+      "title": "Income Tax Rates Act 1986 — company rates",
+      "topic": "Tax-rate scenario",
+      "type": "law",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.legislation.gov.au/C2004A03348/latest/text",
+      "sections": [
+        "s 23: company tax rates",
+        "ss 23AA–23AB: base rate entity and passive income"
+      ],
+      "summary": "Ordinary company rates are 25% for a qualifying base rate entity and otherwise 30%, subject to the Act’s special cases. The base-rate test includes turnover and passive-income conditions.",
+      "appliesWhen": [
+        "The operating or financing entity is taxed as a company."
+      ],
+      "modelImplications": [
+        "Use a selected tax rate only after classifying the entity.",
+        "Taxable income and cash surplus require separate calculations."
+      ],
+      "agentTasks": [
+        "Check aggregated turnover, passive income and any applicable special rate or exemption."
+      ],
+      "tags": [
+        "charity-tax"
+      ],
+      "effectiveDate": "2026-07-01",
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "dateMeaning": "Compilation commencement observed",
+      "isProposal": false,
+      "authorityLevel": "primary-legislation"
+    },
+    {
+      "id": "LEG-10",
+      "title": "Fair Work Act 2009",
+      "topic": "Employment floor and records",
+      "type": "law",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.legislation.gov.au/C2009A00028/latest/text",
+      "sections": [
+        "Part 2-2: National Employment Standards",
+        "ss 44–45 and 50: NES, awards and agreements",
+        "s 323: payment",
+        "ss 535–536: records and payslips"
+      ],
+      "summary": "Employment costs must reflect the applicable industrial instrument and minimum entitlements, with correct payment and employment records.",
+      "appliesWhen": [
+        "A node employs people within the national workplace-relations system."
+      ],
+      "modelImplications": [
+        "Apply the user’s 0–15% premium above the verified award base and separately cost applicable entitlements.",
+        "A model premium is a remuneration policy, not a legal cap."
+      ],
+      "agentTasks": [
+        "Identify employer, award or enterprise agreement, classification, employment type and roster.",
+        "Record rate source, effective date and payroll review."
+      ],
+      "tags": [
+        "employment",
+        "award-pay",
+        "training-provider"
+      ],
+      "effectiveDate": "2026-07-07",
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "dateMeaning": "Compilation commencement observed",
+      "isProposal": false,
+      "authorityLevel": "primary-legislation"
+    },
+    {
+      "id": "LEG-11",
+      "title": "Fair Work Ombudsman — Award classifications",
+      "topic": "Role and rate selection",
+      "type": "regulator-guidance",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.fairwork.gov.au/employment-conditions/awards/award-classifications",
+      "sections": [
+        "Award coverage and classification guidance"
+      ],
+      "summary": "Award selection and classification depend on the employer’s industry, the actual duties and relevant experience, qualifications and supervision.",
+      "appliesWhen": [
+        "A role or changed role is costed for employment."
+      ],
+      "modelImplications": [
+        "Leave a pay rate unverified until the actual role and industrial instrument are checked."
+      ],
+      "agentTasks": [
+        "Map duties to coverage and classification clauses, then fetch the current pay rate."
+      ],
+      "tags": [
+        "employment",
+        "award-pay"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "isProposal": false,
+      "authorityLevel": "official-guidance"
+    },
+    {
+      "id": "LEG-12",
+      "title": "ATO — Payday Super and qualifying earnings",
+      "topic": "Superannuation cash timing",
+      "type": "regulator-guidance",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.ato.gov.au/businesses-and-organisations/super-for-employers/paying-super-on-payday/what-payments-are-qualifying-earnings",
+      "sections": [
+        "Payments from 1 July 2026",
+        "Qualifying earnings and eligible workers"
+      ],
+      "summary": "From 1 July 2026, minimum super guarantee is 12% of qualifying earnings. Contributions generally must reach the fund within seven business days after payday, with specified exceptions.",
+      "appliesWhen": [
+        "Eligible employee or labour-based contractor payments are made from 1 July 2026."
+      ],
+      "modelImplications": [
+        "Budget super alongside payroll and check which pay components qualify.",
+        "An annual percentage alone does not demonstrate payment-timing compliance."
+      ],
+      "agentTasks": [
+        "Classify qualifying earnings and worker eligibility.",
+        "Set payroll, fund-receipt and exception controls."
+      ],
+      "tags": [
+        "employment",
+        "award-pay"
+      ],
+      "effectiveDate": "2026-07-01",
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "dateMeaning": "Payday Super commencement",
+      "relatedUrls": [
+        "https://www.ato.gov.au/businesses-and-organisations/super-for-employers/payday-super-resources/paying-super-for-your-employees"
+      ],
+      "isProposal": false,
+      "authorityLevel": "official-guidance"
+    },
+    {
+      "id": "LEG-13",
+      "title": "Superannuation Guarantee (Administration) Act 1992",
+      "topic": "Superannuation statutory basis",
+      "type": "law",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.legislation.gov.au/Latest/C2017C00025",
+      "sections": [
+        "ss 10A and 12: qualifying earnings and employee definitions",
+        "ss 17A–18D: amounts, contributions and shortfalls",
+        "Part 3A: choice of fund",
+        "s 79: records"
+      ],
+      "summary": "The Act governs super guarantee amounts, eligible contributions, shortfalls and fund-choice duties under the post-July-2026 framework.",
+      "appliesWhen": [
+        "An employer has super guarantee obligations."
+      ],
+      "modelImplications": [
+        "Reconcile the simple payroll estimate to the statutory earnings and timing rules."
+      ],
+      "agentTasks": [
+        "Version-check the July-2026 framework and map payroll controls to applicable provisions."
+      ],
+      "tags": [
+        "employment",
+        "award-pay"
+      ],
+      "effectiveDate": "2026-07-01",
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "dateMeaning": "Compilation C2026C00272 commencement",
+      "isProposal": false,
+      "authorityLevel": "primary-legislation"
+    },
+    {
+      "id": "LEG-14",
+      "title": "ATO — Business assessable income",
+      "topic": "Grant and receipt tax treatment",
+      "type": "regulator-guidance",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/income-and-deductions-for-business/assessable-income/what-income-to-include",
+      "sections": [
+        "Government payments and grants",
+        "Income Tax Assessment Act 1997 ss 6-5 and 15-10, where applicable"
+      ],
+      "summary": "Government grants and payments commonly form assessable business income, unless a specific treatment or exclusion applies. A funding label does not settle the tax outcome.",
+      "appliesWhen": [
+        "An operating entity receives grants, subsidies, sponsorship or other business receipts."
+      ],
+      "modelImplications": [
+        "Classify receipts individually for tax and financial reporting.",
+        "Loan principal, equity receipts and taxable income occupy different model lines."
+      ],
+      "agentTasks": [
+        "Record grant purpose, conditions, tax authority, GST treatment and receipt timing."
+      ],
+      "tags": [
+        "charity-tax",
+        "grants"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "isProposal": false,
+      "authorityLevel": "official-guidance"
+    },
+    {
+      "id": "LEG-15",
+      "title": "National Vocational Education and Training Regulator Act 2011",
+      "topic": "RTO registration framework",
+      "type": "law",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.legislation.gov.au/C2011A00012/latest/text",
+      "sections": [
+        "Part 2: registration",
+        "s 22: compliance with standards",
+        "s 24: financial viability requirements",
+        "ss 185–186: standards and fit-and-proper requirements"
+      ],
+      "summary": "Registration and ongoing compliance govern nationally recognised vocational education and training within ASQA’s jurisdiction.",
+      "appliesWhen": [
+        "ReadySETCo-op seeks RTO registration or provides services for an ASQA-regulated RTO."
+      ],
+      "modelImplications": [
+        "Cost registration, competent staff, assessment, evidence systems, assurance and financial viability.",
+        "Treat RTO registration and a government funding contract as separate approvals."
+      ],
+      "agentTasks": [
+        "Identify delivery scope, registration pathway and accountable officers."
+      ],
+      "tags": [
+        "training-provider"
+      ],
+      "effectiveDate": "2024-10-14",
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "dateMeaning": "Compilation commencement observed",
+      "isProposal": false,
+      "authorityLevel": "primary-legislation"
+    },
+    {
+      "id": "LEG-16",
+      "title": "2025 Outcome Standards for NVR Registered Training Organisations",
+      "topic": "Training quality and competence",
+      "type": "standard",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.legislation.gov.au/F2025L00354/latest/text",
+      "sections": [
+        "Quality Area 1: training and assessment",
+        "Quality Area 3: VET workforce",
+        "Quality Area 4: governance"
+      ],
+      "summary": "The binding standards address training and assessment quality, learner support, workforce capability and governance. XR and AI learning support must fit the training product and evidence requirements.",
+      "appliesWhen": [
+        "An ASQA-regulated RTO delivers or oversees training."
+      ],
+      "modelImplications": [
+        "Budget competent trainers, assessment and supervision, including supported on-site learning."
+      ],
+      "agentTasks": [
+        "Map each proposed course and delivery method to the training product, assessment evidence and workforce capability."
+      ],
+      "tags": [
+        "training-provider",
+        "workplace-safety"
+      ],
+      "effectiveDate": "2025-07-01",
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "dateMeaning": "Instrument commencement",
+      "isProposal": false,
+      "authorityLevel": "binding-legislative-instrument"
+    },
+    {
+      "id": "LEG-17",
+      "title": "2025 Compliance Standards and Fit and Proper Person Requirements",
+      "topic": "RTO contracts and accountability",
+      "type": "standard",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.legislation.gov.au/F2025L00355/latest/text",
+      "sections": [
+        "s 15: annual declaration",
+        "s 16: material changes",
+        "s 17: third-party arrangements",
+        "s 19: public liability insurance",
+        "s 20: compliance with laws"
+      ],
+      "summary": "An RTO’s third-party delivery must be governed by a written agreement and required regulator notifications. The RTO remains responsible for its regulated services.",
+      "appliesWhen": [
+        "A co-operative, workplace or partner provides covered services on an RTO’s behalf."
+      ],
+      "modelImplications": [
+        "Cost the delivery contract, audit cooperation, oversight, reporting and insurance."
+      ],
+      "agentTasks": [
+        "Define who enrols, trains, assesses, issues credentials, manages records and receives payments.",
+        "Prepare the agreement and notification calendar."
+      ],
+      "tags": [
+        "training-provider",
+        "funded-training"
+      ],
+      "effectiveDate": "2025-07-01",
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "dateMeaning": "Instrument commencement",
+      "isProposal": false,
+      "authorityLevel": "binding-legislative-instrument"
+    },
+    {
+      "id": "LEG-18",
+      "title": "Queensland Skills Assure Supplier contracting",
+      "topic": "Publicly funded training access",
+      "type": "programme-guidance",
+      "jurisdiction": "Queensland",
+      "url": "https://dtet.qld.gov.au/training/providers/sas/contracting",
+      "sections": [
+        "2026 standard contracting process",
+        "SAS agreement and programme policies"
+      ],
+      "summary": "Skills Assure Supplier contracting gives approved RTOs access to specified Queensland-funded training. The 2026 standard round is closed and assessment outcomes are expected in early 2027.",
+      "appliesWhen": [
+        "A provider seeks a Queensland subsidised-training agreement."
+      ],
+      "modelImplications": [
+        "Activate funded receipts only after the actual provider, course, learner and contract conditions are met."
+      ],
+      "agentTasks": [
+        "Check contracting status, authorised qualifications, allocation and claim evidence."
+      ],
+      "tags": [
+        "training-provider",
+        "funded-training"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "availability": "closed-round",
+      "isProposal": false,
+      "authorityLevel": "administrator-guidance"
+    },
+    {
+      "id": "LEG-19",
+      "title": "Queensland Fee-Free TAFE",
+      "topic": "Learner tuition support",
+      "type": "programme-guidance",
+      "jurisdiction": "Queensland",
+      "url": "https://www.qld.gov.au/education/training/funded/feefree",
+      "sections": [
+        "2026 learner, course and place eligibility"
+      ],
+      "summary": "The current Queensland offer uses TAFE Queensland and CQUniversity for eligible learners and available courses. Remaining 2026 places are limited; 2027 arrangements require confirmation.",
+      "appliesWhen": [
+        "A learner enrols in a funded place or a node partners with an authorised provider."
+      ],
+      "modelImplications": [
+        "Model only the node’s signed delivery or facility payment; learner tuition support is not automatically node revenue or wages."
+      ],
+      "agentTasks": [
+        "Confirm course, learner, intake availability and partner payment terms."
+      ],
+      "tags": [
+        "funded-training",
+        "training-provider"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "availability": "confirm-window",
+      "relatedUrls": [
+        "https://tafeqld.edu.au/courses/apply-and-enrol/subsidised-training/fee-free-tafe"
+      ],
+      "isProposal": false,
+      "authorityLevel": "administrator-guidance"
+    },
+    {
+      "id": "LEG-20",
+      "title": "Skilling Queenslanders for Work — Community Work Skills",
+      "topic": "Community training projects",
+      "type": "programme-guidance",
+      "jurisdiction": "Queensland",
+      "url": "https://dtet.qld.gov.au/training/community-orgs/sqw/community-work-skills",
+      "sections": [
+        "Applicant and participant eligibility",
+        "SAS RTO delivery requirement",
+        "Project funding guidelines"
+      ],
+      "summary": "Eligible community-led projects combine support and accredited training for disadvantaged job seekers and underutilised workers. The second 2026–27 funding round closed on 22 October 2026.",
+      "appliesWhen": [
+        "An eligible organisation leads a project with eligible participants and a qualified delivery partner."
+      ],
+      "modelImplications": [
+        "Use the awarded project budget and milestone timing; count supported training and wages only where the programme funds them."
+      ],
+      "agentTasks": [
+        "Verify applicant status, participant cohort, RTO partnership, project outputs and current round."
+      ],
+      "tags": [
+        "funded-training",
+        "grants"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "availability": "closed-round",
+      "relatedUrls": [
+        "https://dtet.qld.gov.au/training/community-orgs/sqw"
+      ],
+      "isProposal": false,
+      "authorityLevel": "administrator-guidance"
+    },
+    {
+      "id": "LEG-21",
+      "title": "Queensland Subsidised Training List",
+      "topic": "Funded qualification selection",
+      "type": "programme-guidance",
+      "jurisdiction": "Queensland",
+      "url": "https://dtet.qld.gov.au/training/providers/funded/subsidised-training-list",
+      "sections": [
+        "Career Start",
+        "Career Boost",
+        "Restricted qualification arrangements"
+      ],
+      "summary": "The list identifies funded qualifications and skill sets. Provider authorisation and programme conditions still govern delivery; restricted qualifications may need specific approval.",
+      "appliesWhen": [
+        "A training scenario assumes Queensland subsidy for a named qualification or skill set."
+      ],
+      "modelImplications": [
+        "Store the exact course code, current funding schedule and authorised provider."
+      ],
+      "agentTasks": [
+        "Match proposed deployment, cyber, safety or technical training to an eligible qualification and provider scope."
+      ],
+      "tags": [
+        "funded-training",
+        "training-provider"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "sourceUpdatedAt": "2026-10-13",
+      "isProposal": false,
+      "authorityLevel": "administrator-guidance"
+    },
+    {
+      "id": "LEG-22",
+      "title": "Work Health and Safety Act 2011 (Queensland)",
+      "topic": "Safe installation and operation",
+      "type": "law",
+      "jurisdiction": "Queensland",
+      "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2011-018",
+      "sections": [
+        "s 19: primary duty",
+        "s 27: officer due diligence",
+        "s 47: worker consultation",
+        "WHS Regulation 2011 s 39: information, training and instruction"
+      ],
+      "summary": "Duty holders must manage work risks and provide suitable information, training and supervision. The duty extends across installation, batteries, cooling, maintenance and supported learning.",
+      "appliesWhen": [
+        "A node, contractor or training host conducts a business or undertaking."
+      ],
+      "modelImplications": [
+        "Cost induction, competent supervision, risk controls and ongoing maintenance."
+      ],
+      "agentTasks": [
+        "Assign overlapping duties, consult workers and document task-level training and controls."
+      ],
+      "tags": [
+        "workplace-safety",
+        "training-provider"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "relatedUrls": [
+        "https://www.legislation.qld.gov.au/view/whole/html/current/sl-2011-0240"
+      ],
+      "isProposal": false,
+      "authorityLevel": "primary-legislation"
+    },
+    {
+      "id": "LEG-23",
+      "title": "Electrical Safety Act 2002 (Queensland)",
+      "topic": "Electrical installation authority",
+      "type": "law",
+      "jurisdiction": "Queensland",
+      "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2002-042",
+      "sections": [
+        "s 55: electrical work licence",
+        "s 56: electrical contractor licence",
+        "s 57AA: appropriately licensed workers and supervision"
+      ],
+      "summary": "Electrical work and contracting require the applicable licences, with defined exceptions and supervision conditions. XR support can assist learning within that licensed delivery structure.",
+      "appliesWhen": [
+        "Installation or maintenance includes electrical work, including relevant UPS and power systems."
+      ],
+      "modelImplications": [
+        "Use licensed supplier quotes and required testing and completion records."
+      ],
+      "agentTasks": [
+        "Verify work and contractor licences, scope, trainee authority, supervision and handover evidence."
+      ],
+      "tags": [
+        "electrical-safety",
+        "workplace-safety"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "isProposal": false,
+      "authorityLevel": "primary-legislation"
+    },
+    {
+      "id": "LEG-24",
+      "title": "Privacy Act 1988",
+      "topic": "Personal information and data services",
+      "type": "law",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.legislation.gov.au/C2004A03712/latest/text",
+      "sections": [
+        "Coverage and exemptions in Part II",
+        "Schedule 1: APPs 1, 3, 6, 8 and 11",
+        "Part IIIC: notifiable data breaches"
+      ],
+      "summary": "Covered entities must govern collection, use, disclosure, security and qualifying breach notifications. Coverage depends on the entity and activities, including exceptions to small-business exemptions.",
+      "appliesWhen": [
+        "A node, member service, training programme or customer workload handles personal information."
+      ],
+      "modelImplications": [
+        "Budget privacy controls and assign controller/service-provider obligations in data contracts."
+      ],
+      "agentTasks": [
+        "Map data categories, entities, purposes, consent or other authority, retention, access and cross-border handling."
+      ],
+      "tags": [
+        "privacy-cyber",
+        "training-provider"
+      ],
+      "effectiveDate": "2026-06-04",
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "dateMeaning": "Compilation commencement observed",
+      "isProposal": false,
+      "authorityLevel": "primary-legislation"
+    },
+    {
+      "id": "LEG-25",
+      "title": "Security of Critical Infrastructure Act 2018",
+      "topic": "Critical data hosting obligations",
+      "type": "law",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.legislation.gov.au/C2018A00029/latest/text",
+      "sections": [
+        "s 12F: critical data storage or processing assets",
+        "Parts 2, 2A and 2B where applicable"
+      ],
+      "summary": "Data-storage or processing obligations depend on the statutory asset, customer, data and knowledge tests and applicable rules. A rack’s size alone does not establish coverage.",
+      "appliesWhen": [
+        "Hosted services or customers bring an asset within the SOCI framework."
+      ],
+      "modelImplications": [
+        "Assess service-specific security, reporting and risk-management costs before contracting."
+      ],
+      "agentTasks": [
+        "Screen customers and workloads against statutory asset tests and applicable rules."
+      ],
+      "tags": [
+        "privacy-cyber"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "relatedUrls": [
+        "https://www.cisc.gov.au/information-for-your-industry/data-storage-and-processing/legislation-regulation-and-compliance/soci-act-2018"
+      ],
+      "isProposal": false,
+      "authorityLevel": "primary-legislation"
+    },
+    {
+      "id": "LEG-26",
+      "title": "ASD Essential Eight Maturity Model",
+      "topic": "Cyber operating baseline",
+      "type": "regulator-guidance",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.cyber.gov.au/publication/essential-eight-maturity-model",
+      "sections": [
+        "Essential Eight mitigation strategies and maturity levels"
+      ],
+      "summary": "The model provides a recognised cyber-control assessment framework. Its appropriate use depends on the environment and on customer, procurement or policy requirements.",
+      "appliesWhen": [
+        "A node establishes or contracts for a cyber-control baseline."
+      ],
+      "modelImplications": [
+        "Cost implementation, evidence, recovery testing and continuing assessment against the selected baseline."
+      ],
+      "agentTasks": [
+        "Select a justified target maturity and map gaps, owners and evidence."
+      ],
+      "tags": [
+        "privacy-cyber"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "sourceUpdatedAt": "2023-11-27",
+      "authorityNote": "Guidance; a particular obligation can arise through a contract, policy or separate law.",
+      "isProposal": false,
+      "authorityLevel": "official-guidance"
+    },
+    {
+      "id": "LEG-27",
+      "title": "National Reconstruction Fund Corporation Act 2023",
+      "topic": "National investment authority",
+      "type": "law",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.legislation.gov.au/C2023A00012/latest",
+      "sections": [
+        "ss 63–70: investment and Australian-based requirements",
+        "ss 71–75: investment mandate",
+        "s 76: guarantees"
+      ],
+      "summary": "The Act authorises the NRFC’s investment functions within priority areas, Australian-based requirements and its mandate. Project finance depends on a separate investment decision.",
+      "appliesWhen": [
+        "A proposal seeks NRFC debt, equity or guarantee support."
+      ],
+      "modelImplications": [
+        "Treat public finance as a conditional funding route until an approved facility exists."
+      ],
+      "agentTasks": [
+        "Map legal borrower, constitutional basis, priority area, Australian nexus and requested instrument."
+      ],
+      "tags": [
+        "public-finance",
+        "secured-loans"
+      ],
+      "effectiveDate": "2023-10-17",
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "dateMeaning": "Compilation commencement observed",
+      "isProposal": false,
+      "authorityLevel": "primary-legislation"
+    },
+    {
+      "id": "LEG-28",
+      "title": "National Reconstruction Fund Corporation (Investment Mandate) Direction 2026",
+      "topic": "NRFC investment conditions",
+      "type": "public-policy",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.legislation.gov.au/F2026L00416/asmade/downloads",
+      "sections": [
+        "ss 9–16: general investment directions",
+        "s 17: General Portfolio",
+        "s 18: Economic Resilience Program",
+        "ss 19–20: Net Zero and Forestry Growth funds"
+      ],
+      "summary": "The 2026 mandate sets different portfolio objectives and conditions, including a zero-interest Economic Resilience Program. Portfolio return objectives are not quoted loan rates for an individual node.",
+      "appliesWhen": [
+        "NRFC evaluates an investment under the current mandate."
+      ],
+      "modelImplications": [
+        "Select the relevant portfolio and negotiate project-specific terms."
+      ],
+      "agentTasks": [
+        "Retrieve current mandate text and map the proposed investment to the relevant portfolio conditions."
+      ],
+      "tags": [
+        "public-finance",
+        "secured-loans"
+      ],
+      "effectiveDate": "2026-04-04",
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "dateMeaning": "Commencement following registration on 3 April 2026",
+      "authorityNote": "Binding ministerial investment mandate; classified as public-policy to distinguish it from an applicant entitlement.",
+      "isProposal": false,
+      "authorityLevel": "binding-ministerial-investment-mandate"
+    },
+    {
+      "id": "LEG-29",
+      "title": "National Reconstruction Fund Corporation (Priority Areas) Declaration 2026",
+      "topic": "Eligible industrial capability",
+      "type": "regulation",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.legislation.gov.au/F2026L00417/latest/text",
+      "sections": [
+        "s 5: manufacturing capabilities",
+        "s 6(5): renewable and low-emissions technologies",
+        "s 6(7): enabling capabilities",
+        "s 6(8): critical industrial manufacturing"
+      ],
+      "summary": "Priority areas include enabling capabilities such as AI and advanced information technology. The project must still satisfy the fund’s other investment conditions.",
+      "appliesWhen": [
+        "A project maps its activities to an NRFC priority area."
+      ],
+      "modelImplications": [
+        "Explain the capability, commercial use and eligible expenditure rather than relying on the word AI."
+      ],
+      "agentTasks": [
+        "Create a documented activity-to-priority mapping."
+      ],
+      "tags": [
+        "public-finance"
+      ],
+      "effectiveDate": "2026-04-04",
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "dateMeaning": "Instrument commencement",
+      "isProposal": false,
+      "authorityLevel": "delegated-legislation"
+    },
+    {
+      "id": "LEG-30",
+      "title": "NRFC Investment Guidance",
+      "topic": "NRFC application fit",
+      "type": "programme-guidance",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.nrf.gov.au/what-we-do/investment-guidance",
+      "sections": [
+        "Minimum investment requirements",
+        "Investment instruments and portfolio guidance"
+      ],
+      "summary": "The NRFC considers debt, equity and guarantees, with Australian nexus, investment suitability and priority-area requirements. It does not provide grants.",
+      "appliesWhen": [
+        "A project seeks an investment discussion with NRFC."
+      ],
+      "modelImplications": [
+        "Prepare repayment capacity, demand evidence, governance, technology risk and co-investment information."
+      ],
+      "agentTasks": [
+        "Test minimum requirements before allocating application effort."
+      ],
+      "tags": [
+        "public-finance",
+        "secured-loans"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "isProposal": false,
+      "authorityLevel": "administrator-guidance"
+    },
+    {
+      "id": "LEG-31",
+      "title": "NRFC Economic Resilience Program",
+      "topic": "Existing zero-interest loan route",
+      "type": "programme-guidance",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.nrf.gov.au/what-we-do/investment-sub-funds/economic-resilience-program",
+      "sections": [
+        "Bank-administered loan guidance, June 2026",
+        "Direct NRFC channel and sector eligibility"
+      ],
+      "summary": "ERP supports specified manufacturing and supply-chain resilience needs. Bank loans up to $5 million have a published six-month window from 20 April 2026; larger direct NRFC proposals use a separate route.",
+      "appliesWhen": [
+        "An eligible business has a qualifying resilience need and an available application channel."
+      ],
+      "modelImplications": [
+        "As at 1 December 2026, confirm availability: the stated bank window has elapsed.",
+        "Use zero interest only with confirmed approval; principal and applicable fees remain payable."
+      ],
+      "agentTasks": [
+        "Obtain written confirmation of channel, eligibility, window, permitted use and repayment terms."
+      ],
+      "tags": [
+        "public-finance",
+        "secured-loans"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "availability": "confirm-window",
+      "relatedUrls": [
+        "https://www.nrf.gov.au/sites/default/files/documents/2026-06/bank-administered-loans-customer-guidance-june-2026.pdf",
+        "https://business.gov.au/grants-and-programs/economic-resilience-program"
+      ],
+      "isProposal": false,
+      "authorityLevel": "administrator-guidance"
+    },
+    {
+      "id": "LEG-32",
+      "title": "Clean Energy Finance Corporation Act 2012",
+      "topic": "Clean-energy investment authority",
+      "type": "law",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.legislation.gov.au/C2012A00104/latest",
+      "sections": [
+        "s 58: investment function",
+        "s 60: clean-energy technologies"
+      ],
+      "summary": "CEFC investment powers concern eligible renewable-energy, energy-efficiency and low-emissions technologies within the Act and investment mandate.",
+      "appliesWhen": [
+        "A node seeks finance for an eligible clean-energy component or project."
+      ],
+      "modelImplications": [
+        "Identify a separate eligible energy scope, measured benefits and financing structure."
+      ],
+      "agentTasks": [
+        "Map technology and expenditure to the statutory investment scope."
+      ],
+      "tags": [
+        "public-finance",
+        "energy",
+        "secured-loans"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "isProposal": false,
+      "authorityLevel": "primary-legislation"
+    },
+    {
+      "id": "LEG-33",
+      "title": "CEFC — Finance and eligibility guidance",
+      "topic": "Energy-component finance",
+      "type": "programme-guidance",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.cefc.com.au/about-us/faqs/",
+      "sections": [
+        "Investment eligibility",
+        "Co-finance and asset-finance channels"
+      ],
+      "summary": "CEFC uses investment rather than grants, including finance through participating financiers. Eligibility and pricing depend on the clean-energy asset and credit decision.",
+      "appliesWhen": [
+        "A proposal includes qualifying energy efficiency, renewable energy or low-emissions investment."
+      ],
+      "modelImplications": [
+        "Seek terms for eligible power, cooling or heat-recovery components.",
+        "Useful waste heat may be provided freely; finance eligibility does not require assumed heat sales."
+      ],
+      "agentTasks": [
+        "Obtain an eligible-asset assessment, measured energy case and financier quote."
+      ],
+      "tags": [
+        "public-finance",
+        "energy",
+        "secured-loans"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "isProposal": false,
+      "authorityLevel": "administrator-guidance"
+    },
+    {
+      "id": "LEG-34",
+      "title": "Public Governance, Performance and Accountability Act 2013",
+      "topic": "Commonwealth public-money authority",
+      "type": "law",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.legislation.gov.au/C2013A00123/latest/text",
+      "sections": [
+        "ss 15–16: resource and risk duties",
+        "s 23: arrangements and commitments",
+        "s 71: ministerial spending approvals",
+        "ss 105B–105C: procurement and grant rules"
+      ],
+      "summary": "Public spending requires lawful authority, proper resource use and accountable decisions. A government-backed facility needs an actual approved instrument and funding authority.",
+      "appliesWhen": [
+        "Commonwealth money supports a node through investment, grant, procurement or guarantee."
+      ],
+      "modelImplications": [
+        "Separate a policy proposal from an executed public funding commitment."
+      ],
+      "agentTasks": [
+        "Identify appropriations, decision-maker, authority, conditions and reporting obligations."
+      ],
+      "tags": [
+        "public-finance",
+        "grants",
+        "capital-control"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "isProposal": false,
+      "authorityLevel": "primary-legislation"
+    },
+    {
+      "id": "LEG-35",
+      "title": "Commonwealth Grants Rules and Principles 2024",
+      "topic": "Grant design and administration",
+      "type": "public-policy",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.legislation.gov.au/F2024L00854/asmade",
+      "sections": [
+        "Grant administration requirements and principles"
+      ],
+      "summary": "Commonwealth grant administration uses published objectives, assessment, accountable decisions and proportionate agreements and reporting under the applicable framework.",
+      "appliesWhen": [
+        "A Commonwealth grant opportunity and recipient agreement fund a node or programme."
+      ],
+      "modelImplications": [
+        "Model eligible costs, matching funds, milestones, evidence and possible recovery terms from the actual agreement."
+      ],
+      "agentTasks": [
+        "Translate the programme guidelines into an eligibility checklist and grant obligations register."
+      ],
+      "tags": [
+        "public-finance",
+        "grants"
+      ],
+      "effectiveDate": "2024-10-01",
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "dateMeaning": "Rules commencement",
+      "isProposal": false,
+      "authorityLevel": "public-administration-framework"
+    },
+    {
+      "id": "LEG-36",
+      "title": "Commonwealth Procurement Rules — 17 November 2025",
+      "topic": "Public service purchasing",
+      "type": "public-policy",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.legislation.gov.au/F2025L01263/asmade/downloads",
+      "sections": [
+        "Value for money",
+        "Accountability, transparency and applicable procurement processes"
+      ],
+      "summary": "Commonwealth procurement follows value-for-money and procedural requirements. Compute capacity, training support or resilience services need a genuine procurement and service specification.",
+      "appliesWhen": [
+        "A Commonwealth customer purchases node services."
+      ],
+      "modelImplications": [
+        "Count revenue from a signed purchase or service contract with deliverable and payment terms."
+      ],
+      "agentTasks": [
+        "Map procurement route, specification, tender evidence, contract, acceptance and payment process."
+      ],
+      "tags": [
+        "public-finance",
+        "service-contracts"
+      ],
+      "effectiveDate": "2025-11-17",
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "dateMeaning": "Rules operative date",
+      "isProposal": false,
+      "authorityLevel": "public-administration-framework"
+    },
+    {
+      "id": "LEG-37",
+      "title": "ANAO — NBN transition from construction to operation",
+      "topic": "NBN public-investment analogy",
+      "type": "historical-evidence",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.anao.gov.au/work/performance-audit/national-broadband-network-transition-construction-to-operation-2024",
+      "sections": [
+        "Australian Government equity and loan financing history"
+      ],
+      "summary": "NBN construction used substantial government equity and debt, including a $29.5 billion equity agreement and a later $19.5 billion government loan. This is an institutional funding precedent, not an existing community-compute entitlement.",
+      "appliesWhen": [
+        "A policy proposal compares public infrastructure financing approaches."
+      ],
+      "modelImplications": [
+        "A locally co-owned compute facility needs its own ownership, mandate, appropriation, risk allocation and agreements."
+      ],
+      "agentTasks": [
+        "Describe which financing features are proposed and which NBN ownership features differ."
+      ],
+      "tags": [
+        "public-finance",
+        "national-policy"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "relatedUrls": [
+        "https://www.nbnco.com.au/corporate-information/media-centre/media-statements/nbn-co-achieves-fy24-financial-operational-targets"
+      ],
+      "isProposal": false,
+      "authorityLevel": "official-historical-evidence"
+    },
+    {
+      "id": "LEG-38",
+      "title": "Queensland Procurement Policy 2026",
+      "topic": "Queensland public service purchasing",
+      "type": "public-policy",
+      "jurisdiction": "Queensland",
+      "url": "https://www.forgov.qld.gov.au/__data/assets/pdf_file/0030/643197/qld-gov-procurement-policy-2026-accessible.pdf",
+      "sections": [
+        "Policy scope and procurement principles",
+        "Agency procurement and contract requirements"
+      ],
+      "summary": "The policy governs covered Queensland Government procurement from 1 January 2026. Procurement Assurance Model incentives have a later commencement.",
+      "appliesWhen": [
+        "A covered Queensland Government buyer purchases node services or equipment."
+      ],
+      "modelImplications": [
+        "Confirm the actual buyer’s rules, procurement route and service specification."
+      ],
+      "agentTasks": [
+        "Prepare supplier eligibility, value-for-money evidence and contract-delivery controls."
+      ],
+      "tags": [
+        "public-finance",
+        "service-contracts"
+      ],
+      "effectiveDate": "2026-01-01",
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "dateMeaning": "Policy commencement; PAM incentives commence 1 January 2027",
+      "isProposal": false,
+      "authorityLevel": "public-administration-framework"
+    },
+    {
+      "id": "LEG-39",
+      "title": "QRIDA Disaster Assistance Loans",
+      "topic": "Disaster recovery lending",
+      "type": "programme-guidance",
+      "jurisdiction": "Queensland",
+      "url": "https://qrida.qld.gov.au/program/disaster-assistance-loans",
+      "sections": [
+        "Activated-disaster, applicant and use-of-funds criteria",
+        "Event-specific closing dates and interest rates"
+      ],
+      "summary": "Concessional loans support eligible affected businesses and not-for-profits after activated disasters. Current maximums differ: small businesses up to $250,000 and not-for-profits up to $100,000.",
+      "appliesWhen": [
+        "The applicant suffered eligible loss in an activated event and area and applies within that event’s window."
+      ],
+      "modelImplications": [
+        "Use for eligible recovery expenditure; a proposed new rack is not automatically disaster recovery.",
+        "Enter the event-specific rate, security and repayment terms only after verification."
+      ],
+      "agentTasks": [
+        "Check event, location, loss evidence, eligibility, deadline and other insurance or assistance."
+      ],
+      "tags": [
+        "public-finance",
+        "secured-loans",
+        "disaster-resilience"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "relatedUrls": [
+        "https://qrida.qld.gov.au/interest-rate"
+      ],
+      "isProposal": false,
+      "authorityLevel": "administrator-guidance"
+    },
+    {
+      "id": "LEG-40",
+      "title": "ATO — Research and Development Tax Incentive eligibility",
+      "topic": "Research tax offset",
+      "type": "regulator-guidance",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/incentives-and-concessions/research-and-development-tax-incentive/eligibility-for-the-r-d-tax-incentive",
+      "sections": [
+        "Income Tax Assessment Act 1997 Division 355",
+        "s 355-35: R&D entity",
+        "Entity, activity, expenditure and registration tests"
+      ],
+      "summary": "An eligible R&D entity may claim an offset for qualifying activities and expenditure under the incentive. Routine deployment, general learning and tax-exempt activities do not automatically meet these tests.",
+      "appliesWhen": [
+        "A taxable eligible entity conducts and documents qualifying R&D for itself."
+      ],
+      "modelImplications": [
+        "Keep the prospective offset separate from operating sales and committed upfront finance."
+      ],
+      "agentTasks": [
+        "Test claimant, experimental activities, eligible expenditure, ownership or benefit and registration deadlines."
+      ],
+      "tags": [
+        "charity-tax",
+        "research",
+        "public-finance"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "sourceUpdatedAt": "2026-05-13",
+      "isProposal": false,
+      "authorityLevel": "official-guidance"
+    },
+    {
+      "id": "LEG-41",
+      "title": "Queensland Business Growth Fund",
+      "topic": "Equipment grant prospect",
+      "type": "programme-guidance",
+      "jurisdiction": "Queensland",
+      "url": "https://www.business.qld.gov.au/running-business/support-services/financial/grants/growth-fund",
+      "sections": [
+        "Round-specific business, equipment and co-contribution criteria"
+      ],
+      "summary": "The latest published round offered $50,000–$75,000 excluding GST for eligible growth equipment with matching contribution conditions. Round 7 outcomes have been notified; it is not an open standing entitlement.",
+      "appliesWhen": [
+        "A business fits a future or confirmed current round’s growth, size and project tests."
+      ],
+      "modelImplications": [
+        "Keep prospective grant income at zero until a suitable round and signed award exist."
+      ],
+      "agentTasks": [
+        "Monitor the official schedule and test the exact entity and equipment against new guidelines."
+      ],
+      "tags": [
+        "grants",
+        "public-finance"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "availability": "closed-round",
+      "isProposal": false,
+      "authorityLevel": "administrator-guidance"
+    },
+    {
+      "id": "LEG-42",
+      "title": "Queensland Shared Security grants",
+      "topic": "Commercial precinct security",
+      "type": "programme-guidance",
+      "jurisdiction": "Queensland",
+      "url": "https://www.business.qld.gov.au/running-business/support-services/financial/grants/secure-communities/shared-security",
+      "sections": [
+        "Applicant, shared-benefit and project criteria",
+        "Eligible costs, 50% co-contribution and milestones"
+      ],
+      "summary": "Current grants offer $20,000–$200,000 excluding GST for qualifying shared security benefiting at least two eligible small businesses, with 50% co-contribution. Applications close 5 pm Queensland time on 29 January 2027.",
+      "appliesWhen": [
+        "An eligible commercial project meets all applicant, shared-benefit and cost rules."
+      ],
+      "modelImplications": [
+        "Community or member-only benefit is excluded where it is the project’s primary purpose; test the commercial precinct use case carefully."
+      ],
+      "agentTasks": [
+        "Confirm applicants, beneficiary businesses, eligible assets, cash match, approvals and deadline."
+      ],
+      "tags": [
+        "grants",
+        "public-finance",
+        "physical-security"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "availability": "open",
+      "closingDate": "2027-01-29T17:00:00+10:00",
+      "isProposal": false,
+      "authorityLevel": "administrator-guidance"
+    },
+    {
+      "id": "LEG-43",
+      "title": "Australian Consumer Law",
+      "topic": "Subscriptions and service promises",
+      "type": "law",
+      "jurisdiction": "Commonwealth and applying jurisdictions",
+      "url": "https://www.legislation.gov.au/C2004A00109/latest/text",
+      "sections": [
+        "Competition and Consumer Act 2010 Schedule 2",
+        "ss 18 and 29: misleading conduct and representations",
+        "ss 23–28: unfair contract terms",
+        "ss 60–62: service guarantees"
+      ],
+      "summary": "Service descriptions, subscriptions and standard contracts must reflect applicable consumer and small-business protections. Promised capacity, uptime and refund rights need accurate contract terms.",
+      "appliesWhen": [
+        "A node sells services or subscriptions within the Australian Consumer Law’s scope."
+      ],
+      "modelImplications": [
+        "Model service obligations, credits, refunds and prepayments against the actual contract."
+      ],
+      "agentTasks": [
+        "Review offer wording, renewal, cancellation, service guarantees and unfair-term risks."
+      ],
+      "tags": [
+        "service-contracts",
+        "consumer-protection"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "isProposal": false,
+      "authorityLevel": "primary-legislation"
+    },
+    {
+      "id": "LEG-44",
+      "title": "Fair Work Ombudsman — Unpaid work",
+      "topic": "C-hour participation and training work",
+      "type": "regulator-guidance",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.fairwork.gov.au/tools-and-resources/fact-sheets/unpaid-work/unpaid-work-unpaid-work",
+      "sections": [
+        "Employment relationship assessment",
+        "Fair Work Act 2009 s 12: vocational placement definition"
+      ],
+      "summary": "Lawful volunteer and vocational-placement arrangements depend on their real circumstances. Employee work and required employee training attract the relevant pay and entitlements.",
+      "appliesWhen": [
+        "C-hour participation, volunteering, internships or deployment training involves productive work."
+      ],
+      "modelImplications": [
+        "Track community participation separately from employee hours and payroll.",
+        "A participation credit alone does not settle employment status or satisfy wage obligations."
+      ],
+      "agentTasks": [
+        "Document purpose, duties, control, mutual expectations, benefits and any course-placement requirement."
+      ],
+      "tags": [
+        "employment",
+        "c-hour",
+        "funded-training"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "relatedUrls": [
+        "https://www.fairwork.gov.au/starting-employment/unpaid-work"
+      ],
+      "isProposal": false,
+      "authorityLevel": "official-guidance"
+    },
+    {
+      "id": "LEG-45",
+      "title": "ASQA — Accountability practice guide",
+      "topic": "RTO partnership execution",
+      "type": "regulator-guidance",
+      "jurisdiction": "Commonwealth",
+      "url": "https://www.asqa.gov.au/for-providers/standards-for-RTOs/practice-guides/compliance-standards-for-rtos/accountability-practice-guide",
+      "sections": [
+        "Third-party written agreement",
+        "Notification and oversight",
+        "Outcome Standard 4.2 and Compliance Standard s 17"
+      ],
+      "summary": "ASQA explains the written agreement, notification and monitoring evidence expected when an RTO uses a third party. The regulated provider remains accountable for the services.",
+      "appliesWhen": [
+        "A node delivers training, assessment, recruitment or other covered services for an RTO."
+      ],
+      "modelImplications": [
+        "Negotiate the node’s revenue share alongside its actual delivery costs and responsibilities."
+      ],
+      "agentTasks": [
+        "Prepare a responsibility matrix, evidence access, complaints process, audit cooperation and termination handover."
+      ],
+      "tags": [
+        "training-provider",
+        "funded-training"
+      ],
+      "effectiveDate": null,
+      "checkedAt": "2026-12-01",
+      "status": "primary-source-checked",
+      "isProposal": false,
+      "authorityLevel": "official-guidance"
+    }
+  ]
+}

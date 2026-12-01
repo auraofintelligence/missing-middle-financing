@@ -1,0 +1,2480 @@
+Paragraph 1
+Do Not Put All Our Eggs in One Basket
+
+Paragraph 2
+A Protopian Gambit for Federated Sovereign AI, Community Compute and Civic Stewardship from Australia to the Solar System
+
+Paragraph 3
+Submission to the Senate Environment and Communications References CommitteeInquiry: Artificial intelligence and data centresSubmitter: Luke Nathan HayesLocation: Minjerribah / North Stradbroke Island, Redland City, QueenslandDate: 21 August 2026
+
+Paragraph 4
+I make this submission as a private citizen. It extends the argument I previously made in Submission #2 to the federal inquiry into Local Government Funding and Fiscal Sustainability.
+
+Paragraph 5
+Strange but True is my existing sole-trader activity. Ready SET Co.—Sustainable Employment and Training—Aura of Intelligence, P4A and GAJRA Earth are developing civic, technical, cultural and cooperative concepts rather than claims of completed national deployment. This submission offers an architecture, a pilot pathway and a strategic proposition for public consideration.
+
+Paragraph 6
+Executive summary
+
+Paragraph 7
+Australia should not treat artificial intelligence infrastructure as synonymous with hyperscale data centres.
+
+Paragraph 8
+Data centres are one valuable layer of a rapidly evolving compute ecology. Australia also needs self-sovereign personal AI, neighbourhood edge systems, serious community-scale compute, state and Commonwealth capability, commercial clouds, research supercomputers, emerging quantum systems and pathways to future orbital compute.
+
+Paragraph 9
+The central proposition of this submission is:
+
+Paragraph 10
+Australia should build a federated sovereign AI architecture in which personal AI, neighbourhood edge systems, community-scale compute, state and national systems, hyperscale data centres, quantum computers and future orbital systems can interoperate without any one layer becoming an unavoidable point of dependency.
+
+Paragraph 11
+This is not an argument against data centres, global AI companies, foreign investment or frontier systems.
+
+Paragraph 12
+It is an argument against putting all our eggs in one basket.
+
+Paragraph 13
+Australia’s National AI Plan already identifies compute and resilient digital connectivity as critical infrastructure and recognises distributed processing as part of the national digital backbone. The Commonwealth’s Data Centre Expectations address sovereignty, Australian skills, research capability, community benefit, energy and water while distinguishing major data centres from smaller edge and on-site infrastructure. CSIRO’s Vetra platform at Pullenvale already demonstrates compact, modular, sovereign AI computing close to robots and sensors as part of an integrated edge-core-cloud system.
+
+Paragraph 14
+Australia should deliberately fill the missing middle between the phone and the hyperscale facility.
+
+Paragraph 15
+I propose using approximately one serious local compute node per 10,000 people as a starting planning ratio, adapted to geography, Country, population density, language, universities, industry, energy, disaster exposure and existing infrastructure.
+
+Paragraph 16
+These should not be identical boxes bought from a single company. Some locations may use current GB200 or GB300-class NVIDIA systems. Others may use AMD Helios or Instinct systems, H100, H200 or A100-generation equipment, refurbished hardware, Australian-designed systems, Chinese or other international equivalents, or modular clusters suited to their actual workloads.
+
+Paragraph 17
+The public value is not merely the number of floating-point operations. It is the capability transferred to people.
+
+Paragraph 18
+The first national cohort should be recruited through existing networks that already convene, educate and spread practice: local government associations, chambers of commerce, high schools, TAFEs, universities, hospitals and health services, libraries, maker communities, Indigenous developer pathways, girls-in-code organisations, creative industries, research institutions and technologically capable community organisations.
+
+Paragraph 19
+A few deliberately different early adopters in every state and territory should receive:
+
+Paragraph 20
+a serious rack or equivalent cluster;
+
+Paragraph 21
+professional power, cooling, networking and security;
+
+Paragraph 22
+a visible community AI laboratory;
+
+Paragraph 23
+a digital twin of the installation;
+
+Paragraph 24
+just-in-time learning and XR training;
+
+Paragraph 25
+access to Australian and international models;
+
+Paragraph 26
+a requirement to document what was learned and train the next cohort.
+
+Paragraph 27
+While the first sites are discovering what one rack can do, the next sites should already be training and preparing.
+
+Paragraph 28
+The rollout cycle should be:
+
+Paragraph 29
+identify → qualify → train → install → experiment → document → teach the next cohort
+
+Paragraph 30
+The racks would support education, local software development, small business, creative production, digital twins, environmental sensing, public planning, health research, citizen science, emergency management, infrastructure modelling and community deliberation.
+
+Paragraph 31
+They would also create a disaster-resilience layer between personal devices and distant clouds. A community should retain useful local intelligence when a cyclone, fibre cut, cyberattack, grid failure, telecommunications outage or other disruption breaks the mainland tether.
+
+Paragraph 32
+The deeper purpose is AI alignment through human self-alignment.
+
+Paragraph 33
+Australians should not be asked to trust that government, a technology company or one national model permanently knows what “Australian values” are. People should be given tools to reflect on the values, virtues and lessons they believe we inherited from the past, require in the present and wish to cultivate in the future.
+
+Paragraph 34
+Communities should be able to explore what Joyful Responsible Abundance means at the scales of self, family, community, Country, town, city, state, nation, company, artificial intelligence, planet and future generations.
+
+Paragraph 35
+Joyful Responsible Abundance is not the predetermined finishing line. It is an opening orientation for a self-directed choose-your-own-adventure process:
+
+Paragraph 36
+observe → reflect → choose → build → test → learn → adapt → share what works
+
+Paragraph 37
+Aura of Intelligence is my proposed personal sovereignty layer. GAJRA Earth—the Global Association for Joyful Responsible Abundance—is the voluntary international federation through which communities, cultures, language groups and individuals could share what resonates without being forced into one global values vector.
+
+Paragraph 38
+The Braided Economy provides a way to connect this infrastructure to community contribution without collapsing every human activity into a market transaction.
+
+Paragraph 39
+The market braid pays for racks, energy, cooling, buildings, licensed engineering, professional operation and paid work.
+
+Paragraph 40
+The reciprocity braid records verified community contribution through the Community-Hour:
+
+Paragraph 41
+One verified hour of contribution equals one C-Hour.
+
+Paragraph 42
+There is no dollar equivalent and no conversion back into the market braid.
+
+Paragraph 43
+Communities decide which activities qualify and which non-market rewards they make available. The flagship Earn-to-Heal loop would allow C-Hours to support access to clinically governed HBOT, sauna and Aura Geode research and wellbeing infrastructure. Other locally selected benefits might include queue priority, VIP community-event access, community-grown produce, shared equipment, workshops, local experiences and minor privileges people voluntarily nominate outside the market economy.
+
+Paragraph 44
+Brisbane 2032 creates a fixed mobilisation horizon. Instead of allowing the skills, relationships and civic energy of tens of thousands of Olympic and Paralympic volunteers to dissolve after the Closing Ceremony, Australia could build a permanent Civic Reserve trained in AI, digital twins, logistics, communications, citizen science, disaster resilience, cultural stewardship and space-weather awareness.
+
+Paragraph 45
+The volunteers who help Queensland welcome the world could become long-term civic stewards of Earth and the solar system.
+
+Paragraph 46
+Queensland already contains the beginning of an unusual capability corridor:
+
+Paragraph 47
+CSIRO Vetra at Pullenvale → universities and health networks → Brisbane 2032 → PsiQuantum at Moreton Bay → Redlands and Minjerribah community compute → Gold Coast and South East Queensland → Australian national and international networks.
+
+Paragraph 48
+PsiQuantum broke ground at Moreton Bay Central in June 2026 on its proposed utility-scale fault-tolerant photonic quantum computer, following the opening of its Test and Validation Lab at Griffith University. Australia should connect that specialised capability with classical supercomputing, community compute, schools, hospitals, researchers and public-interest applications rather than allowing each layer to develop as an isolated island.
+
+Paragraph 49
+Using an all-in policy-planning allowance of A$6 million per frontier-class local node, a 32-site first cohort—four varied sites in each state and territory—would represent approximately A$192 million.
+
+Paragraph 50
+A 100-site learning network would represent approximately A$600 million.
+
+Paragraph 51
+Australia’s population of approximately 27.8 million produces a simple starting envelope of roughly 2,780 node-equivalents at one per 10,000 people. A fully built frontier-class network at the same allowance would be approximately A$16.68 billion.
+
+Paragraph 52
+Using the world-cities dataset accompanying this submission, approximately 41,549 listed places have a recorded population of at least 9,000. At A$6 million per location, that produces a global planning thought experiment of approximately A$249.3 billion. Using a rounded 44,000 locations produces A$264 billion.
+
+Paragraph 53
+That is in the same broad order of magnitude as the public A$268–368 billion life-cycle estimate for Australia’s nuclear-powered submarine program under AUKUS.
+
+Paragraph 54
+I make that comparison deliberately.
+
+Paragraph 55
+It is not an accounting claim that submarines and civic AI racks perform the same task. It is a strategic and moral question about what humanity is prepared to count as security infrastructure.
+
+Paragraph 56
+Would a global network of locally governed intelligence, education, science, cultural understanding, disaster resilience and human self-alignment create more peace and shared capability than placing the equivalent resources into a single deterrence program?
+
+Paragraph 57
+Australia has also shown that it can mobilise enormous resources quickly when a shock arrives. More than A$90 billion was committed through the Australian response to the Global Financial Crisis, and Commonwealth and state COVID-era support packages reached approximately A$327 billion under broad Parliamentary Budget Office accounting.
+
+Paragraph 58
+The next market, climate, cyber, health or geopolitical shock will again produce rapid public expenditure.
+
+Paragraph 59
+The question is whether we invent that spending program in the panic—or prepare a shelf-ready program of productive, sovereign, decentralised infrastructure beforehand.
+
+Paragraph 60
+The computing horizon is also extending beyond terrestrial data centres.
+
+Paragraph 61
+SpaceX’s published architecture now connects TERAFAB advanced semiconductor manufacturing, reusable Starship launch, Starlink V3 communications and large orbital AI-compute satellites. Its filings describe a long-term TERAFAB objective of producing one terawatt of compute hardware per year, including hardware optimised for orbital use.
+
+Paragraph 62
+Starlink V3 is designed for approximately one terabit per second of downlink capacity per satellite, with up to 60 V3 satellites carried on a Starship deployment. SpaceX has also filed application SAT-LOA-20260630-00264 for a proposed third-generation Starlink architecture of up to 100,000 satellites.
+
+Paragraph 63
+The orbital AI programme being publicly described as Starmind takes the trajectory further: solar-powered data centres in space, optical networking and potentially enormous constellations of compute satellites. SpaceX’s own public filings describe an architecture that could begin deploying large orbital AI systems from 2028 and eventually scale into millions of satellites.
+
+Paragraph 64
+SpaceX’s United States launch system already spans four primary pads, while Starship infrastructure is expanding across Starbase in Texas and launch facilities in Florida. Its published design objective is full and rapid reuse approaching commercial-aviation turnaround, eventually supporting multiple launches per day.
+
+Paragraph 65
+The trajectory I see by 2028 is daily and eventually multiple-daily Starship activity supporting Starlink V3, Artemis and Gateway missions, lunar infrastructure, scientific payloads, commercial activity and orbital compute. NASA’s current Artemis architecture places the Gateway and a second crewed lunar surface expedition around the September 2028 Artemis IV mission window.
+
+Paragraph 66
+Australia should not respond by moving every egg from a terrestrial data-centre basket into a SpaceX basket.
+
+Paragraph 67
+It should build the interfaces between all the baskets.
+
+Paragraph 68
+The next three total solar eclipses crossing Australia provide a beautiful public timeline for this work:
+
+Paragraph 69
+22 July 2028: totality through Australia and Sydney;
+
+Paragraph 70
+25 November 2030: totality across southern Australia, ending just northwest of Brisbane;
+
+Paragraph 71
+13 July 2037: totality across Brisbane, the Gold Coast and South East Queensland, including Quandamooka Country.
+
+Paragraph 72
+These should become milestones for national citizen science, art, music, space-weather education, distributed sensors, public simulation and civic participation.
+
+Paragraph 73
+Between them sits Brisbane 2032.
+
+Paragraph 74
+Australia is already known for producing some of the world’s finest athletes.
+
+Paragraph 75
+The Protopian Gambit is to use this period to also produce the world’s most capable generation of civic stewards—Australians of every age who understand AI, data, energy, Country, community, disaster resilience, science, space and the responsibilities that accompany powerful tools.
+
+Paragraph 76
+We can be more than spectators of the intelligence age.
+
+Paragraph 77
+We can be its civic architects.
+
+Paragraph 78
+We go beyond.
+
+Paragraph 79
+1. Continuing the local-government fiscal sustainability argument
+
+Paragraph 80
+My earlier submission to the inquiry into Local Government Funding and Fiscal Sustainability argued that councils operate inside an Incomplete Ledger.
+
+Paragraph 81
+Local governments are expected to maintain infrastructure, community wellbeing, environmental assets, social cohesion, public spaces, disaster readiness and civic trust. Yet much of the work that sustains those systems—caregiving, mentoring, volunteering, local knowledge, cultural stewardship and ecological maintenance—is poorly represented in conventional economic accounting.
+
+Paragraph 82
+That submission proposed a Braided Economy, a Community-Hour, community sovereign wealth mechanisms, sovereign digital twins, fractal governance and a Minjerribah pilot incorporating First Nations data sovereignty.
+
+Paragraph 83
+This submission asks the next physical-infrastructure question:
+
+Paragraph 84
+Where should the intelligence that helps operate those civic systems live? Who should own it? Who should understand it? Who should be capable of changing it when it is wrong?
+
+Paragraph 85
+If every council, school, health service and community becomes a permanent customer of a distant proprietary cloud, AI may simply become another recurring cost and another form of capability dependency.
+
+Paragraph 86
+If Australia builds locally accessible infrastructure, open models, transferable skills and interoperable systems, local government can become a competent participant in the intelligence age rather than merely buying reports and subscriptions from it.
+
+Paragraph 87
+The data-centre inquiry therefore reaches directly into local-government fiscal sustainability.
+
+Paragraph 88
+The policy choice is not simply how many data centres Australia approves.
+
+Paragraph 89
+It is whether communities retain enough infrastructure, intelligence and skill to participate in the systems that increasingly shape their services, finances and futures.
+
+Paragraph 90
+2. AI infrastructure is an ecology, not a building type
+
+Paragraph 91
+The phrase “AI and data centres” can accidentally place the building at the centre of the story.
+
+Paragraph 92
+The intelligence ecology is much broader.
+
+Paragraph 93
+A modern phone contains neural-processing hardware capable of running local models.
+
+Paragraph 94
+A personal computer or workstation can run private language, image, video and scientific models.
+
+Paragraph 95
+A neighbourhood node can coordinate sensors, emergency information and local communications.
+
+Paragraph 96
+A community rack can run large models, digital twins, fine-tuning, rendering, simulation and local research.
+
+Paragraph 97
+A state or Commonwealth system can run larger public-interest and strategic workloads.
+
+Paragraph 98
+A hyperscale data centre can train frontier systems and elastically serve millions of users.
+
+Paragraph 99
+A quantum computer may accelerate specialised problems that remain difficult for classical systems.
+
+Paragraph 100
+An orbital system may eventually combine abundant solar power, optical networking and large-scale compute beyond Earth’s atmosphere.
+
+Paragraph 101
+None of these layers makes the others obsolete.
+
+Paragraph 102
+Australia needs the whole stack.
+
+Paragraph 103
+Proposed federated compute continuum
+
+Paragraph 104
+Layer
+
+Paragraph 105
+Principal role
+
+Paragraph 106
+Sovereignty principle
+
+Paragraph 107
+L0 — Personal and household
+
+Paragraph 108
+Personal AI, living memoirs, private RAG, health and ageing support, household sensors, local creative tools and self-directed learning
+
+Paragraph 109
+My data, my keys, my permissions and my ability to disconnect
+
+Paragraph 110
+L1 — Neighbourhood and edge
+
+Paragraph 111
+Disaster kiosks, communications meshes, local sensors, schools, libraries, small shared clusters and community information
+
+Paragraph 112
+Explicit sharing, graceful degradation and local continuity
+
+Paragraph 113
+L2 — Community, postcode or bioregional compute
+
+Paragraph 114
+One serious rack or suitable cluster supporting local development, models, simulations, digital twins, citizen science, creative industries, SMEs and training
+
+Paragraph 115
+Shared national infrastructure physically accessible to communities
+
+Paragraph 116
+State and territory
+
+Paragraph 117
+Health, education, infrastructure, environment, emergency coordination, larger research and public-service workloads
+
+Paragraph 118
+State capability federated with local and Commonwealth systems
+
+Paragraph 119
+Commonwealth and national research
+
+Paragraph 120
+Australian foundation models, scientific compute, strategic workloads, model evaluation and national coordination
+
+Paragraph 121
+National capability without technological isolation
+
+Paragraph 122
+Hyperscale commercial
+
+Paragraph 123
+Frontier training, elastic inference, global services and extremely large workloads
+
+Paragraph 124
+Competition, portability, community benefit and avoidance of permanent lock-in
+
+Paragraph 125
+Quantum and specialised accelerators
+
+Paragraph 126
+Chemistry, materials, optimisation, cryptography and other specialised computational structures
+
+Paragraph 127
+Australian skill, access and interoperability with classical compute
+
+Paragraph 128
+Orbital and future systems
+
+Paragraph 129
+Communications, global sensing, specialised scientific workloads and future AI compute
+
+Paragraph 130
+Australian-controlled applications, permissions, protocols and ground infrastructure
+
+Paragraph 131
+First Nations and Native Nations should not be placed beneath local government in this diagram.
+
+Paragraph 132
+They form a sovereignty plane crossing every layer.
+
+Paragraph 133
+A sovereign Quandamooka model, Digital Twin of Country or cultural knowledge system may use personal devices, community racks, national research compute and international models while remaining governed by Quandamooka authority.
+
+Paragraph 134
+The same principle can extend to Māori, Pacific and other Native Nations.
+
+Paragraph 135
+The purpose of federation is not to send everything upwards.
+
+Paragraph 136
+It is to make choices possible.
+
+Paragraph 137
+3. Filling the missing middle
+
+Paragraph 138
+The weakest layer in the present Australian stack is the human-scale infrastructure between personal devices and major data centres.
+
+Paragraph 139
+That missing middle is where community-scale sovereign compute belongs.
+
+Paragraph 140
+I use one serious node per approximately 10,000 people as a starting ratio because it is understandable and large enough to support shared capability. It is not intended to erase geography, Country or real communities.
+
+Paragraph 141
+A dense metropolitan area may organise several nodes through schools, universities, hospitals, libraries and industry precincts.
+
+Paragraph 142
+A remote region may use a smaller cluster with satellite communications and stronger energy resilience.
+
+Paragraph 143
+An island may prioritise offline operation.
+
+Paragraph 144
+A First Nation may structure its node around cultural authority and collective data governance.
+
+Paragraph 145
+A university town may host more specialised training and research.
+
+Paragraph 146
+A hospital precinct may combine clinical research, private inference and heat reuse.
+
+Paragraph 147
+A creative region may emphasise film, games, XR, virtual production and cultural preservation.
+
+Paragraph 148
+The architecture should be vendor-neutral and generation-flexible.
+
+Paragraph 149
+Current reference points include NVIDIA GB200 and GB300-class systems and AMD Helios or Instinct rack-scale systems. NVIDIA specifies power of up to approximately 142 kilowatts for GB300 NVL72 systems, while AMD is developing Helios around open rack-scale standards and a broad partner ecosystem.
+
+Paragraph 150
+Previous-generation H100, H200, A100 and comparable systems remain useful for inference, fine-tuning, rendering, education, simulations and research.
+
+Paragraph 151
+Australia should design a cascading public compute fleet.
+
+Paragraph 152
+As national research facilities and larger urban nodes adopt new generations, earlier systems can move into regional and community use rather than being discarded or permanently concentrated in private facilities.
+
+Paragraph 153
+The hardware generation should follow the workload.
+
+Paragraph 154
+The sovereignty requirement is that communities retain a meaningful local layer.
+
+Paragraph 155
+4. A transparent A$6 million planning unit
+
+Paragraph 156
+For strategic planning, I use an all-in allowance of A$6 million per frontier-class community node.
+
+Paragraph 157
+That package should purchase more than GPUs.
+
+Paragraph 158
+Component
+
+Paragraph 159
+Indicative planning allocation
+
+Paragraph 160
+Rack-scale compute, storage and orchestration hardware
+
+Paragraph 161
+A$4.00 million
+
+Paragraph 162
+Grid connection, liquid cooling, heat exchange, UPS and energy integration
+
+Paragraph 163
+A$650,000
+
+Paragraph 164
+High-speed networking, cybersecurity and backup communications
+
+Paragraph 165
+A$300,000
+
+Paragraph 166
+Secure machine room, fire systems, access control and monitoring
+
+Paragraph 167
+A$250,000
+
+Paragraph 168
+Visible community laboratory and XR just-in-time learning package
+
+Paragraph 169
+A$350,000
+
+Paragraph 170
+Initial spares, specialist onboarding and operational support
+
+Paragraph 171
+A$250,000
+
+Paragraph 172
+Program integration and contingency
+
+Paragraph 173
+A$200,000
+
+Paragraph 174
+Total planning allowance
+
+Paragraph 175
+A$6.00 million
+
+Paragraph 176
+This becomes a common planning unit rather than a locked procurement specification.
+
+Paragraph 177
+Locations with existing high-capacity power, fibre and secure facilities may direct more of the allowance into compute or training.
+
+Paragraph 178
+Remote and disaster-prone sites may direct more into microgrids, batteries, satellite connectivity and physical resilience.
+
+Paragraph 179
+National scale envelopes
+
+Paragraph 180
+Stage
+
+Paragraph 181
+Sites or node-equivalents
+
+Paragraph 182
+Planning envelope
+
+Paragraph 183
+First state and territory cohort
+
+Paragraph 184
+32
+
+Paragraph 185
+A$192 million
+
+Paragraph 186
+National early-adopter network
+
+Paragraph 187
+100
+
+Paragraph 188
+A$600 million
+
+Paragraph 189
+One node in every local-government-scale network
+
+Paragraph 190
+approximately 500–550
+
+Paragraph 191
+approximately A$3.0–3.3 billion
+
+Paragraph 192
+Population starting ratio of one per 10,000 Australians
+
+Paragraph 193
+approximately 2,780
+
+Paragraph 194
+A$16.68 billion
+
+Paragraph 195
+If all 2,780 node-equivalents operated current full-rack systems simultaneously, the national full-load envelope would be approximately 334 megawatts at 120 kilowatts per rack, or approximately 395 megawatts at 142 kilowatts.
+
+Paragraph 196
+That equates to approximately 2.92 to 3.46 terawatt-hours per year at continuous full load.
+
+Paragraph 197
+The important architectural difference is distribution.
+
+Paragraph 198
+Instead of concentrating hundreds of megawatts, backup generation and heat in one fenced industrial precinct, the load is spread across Australia and attached to useful community facilities, generation assets and public heat demand.
+
+Paragraph 199
+A rack at an aquatic centre can contribute heat to pools and hot-water systems.
+
+Paragraph 200
+A rack at a hospital or wellbeing precinct can connect to year-round thermal loads.
+
+Paragraph 201
+A school, university or TAFE can turn the machine into a live curriculum.
+
+Paragraph 202
+A community resilience hub can combine the rack with batteries, solar, communications and emergency facilities.
+
+Paragraph 203
+The electricity is not free.
+
+Paragraph 204
+The heat has already been purchased with the electricity.
+
+Paragraph 205
+The design question is whether that heat becomes waste or a public utility.
+
+Paragraph 206
+5. Build the early-adopter network through networks that already exist
+
+Paragraph 207
+Australia should not begin by selecting a handful of random councils and leaving them alone with complicated hardware.
+
+Paragraph 208
+The Commonwealth should invite early adopters through institutions already capable of convening people and transferring practice.
+
+Paragraph 209
+These include:
+
+Paragraph 210
+the Australian Local Government Association and state local-government associations;
+
+Paragraph 211
+chambers of commerce and regional economic-development networks;
+
+Paragraph 212
+high schools, TAFEs and universities;
+
+Paragraph 213
+hospitals, health services and medical-research networks;
+
+Paragraph 214
+libraries and community centres;
+
+Paragraph 215
+Indigenous businesses, youth programs and developer pathways;
+
+Paragraph 216
+Code Like a Girl, Tech Girls Movement and other girls-in-code and women-in-technology networks;
+
+Paragraph 217
+maker spaces, robotics clubs and citizen-science groups;
+
+Paragraph 218
+film, screen, game, music, XR and creative-industry networks;
+
+Paragraph 219
+emergency-management and environmental organisations;
+
+Paragraph 220
+research institutions including CSIRO;
+
+Paragraph 221
+industry partners willing to provide hardware, models, engineering and knowledge transfer.
+
+Paragraph 222
+The host qualification process should ask:
+
+Paragraph 223
+Does the organisation already contain people capable of learning quickly and teaching others?
+
+Paragraph 224
+Can it provide or partner for suitable power, cooling, networking, security and physical facilities?
+
+Paragraph 225
+Does it have a credible plan for public, educational, research or community use?
+
+Paragraph 226
+Will it publish operating lessons, failures and reusable learning material?
+
+Paragraph 227
+Will it mentor the next cohort?
+
+Paragraph 228
+Can it support data sovereignty, privacy and First Nations governance where relevant?
+
+Paragraph 229
+Can the site remain useful during normal life as well as emergencies?
+
+Paragraph 230
+Is the proposal designed to circulate capability locally rather than merely host private equipment?
+
+Paragraph 231
+Each state and territory should begin with several deliberately different sites.
+
+Paragraph 232
+One may be metropolitan.
+
+Paragraph 233
+One regional.
+
+Paragraph 234
+One remote or disaster-prone.
+
+Paragraph 235
+One may be First Nations-governed, hospital-based, educational, industrial, creative or island-based.
+
+Paragraph 236
+The first cohort should not be expected to know every answer.
+
+Paragraph 237
+Its purpose is to discover the answers.
+
+Paragraph 238
+Every pilot should investigate:
+
+Paragraph 239
+what one rack actually does well;
+
+Paragraph 240
+which workloads should remain personal;
+
+Paragraph 241
+which workloads belong locally;
+
+Paragraph 242
+which workloads should move to state, national or commercial systems;
+
+Paragraph 243
+how people schedule and govern shared compute;
+
+Paragraph 244
+how much capacity is actually used;
+
+Paragraph 245
+which models work best;
+
+Paragraph 246
+which data should never leave;
+
+Paragraph 247
+what power and cooling profiles emerge;
+
+Paragraph 248
+which skills were missing;
+
+Paragraph 249
+what broke;
+
+Paragraph 250
+what surprised people;
+
+Paragraph 251
+which community outcomes justified the infrastructure;
+
+Paragraph 252
+what the next site should do differently.
+
+Paragraph 253
+While cohort one is operating, cohort two should already be completing training, engineering and community design.
+
+Paragraph 254
+The learning system therefore compounds rather than repeatedly restarting.
+
+Paragraph 255
+6. Just-in-time learning comes with the rack
+
+Paragraph 256
+The rack should arrive with a learning environment, not merely an instruction manual.
+
+Paragraph 257
+Every installation should have a live digital twin that represents:
+
+Paragraph 258
+compute nodes and accelerators;
+
+Paragraph 259
+power consumption;
+
+Paragraph 260
+coolant temperatures and flow;
+
+Paragraph 261
+storage and network traffic;
+
+Paragraph 262
+workload scheduling;
+
+Paragraph 263
+model deployment;
+
+Paragraph 264
+cyber events;
+
+Paragraph 265
+component faults;
+
+Paragraph 266
+battery state;
+
+Paragraph 267
+heat-reuse systems;
+
+Paragraph 268
+backup communications;
+
+Paragraph 269
+emergency and degraded modes.
+
+Paragraph 270
+Students, technicians, council employees, health workers, local developers and community members should be able to enter an XR version of the facility before working with the live system.
+
+Paragraph 271
+They should be able to practise:
+
+Paragraph 272
+starting and stopping workloads;
+
+Paragraph 273
+allocating compute;
+
+Paragraph 274
+deploying local models;
+
+Paragraph 275
+responding to cooling faults;
+
+Paragraph 276
+isolating compromised services;
+
+Paragraph 277
+moving workloads to another node;
+
+Paragraph 278
+entering disaster mode;
+
+Paragraph 279
+restoring from known-good images;
+
+Paragraph 280
+monitoring energy and heat;
+
+Paragraph 281
+inspecting model and dataset provenance;
+
+Paragraph 282
+applying cultural and privacy permissions;
+
+Paragraph 283
+maintaining the surrounding community laboratory.
+
+Paragraph 284
+The training should be modular, visual and updated with each hardware generation.
+
+Paragraph 285
+It should support people from secondary-school level through to specialist engineering.
+
+Paragraph 286
+A Year 10 student should be able to see the architecture.
+
+Paragraph 287
+A TAFE student should be able to maintain parts of it.
+
+Paragraph 288
+A university researcher should be able to federate experiments through it.
+
+Paragraph 289
+A local developer should be able to deploy useful models.
+
+Paragraph 290
+A hospital should be able to train approved private workloads.
+
+Paragraph 291
+A council planner should be able to run a simulation rather than merely commission a report.
+
+Paragraph 292
+A Traditional Owner organisation should be able to connect a sovereign model under its own governance.
+
+Paragraph 293
+The most important output of the first racks may not be compute.
+
+Paragraph 294
+It may be thousands of Australians becoming familiar with how intelligence infrastructure actually works.
+
+Paragraph 295
+7. Everyday capability and extraordinary resilience
+
+Paragraph 296
+Distributed compute earns its place by remaining useful every day.
+
+Paragraph 297
+Potential everyday uses include:
+
+Paragraph 298
+local-government digital twins;
+
+Paragraph 299
+planning and infrastructure simulation;
+
+Paragraph 300
+environmental and coastal sensing;
+
+Paragraph 301
+water, waste, energy and transport modelling;
+
+Paragraph 302
+health and ageing research;
+
+Paragraph 303
+local software and AI development;
+
+Paragraph 304
+language and cultural preservation;
+
+Paragraph 305
+agricultural and food-system intelligence;
+
+Paragraph 306
+virtual production, film, games and XR;
+
+Paragraph 307
+citizen science;
+
+Paragraph 308
+secondary-school, TAFE and university education;
+
+Paragraph 309
+SME access to advanced models;
+
+Paragraph 310
+robotics and advanced manufacturing;
+
+Paragraph 311
+public-interest legal and policy analysis;
+
+Paragraph 312
+locally hosted open models;
+
+Paragraph 313
+Australian model evaluation;
+
+Paragraph 314
+community arts, music and storytelling.
+
+Paragraph 315
+The same infrastructure can enter reduced or specialised modes during:
+
+Paragraph 316
+flood;
+
+Paragraph 317
+bushfire;
+
+Paragraph 318
+cyclone;
+
+Paragraph 319
+pandemic;
+
+Paragraph 320
+cyberattack;
+
+Paragraph 321
+grid failure;
+
+Paragraph 322
+telecommunications failure;
+
+Paragraph 323
+supply-chain disruption;
+
+Paragraph 324
+severe space weather;
+
+Paragraph 325
+other geophysical or celestial events.
+
+Paragraph 326
+A local node can preserve maps, emergency directories, sensor feeds, resource inventories, local identity, translation and trusted communications when external services are congested or unavailable.
+
+Paragraph 327
+The node should not attempt to reproduce the entire internet.
+
+Paragraph 328
+It should keep the civic nervous system alive.
+
+Paragraph 329
+A diversity of vendors, models, runtimes and locations also reduces common-mode cyber risk. One fault, price increase, political decision, software failure or ownership change should not disable every layer simultaneously.
+
+Paragraph 330
+The objective is not an indestructible machine.
+
+Paragraph 331
+It is infrastructure with multiple useful operating states rather than one giant on/off switch.
+
+Paragraph 332
+8. Sovereignty means more than locating a server in Australia
+
+Paragraph 333
+A rack is not sovereign merely because it sits on Australian soil.
+
+Paragraph 334
+Sovereignty should include:
+
+Paragraph 335
+data custody;
+
+Paragraph 336
+encryption keys;
+
+Paragraph 337
+identity;
+
+Paragraph 338
+permissions;
+
+Paragraph 339
+model weights;
+
+Paragraph 340
+model preferences;
+
+Paragraph 341
+software and runtime;
+
+Paragraph 342
+workload portability;
+
+Paragraph 343
+network dependence;
+
+Paragraph 344
+energy dependence;
+
+Paragraph 345
+hardware supply;
+
+Paragraph 346
+local skills;
+
+Paragraph 347
+maintenance;
+
+Paragraph 348
+recovery;
+
+Paragraph 349
+governance;
+
+Paragraph 350
+the practical ability to change providers.
+
+Paragraph 351
+A foreign-owned system can increase Australian sovereignty when it expands our capability and preserves alternatives.
+
+Paragraph 352
+An Australian-located proprietary system can weaken sovereignty if nobody else can understand, repair, move or replace it.
+
+Paragraph 353
+The national objective should be:
+
+Paragraph 354
+Sovereignty without isolation.
+
+Paragraph 355
+Australia should use the best systems available while retaining the capability to leave, substitute, recover, interoperate and build its own.
+
+Paragraph 356
+Personal sovereignty through Aura of Intelligence
+
+Paragraph 357
+AI sovereignty begins with the person.
+
+Paragraph 358
+Persistent AI systems may eventually know a person’s memories, relationships, health history, aspirations, fears, politics, finances, movement, voice, face, correspondence and values.
+
+Paragraph 359
+A one-size-fits-all terms-and-conditions agreement is not an adequate constitutional framework for that relationship.
+
+Paragraph 360
+Aura of Intelligence proposes a user-owned digital twin and a machine-readable permissions layer through which the person can express:
+
+Paragraph 361
+what may leave their device;
+
+Paragraph 362
+what may be used for inference;
+
+Paragraph 363
+what may be used for training;
+
+Paragraph 364
+whether derived representations may be retained;
+
+Paragraph 365
+who may access health, family or cultural data;
+
+Paragraph 366
+whether information may leave Australia;
+
+Paragraph 367
+what may be shared during an emergency;
+
+Paragraph 368
+what happens when permission is withdrawn;
+
+Paragraph 369
+which models and values the person wants their AI to use.
+
+Paragraph 370
+The person should own their history even when they withdraw another organisation’s permission to use it.
+
+Paragraph 371
+This is not merely privacy.
+
+Paragraph 372
+It is personal constitutional agency.
+
+Paragraph 373
+First Nations sovereignty and Digital Twins of Country
+
+Paragraph 374
+First Nations data sovereignty must be a load-bearing architectural principle.
+
+Paragraph 375
+The Commonwealth’s Framework for Governance of Indigenous Data already seeks to place Aboriginal and Torres Strait Islander peoples at the centre of data governance and strengthen their authority across the data lifecycle.
+
+Paragraph 376
+A Minjerribah pilot should explore a self-sovereign Quandamooka AI and Digital Twin of Country governed with the relevant Quandamooka people and institutions.
+
+Paragraph 377
+Different permission zones could apply to different knowledge.
+
+Paragraph 378
+Some material may be public.
+
+Paragraph 379
+Some may be available to community members.
+
+Paragraph 380
+Some may require a cultural role, relationship, age, gender, family connection or other permission determined by custodians.
+
+Paragraph 381
+Some may permit a particular research query without permitting general model training.
+
+Paragraph 382
+Some may permit an aggregate answer while protecting the underlying material.
+
+Paragraph 383
+Some may remain within Quandamooka-controlled infrastructure.
+
+Paragraph 384
+Some may remain closed.
+
+Paragraph 385
+Special data warrants special permissions.
+
+Paragraph 386
+The architecture should make it possible for a First Nation to say:
+
+Paragraph 387
+These are our models. These are our data. These are the permissions under which you may interact with them. Access does not silently convert custody into ownership.
+
+Paragraph 388
+The preferred direction is:
+
+Paragraph 389
+Models visit data more often than data has to visit models.
+
+Paragraph 390
+That principle can become one of Australia’s most valuable international contributions.
+
+Paragraph 391
+9. AI alignment begins with human self-alignment
+
+Paragraph 392
+Much of the global AI-alignment debate asks how artificial intelligence can be made to behave according to human values.
+
+Paragraph 393
+The prior question is:
+
+Paragraph 394
+Which human values, expressed by whom, under what conditions, at what scale and with what right of revision?
+
+Paragraph 395
+Humanity has never held one permanent values vector.
+
+Paragraph 396
+Individuals disagree with their families.
+
+Paragraph 397
+Communities disagree internally.
+
+Paragraph 398
+Cultures use different words for similar virtues and similar words for different ideas.
+
+Paragraph 399
+Values change through experience, reflection and time.
+
+Paragraph 400
+A centralised AI-alignment process risks encoding the preferences of whoever owns the largest model, dataset, committee or government.
+
+Paragraph 401
+A federated alignment process can preserve plurality while making common ground visible.
+
+Paragraph 402
+I propose recurring participatory exercises in which people identify:
+
+Paragraph 403
+values and lessons worth carrying from the past;
+
+Paragraph 404
+values needed in the present;
+
+Paragraph 405
+virtues they hope to cultivate in the future;
+
+Paragraph 406
+failures they do not want repeated;
+
+Paragraph 407
+hopes they want represented;
+
+Paragraph 408
+how they arrived at those conclusions;
+
+Paragraph 409
+what Joyful Responsible Abundance means in their context.
+
+Paragraph 410
+These reflections can occur at multiple scales:
+
+Paragraph 411
+self → family → community → Country or tribe → town → city → bioregion → state → nation → company → AI system → planet → future generations
+
+Paragraph 412
+The output should not be one flattened global answer.
+
+Paragraph 413
+The valuable dataset includes the differences:
+
+Paragraph 414
+Where do cultures converge?
+
+Paragraph 415
+Where do they diverge?
+
+Paragraph 416
+Which apparent conflicts come from different definitions?
+
+Paragraph 417
+Which principles remain stable across language and geography?
+
+Paragraph 418
+Which responsibilities change with scale?
+
+Paragraph 419
+What does abundance mean to a remote island, a dense city, a family, a corporation and an AI?
+
+Paragraph 420
+How do communities wish to resolve disagreement without erasing one another?
+
+Paragraph 421
+Joyful Responsible Abundance as an opening orientation
+
+Paragraph 422
+Joyful asks whether a possibility expands life, connection, creativity, meaning, curiosity and flourishing.
+
+Paragraph 423
+Responsible asks about consequences, obligations, consent, stewardship, externalities and effects on others.
+
+Paragraph 424
+Abundance asks whether knowledge, capability, health, energy, care, time, food, creativity and opportunity can be expanded rather than artificially restricted.
+
+Paragraph 425
+The three terms constrain and enrich one another.
+
+Paragraph 426
+Joy without responsibility can become short-horizon indulgence.
+
+Paragraph 427
+Responsibility without joy can become grim control.
+
+Paragraph 428
+Abundance without responsibility can become extraction.
+
+Paragraph 429
+Their overlap provides an orientation for exploration.
+
+Paragraph 430
+It does not impose a destination.
+
+Paragraph 431
+GAJRA Earth
+
+Paragraph 432
+GAJRA Earth—the Global Association for Joyful Responsible Abundance—is my proposed international, volunteer-led connective layer.
+
+Paragraph 433
+It is not intended to become a global authority.
+
+Paragraph 434
+It is intended to help communities find one another, share experiments, exchange art and music, build civic and scientific projects, test distributed systems and participate in global reflection without surrendering local sovereignty.
+
+Paragraph 435
+A locally governed rack can become a GAJRA node.
+
+Paragraph 436
+A school can participate.
+
+Paragraph 437
+A First Nation can participate under its own protocols.
+
+Paragraph 438
+A university can connect research.
+
+Paragraph 439
+An island can preserve its language and environmental data.
+
+Paragraph 440
+A city can model futures.
+
+Paragraph 441
+An individual can participate through their Aura while keeping private material private.
+
+Paragraph 442
+The network grows by resonance.
+
+Paragraph 443
+A community sees something useful, adapts it and shares what it learned.
+
+Paragraph 444
+That is how the infrastructure supports AI alignment without turning alignment into another top-down imposition.
+
+Paragraph 445
+10. Bridging the market and reciprocity braids
+
+Paragraph 446
+The community compute program requires both professional markets and community participation.
+
+Paragraph 447
+They should remain distinct.
+
+Paragraph 448
+Market braid
+
+Paragraph 449
+Reciprocity braid
+
+Paragraph 450
+Hardware procurement
+
+Paragraph 451
+Verified community contribution
+
+Paragraph 452
+Electricity and network services
+
+Paragraph 453
+Mentoring and teaching
+
+Paragraph 454
+Cooling and building works
+
+Paragraph 455
+Citizen science
+
+Paragraph 456
+Licensed engineering
+
+Paragraph 457
+Environmental mapping
+
+Paragraph 458
+Cybersecurity professionals
+
+Paragraph 459
+Community data stewardship
+
+Paragraph 460
+Clinical and research staff
+
+Paragraph 461
+Disaster exercises
+
+Paragraph 462
+Paid operators and technicians
+
+Paragraph 463
+Cultural and language projects
+
+Paragraph 464
+Insurance, compliance and maintenance
+
+Paragraph 465
+Open-source development
+
+Paragraph 466
+Commercial products and services
+
+Paragraph 467
+Community events and local care
+
+Paragraph 468
+The market braid uses Australian dollars and conventional contracts.
+
+Paragraph 469
+The reciprocity braid uses the C-Hour.
+
+Paragraph 470
+One verified hour equals one C-Hour.
+
+Paragraph 471
+The C-Hour has no fiat equivalent.
+
+Paragraph 472
+It is not purchased, traded for profit or translated into an hourly wage.
+
+Paragraph 473
+Each community determines:
+
+Paragraph 474
+what forms of contribution qualify;
+
+Paragraph 475
+how contribution is verified;
+
+Paragraph 476
+which benefits are offered;
+
+Paragraph 477
+how many C-Hours particular access arrangements require;
+
+Paragraph 478
+which benefits are limited by capacity;
+
+Paragraph 479
+how decisions can be reviewed or changed.
+
+Paragraph 480
+Earn-to-Heal
+
+Paragraph 481
+The flagship application is Earn-to-Heal.
+
+Paragraph 482
+Community contribution could provide access to:
+
+Paragraph 483
+clinically governed HBOT;
+
+Paragraph 484
+sauna and thermal wellbeing infrastructure;
+
+Paragraph 485
+Aura Geode and Aura Genesis research pathways;
+
+Paragraph 486
+community wellbeing programs;
+
+Paragraph 487
+preventative-health education;
+
+Paragraph 488
+approved local health-cooperative services.
+
+Paragraph 489
+Other community-decided benefits could include:
+
+Paragraph 490
+queue priority;
+
+Paragraph 491
+VIP community-event tickets;
+
+Paragraph 492
+access to better community-grown produce;
+
+Paragraph 493
+workshops;
+
+Paragraph 494
+shared tools;
+
+Paragraph 495
+maker-space time;
+
+Paragraph 496
+local transport privileges;
+
+Paragraph 497
+equipment access;
+
+Paragraph 498
+community experiences;
+
+Paragraph 499
+recognition and credentials.
+
+Paragraph 500
+These are benefits created and stipulated within the reciprocity braid.
+
+Paragraph 501
+They are not market wages in disguise.
+
+Paragraph 502
+This is how volunteers can share in the social infrastructure they help build rather than simply donating free labour to a government or technology supplier.
+
+Paragraph 503
+11. Brisbane 2032: from volunteers to civic stewards
+
+Paragraph 504
+The Brisbane 2032 Olympic and Paralympic Games should be treated as a capability deadline, not merely an event deadline.
+
+Paragraph 505
+Queensland’s official legacy framing already emphasises participation, belonging and benefits extending beyond the event, while the state’s volunteering strategy seeks to strengthen volunteering through 2032 and beyond.
+
+Paragraph 506
+The Games will require a vast temporary workforce.
+
+Paragraph 507
+The usual pattern is that volunteers are recruited, trained, mobilised and then dispersed after the Closing Ceremony.
+
+Paragraph 508
+That is an enormous loss of civic energy.
+
+Paragraph 509
+I propose that the volunteer system become the seed of a permanent Civic Reserve.
+
+Paragraph 510
+Participants could receive just-in-time training through local racks and XR environments in:
+
+Paragraph 511
+event logistics;
+
+Paragraph 512
+crowd movement;
+
+Paragraph 513
+accessibility;
+
+Paragraph 514
+translation;
+
+Paragraph 515
+digital literacy;
+
+Paragraph 516
+local AI systems;
+
+Paragraph 517
+emergency communications;
+
+Paragraph 518
+disaster resilience;
+
+Paragraph 519
+community health;
+
+Paragraph 520
+citizen science;
+
+Paragraph 521
+digital twins;
+
+Paragraph 522
+environmental monitoring;
+
+Paragraph 523
+cybersecurity awareness;
+
+Paragraph 524
+media and creative production;
+
+Paragraph 525
+space-weather observation.
+
+Paragraph 526
+Their verified contribution could be recognised through C-Hours and the Earn-to-Heal loop.
+
+Paragraph 527
+After 2032, the network could continue supporting:
+
+Paragraph 528
+local events;
+
+Paragraph 529
+festivals;
+
+Paragraph 530
+disaster response;
+
+Paragraph 531
+environmental projects;
+
+Paragraph 532
+community technology;
+
+Paragraph 533
+health and ageing programs;
+
+Paragraph 534
+schools and mentoring;
+
+Paragraph 535
+civic deliberation;
+
+Paragraph 536
+scientific observations;
+
+Paragraph 537
+planetary and space projects.
+
+Paragraph 538
+The volunteers become more than an event workforce.
+
+Paragraph 539
+They become civic stewards of Earth.
+
+Paragraph 540
+And as Australian space, quantum, robotics, satellite and scientific capability expands, some of those same people can become civic space stewards.
+
+Paragraph 541
+They need not all become aerospace engineers.
+
+Paragraph 542
+A solar-system civilisation also needs teachers, artists, coders, translators, carers, historians, medical professionals, growers, builders, communicators, organisers, sensor maintainers, citizen scientists and people capable of providing human oversight to complex AI and robotic systems.
+
+Paragraph 543
+Australia is already excellent at mobilising people around sport.
+
+Paragraph 544
+The next step is mobilising people around shared capability.
+
+Paragraph 545
+12. A Queensland frontier-compute corridor
+
+Paragraph 546
+Queensland is unusually positioned to test the whole stack.
+
+Paragraph 547
+Pullenvale: sovereign edge AI
+
+Paragraph 548
+CSIRO’s Vetra at the Queensland Centre for Advanced Technologies demonstrates compact, modular computing located near sensors and physical systems, integrated with larger core and cloud infrastructure.
+
+Paragraph 549
+Moreton Bay: utility-scale quantum ambition
+
+Paragraph 550
+PsiQuantum’s Moreton Bay Central project aims to construct a utility-scale fault-tolerant photonic quantum computer using tens of thousands of photonic chips, large-scale cryogenic infrastructure and a growing Australian technical ecosystem. Its Griffith University Test and Validation Lab provides a nearby research and training anchor.
+
+Paragraph 551
+Brisbane: event, university, health and creative capability
+
+Paragraph 552
+Brisbane brings universities, hospitals, research, creative industries, major infrastructure and the 2032 mobilisation horizon.
+
+Paragraph 553
+Redlands and Minjerribah: community and island edge testing
+
+Paragraph 554
+Redland City can test how the architecture reaches local government, schools, businesses, community organisations, Country, environmental systems and disaster resilience.
+
+Paragraph 555
+Minjerribah provides a practical island setting for testing:
+
+Paragraph 556
+local operation during network disruption;
+
+Paragraph 557
+sensor and digital-twin continuity;
+
+Paragraph 558
+ferry and transport logistics;
+
+Paragraph 559
+environmental and coastal models;
+
+Paragraph 560
+community communications;
+
+Paragraph 561
+renewable energy and batteries;
+
+Paragraph 562
+local model hosting;
+
+Paragraph 563
+First Nations data governance;
+
+Paragraph 564
+creative and tourism uses;
+
+Paragraph 565
+community access and training.
+
+Paragraph 566
+Ready SET Co. is intended to make sustainable employment and training as important as the rack itself.
+
+Paragraph 567
+Gold Coast and South East Queensland: regional federation
+
+Paragraph 568
+The Gold Coast, Brisbane, Moreton Bay, Redlands and surrounding communities can connect multiple styles of node through one regional learning network.
+
+Paragraph 569
+The opportunity is not simply to announce that Queensland contains a quantum computer, an edge system or Olympic infrastructure.
+
+Paragraph 570
+It is to connect them into a public capability ecosystem.
+
+Paragraph 571
+13. Prepare the productive program before the next shock
+
+Paragraph 572
+Governments often appear fiscally constrained until a crisis arrives.
+
+Paragraph 573
+Then the constraint changes almost overnight.
+
+Paragraph 574
+Australia committed more than A$90 billion through its Global Financial Crisis response over five years. COVID-era Commonwealth and state packages reached approximately A$327 billion under broad Parliamentary Budget Office accounting.
+
+Paragraph 575
+Those interventions served their circumstances.
+
+Paragraph 576
+The lesson is that Australia possesses the fiscal and administrative capacity to act at enormous scale when political urgency aligns.
+
+Paragraph 577
+Financial markets are also becoming faster, more automated, more tokenised and increasingly capable of operating continuously across borders.
+
+Paragraph 578
+Debt repricing, cyber events, climate shocks, geopolitical disruption, automated trading and new digital market structures can transmit stress more quickly than twentieth-century bureaucratic procurement systems can respond.
+
+Paragraph 579
+Australia should therefore maintain a shelf-ready portfolio of productive infrastructure capable of absorbing counter-cyclical investment.
+
+Paragraph 580
+A distributed civic-compute program is particularly suitable because it can:
+
+Paragraph 581
+be deployed across every state and territory;
+
+Paragraph 582
+use schools, hospitals, universities and public facilities;
+
+Paragraph 583
+generate skilled work;
+
+Paragraph 584
+strengthen local supply chains;
+
+Paragraph 585
+improve national resilience;
+
+Paragraph 586
+support small business and research;
+
+Paragraph 587
+create permanent public assets;
+
+Paragraph 588
+accelerate AI literacy;
+
+Paragraph 589
+increase competition and reduce dependency;
+
+Paragraph 590
+leave communities with capability after the stimulus ends.
+
+Paragraph 591
+The question is not whether another large intervention will ever occur.
+
+Paragraph 592
+The question is what we will wish we had prepared when it does.
+
+Paragraph 593
+14. The Protopian Gambit
+
+Paragraph 594
+The Australian starting envelope is already significant.
+
+Paragraph 595
+Approximately 2,780 frontier-node equivalents at A$6 million each produces a national thought experiment of approximately A$16.68 billion.
+
+Paragraph 596
+That is large enough to transform national capability while remaining much smaller than past crisis interventions or the full AUKUS submarine estimate.
+
+Paragraph 597
+The global scale is more provocative.
+
+Paragraph 598
+The accompanying cities dataset contains 44,691 records. Approximately 41,549 have recorded populations of at least 9,000.
+
+Paragraph 599
+At A$6 million per location:
+
+Paragraph 600
+41,549 × A$6 million = A$249.294 billion
+
+Paragraph 601
+Using a rounded 44,000 locations:
+
+Paragraph 602
+44,000 × A$6 million = A$264 billion
+
+Paragraph 603
+The public estimate for Australia’s AUKUS nuclear-powered submarine program is approximately A$268–368 billion across its life.
+
+Paragraph 604
+I know these programs are not alike.
+
+Paragraph 605
+That is why the comparison matters.
+
+Paragraph 606
+AUKUS asks what Australia is willing to invest in deterrence, sovereign engineering and strategic capability.
+
+Paragraph 607
+The Protopian Gambit asks what humanity might invest in:
+
+Paragraph 608
+distributed intelligence;
+
+Paragraph 609
+education;
+
+Paragraph 610
+language;
+
+Paragraph 611
+community resilience;
+
+Paragraph 612
+citizen science;
+
+Paragraph 613
+AI alignment;
+
+Paragraph 614
+disaster preparation;
+
+Paragraph 615
+cultural understanding;
+
+Paragraph 616
+local creativity;
+
+Paragraph 617
+open models;
+
+Paragraph 618
+data sovereignty;
+
+Paragraph 619
+peaceful international cooperation.
+
+Paragraph 620
+I would like humanity to be willing to place a A$250–264 billion gambit on helping tens of thousands of communities understand themselves, understand one another and participate meaningfully in the intelligence age.
+
+Paragraph 621
+Australia would not have to fund the entire world.
+
+Paragraph 622
+It could begin the pattern.
+
+Paragraph 623
+Australian local-government networks can connect with counterparts overseas.
+
+Paragraph 624
+Chambers of commerce can identify capable businesses.
+
+Paragraph 625
+Universities can connect through the accompanying dataset of thousands of institutions.
+
+Paragraph 626
+First Nations can connect with Native Nations.
+
+Paragraph 627
+Schools can twin projects.
+
+Paragraph 628
+Hospitals can share approved research.
+
+Paragraph 629
+GAJRA Earth can help communities find one another.
+
+Paragraph 630
+Vendors can provide hardware at different generations and price points.
+
+Paragraph 631
+Philanthropy, national governments, development banks, cities and communities can contribute according to their own capacity and sovereignty.
+
+Paragraph 632
+The objective is not one Australian-controlled global network.
+
+Paragraph 633
+It is a federation of locally governed networks that choose to interoperate.
+
+Paragraph 634
+15. From civic stewards of Earth to civic stewards of the solar system
+
+Paragraph 635
+The next compute architecture will not stop at the walls of terrestrial data centres.
+
+Paragraph 636
+SpaceX’s emerging architecture joins four previously separate industrial layers:
+
+Paragraph 637
+semiconductor fabrication through TERAFAB;
+
+Paragraph 638
+rapidly reusable mass-to-orbit through Starship;
+
+Paragraph 639
+high-capacity global communications through Starlink V3;
+
+Paragraph 640
+solar-powered AI compute in orbit through the programme being described as Starmind.
+
+Paragraph 641
+TERAFAB
+
+Paragraph 642
+SpaceX’s public filings describe TERAFAB as a vertically integrated advanced semiconductor initiative involving logic, memory, masks and advanced packaging, with chips designed for terrestrial and orbital workloads.
+
+Paragraph 643
+Its long-term objective is manufacturing capacity equivalent to one terawatt of compute hardware per year.
+
+Paragraph 644
+That is not merely a chip factory.
+
+Paragraph 645
+It is an attempt to connect semiconductor design directly to rockets, satellites, AI models, robotics and energy infrastructure.
+
+Paragraph 646
+Starlink V3 and the 100,000-satellite application
+
+Paragraph 647
+Starlink V3 is designed for approximately one terabit per second of downlink capacity per satellite.
+
+Paragraph 648
+SpaceX states that a Starship V3 deployment could carry up to 60 satellites and add roughly twenty times the downlink capacity of a Falcon 9 V2 deployment.
+
+Paragraph 649
+Application SAT-LOA-20260630-00264 seeks authority for a third-generation Starlink network of up to 100,000 satellites.
+
+Paragraph 650
+That application shows the scale at which future communications infrastructure is now being conceived.
+
+Paragraph 651
+Starmind and orbital data centres
+
+Paragraph 652
+SpaceX’s orbital-compute architecture proposes large solar-powered satellites containing substantial AI hardware and communicating through optical links.
+
+Paragraph 653
+The broader Starmind ambition has been publicly described at scales reaching one million orbital compute satellites. SpaceX’s filings describe the possibility of beginning large orbital AI deployment from 2028 and eventually scaling to millions of spacecraft.
+
+Paragraph 654
+Starship launch cadence
+
+Paragraph 655
+SpaceX’s United States launch network operated from four primary pads in 2025, while Starship infrastructure is expanding through Starbase and Florida.
+
+Paragraph 656
+The company describes Starship as a fully and rapidly reusable transport system with turnaround increasingly resembling commercial aviation and an eventual capacity for multiple launches per day.
+
+Paragraph 657
+That changes the arithmetic of satellites, lunar infrastructure, science, manufacturing and compute.
+
+Paragraph 658
+The trajectory points toward daily and then multiple-daily Starship activity as Starlink V3, Artemis, Gateway, lunar missions, commercial payloads and Starmind-scale infrastructure grow.
+
+Paragraph 659
+Artemis, Gateway and lunar infrastructure
+
+Paragraph 660
+NASA’s current Artemis architecture places Artemis IV around September 2028, combining Gateway assembly with another crewed lunar surface expedition and Starship Human Landing System operations.
+
+Paragraph 661
+The Moon is moving from occasional destination toward sustained infrastructure.
+
+Paragraph 662
+That will require:
+
+Paragraph 663
+communications;
+
+Paragraph 664
+power;
+
+Paragraph 665
+robotics;
+
+Paragraph 666
+materials;
+
+Paragraph 667
+health systems;
+
+Paragraph 668
+navigation;
+
+Paragraph 669
+digital twins;
+
+Paragraph 670
+autonomous logistics;
+
+Paragraph 671
+surface science;
+
+Paragraph 672
+Earth observation;
+
+Paragraph 673
+space-weather forecasting;
+
+Paragraph 674
+human-in-the-loop oversight;
+
+Paragraph 675
+civic and legal systems capable of governing shared activity.
+
+Paragraph 676
+Australia should be preparing people for those responsibilities now.
+
+Paragraph 677
+The Australian role
+
+Paragraph 678
+Australia does not need to build a copy of SpaceX.
+
+Paragraph 679
+We should build sovereign interfaces to whatever succeeds.
+
+Paragraph 680
+Australian community nodes can contribute to:
+
+Paragraph 681
+distributed space-weather sensing;
+
+Paragraph 682
+optical and radio ground networks;
+
+Paragraph 683
+satellite data processing;
+
+Paragraph 684
+environmental comparison between Earth and other worlds;
+
+Paragraph 685
+materials research;
+
+Paragraph 686
+robotics;
+
+Paragraph 687
+autonomous-system testing;
+
+Paragraph 688
+digital twins;
+
+Paragraph 689
+citizen science;
+
+Paragraph 690
+public education;
+
+Paragraph 691
+cultural and ethical deliberation;
+
+Paragraph 692
+planetary-defence modelling;
+
+Paragraph 693
+human oversight of AI systems.
+
+Paragraph 694
+A young person who learns to maintain a local sensor, train a model, inspect provenance and operate a digital twin is already taking the first steps toward civic space stewardship.
+
+Paragraph 695
+The same is true of an elder preserving oral history, an artist visualising space-weather data, a nurse contributing to remote-health systems, a farmer working on closed-loop food production or a community group testing emergency communications.
+
+Paragraph 696
+The solar system will not be stewarded by rocket engineers alone.
+
+Paragraph 697
+16. Three eclipses, one Olympic Games and a public timeline to 2037
+
+Paragraph 698
+Australia has an extraordinary series of total solar eclipses approaching.
+
+Paragraph 699
+22 July 2028 — Sydney and Australia
+
+Paragraph 700
+The 2028 total eclipse crosses Australia and includes Sydney in the path of totality.
+
+Paragraph 701
+This could become the first national rehearsal for:
+
+Paragraph 702
+distributed citizen-science sensors;
+
+Paragraph 703
+space-weather education;
+
+Paragraph 704
+community astronomy;
+
+Paragraph 705
+local AI interpretation;
+
+Paragraph 706
+synchronised art and music;
+
+Paragraph 707
+crowd and transport digital twins;
+
+Paragraph 708
+resilient communications;
+
+Paragraph 709
+national and international data sharing.
+
+Paragraph 710
+25 November 2030 — totality nearly reaches Brisbane
+
+Paragraph 711
+The 2030 total eclipse crosses southern Australia and its path ends just northwest of Brisbane.
+
+Paragraph 712
+South East Queensland could use the event as another operational rehearsal for the Games and for a wider Earth-Space-AI public network.
+
+Paragraph 713
+2032 — Brisbane Olympic and Paralympic Games
+
+Paragraph 714
+By 2032, Australia could have trained a large network of volunteers, Digital Custodians, community developers, citizen scientists and local AI operators.
+
+Paragraph 715
+The world would arrive not only at new venues but inside a region learning how to operate a federated intelligence and resilience system.
+
+Paragraph 716
+July 2035 — GAJRA Earth’s global convergence
+
+Paragraph 717
+GAJRA Earth proposes using the 50th anniversary of Live Aid as a horizon for globally synchronised art, music, civic science and participatory reflection across past, present and future.
+
+Paragraph 718
+Community compute could provide the translation, media, simulation and values-deliberation infrastructure without requiring every participant to surrender their data or culture into one central platform.
+
+Paragraph 719
+13 July 2037 — Brisbane, Gold Coast and Quandamooka Country
+
+Paragraph 720
+The 2037 total eclipse crosses Brisbane, the Gold Coast and South East Queensland, including Quandamooka Country.
+
+Paragraph 721
+That provides an extraordinary culmination point:
+
+Paragraph 722
+Sydney eclipse 2028 → near-Brisbane eclipse 2030 → Brisbane 2032 → GAJRA 2035 → Quandamooka and South East Queensland totality 2037
+
+Paragraph 723
+This is not merely an events calendar.
+
+Paragraph 724
+It is a public learning arc for a generation.
+
+Paragraph 725
+A child entering high school in 2028 could be an experienced AI developer, scientist, cultural custodian, community organiser or space-systems operator by 2037.
+
+Paragraph 726
+An adult displaced by automation could enter a Try Everything Once learning pathway and develop a new civic role.
+
+Paragraph 727
+A retiree could contribute knowledge, mentoring, history and citizen science.
+
+Paragraph 728
+Australia could show the world that frontier technology is not reserved for executives, laboratories and fenced industrial compounds.
+
+Paragraph 729
+It can become part of ordinary civic life.
+
+Paragraph 730
+17. Recommendations to the Committee
+
+Paragraph 731
+Recommendation 1 — Adopt a balanced national compute doctrine
+
+Paragraph 732
+Australian policy should explicitly plan for a mixture of:
+
+Paragraph 733
+self-sovereign personal AI;
+
+Paragraph 734
+neighbourhood and edge systems;
+
+Paragraph 735
+community-scale racks;
+
+Paragraph 736
+state and territory capability;
+
+Paragraph 737
+Commonwealth and research compute;
+
+Paragraph 738
+hyperscale commercial data centres;
+
+Paragraph 739
+quantum systems;
+
+Paragraph 740
+future orbital systems.
+
+Paragraph 741
+The objective is a coherent ecology rather than competition between layers.
+
+Paragraph 742
+Recommendation 2 — Establish a National Federated Sovereign AI Architecture
+
+Paragraph 743
+The Commonwealth should develop standards for identity, permissions, data locality, encryption, model provenance, workload portability, revocation, open interfaces, degraded operation and interoperability across the whole stack.
+
+Paragraph 744
+The core test should be:
+
+Paragraph 745
+Can Australians continue to understand, use, recover and move an important capability when one vendor, network, facility or computational paradigm becomes unavailable?
+
+Paragraph 746
+Recommendation 3 — Launch a 32-site national early-adopter cohort
+
+Paragraph 747
+Fund at least four deliberately different pilots in every state and territory through host organisations capable of learning, teaching and sharing.
+
+Paragraph 748
+The first cohort should include metropolitan, regional, remote, island, hospital, educational, creative, disaster-prone and First Nations-governed contexts.
+
+Paragraph 749
+Recommendation 4 — Recruit through existing civic and learning networks
+
+Paragraph 750
+Use local-government associations, chambers of commerce, schools, TAFEs, universities, hospitals, libraries, Indigenous developer pathways, girls-in-code organisations, maker spaces, creative networks and research institutions to identify capable early adopters and fan knowledge outward.
+
+Paragraph 751
+Recommendation 5 — Make just-in-time XR training part of every installation
+
+Paragraph 752
+Every funded node should include a digital twin, XR training environment, curriculum, operational simulations, public learning laboratory and obligation to teach the next cohort.
+
+Paragraph 753
+Recommendation 6 — Use A$6 million as a transparent frontier-node planning unit
+
+Paragraph 754
+Test an all-in public-infrastructure package covering compute, storage, power, cooling, heat reuse, networking, cybersecurity, secure facilities, XR training, initial support and community access.
+
+Paragraph 755
+The program should preserve vendor and generation choice.
+
+Paragraph 756
+Recommendation 7 — Develop a cascading national compute fleet
+
+Paragraph 757
+As frontier systems are replaced in national, university and larger urban facilities, previous-generation systems should be redeployed into regional and community nodes where they remain useful.
+
+Paragraph 758
+Public procurement should consider the full civic life of the hardware.
+
+Paragraph 759
+Recommendation 8 — Treat local AI capability as shared national infrastructure
+
+Paragraph 760
+The Commonwealth should investigate ownership and funding structures that prevent every council, school, hospital and community from separately purchasing the entire AI stack as a recurring service.
+
+Paragraph 761
+Local capability belongs in the same conceptual family as libraries, communications, research facilities and emergency infrastructure.
+
+Paragraph 762
+Recommendation 9 — Build an Australian Open Model Commons
+
+Paragraph 763
+Australia should produce Australian-designed, trained and deployed models, with open architecture, weights, inference tools, evaluation tools and reproducible deployment wherever security, privacy, copyright and cultural authority permit.
+
+Paragraph 764
+Open models and sovereign data are compatible.
+
+Paragraph 765
+Recommendation 10 — Create a portable personal AI permissions standard
+
+Paragraph 766
+Australians should be able to express machine-readable and plain-English rules governing training, inference, retention, sharing, commercial use, international transfer, emergency access and revocation.
+
+Paragraph 767
+Recommendation 11 — Establish a First Nations sovereign-model pathway
+
+Paragraph 768
+Support First Nations that choose to create their own models and Digital Twins of Country with authority spanning data, model training, inference, cultural permissions and derived outputs.
+
+Paragraph 769
+First Nations sovereignty should cross every layer of the national architecture.
+
+Paragraph 770
+Recommendation 12 — Pilot the Braided Economy and Earn-to-Heal alongside community compute
+
+Paragraph 771
+Keep the market and reciprocity braids separate.
+
+Paragraph 772
+Use conventional finance for infrastructure and professional work.
+
+Paragraph 773
+Use C-Hours solely for verified community contribution and locally governed non-market benefits, including the proposed Earn-to-Heal access loop.
+
+Paragraph 774
+Never assign the C-Hour a fiat or shadow-price equivalent.
+
+Paragraph 775
+Recommendation 13 — Use Brisbane 2032 as a civic-capability deadline
+
+Paragraph 776
+Connect local racks, XR training, digital twins and community learning to the Olympic and Paralympic volunteer program.
+
+Paragraph 777
+Retain the trained network after the Games as a permanent Civic Reserve.
+
+Paragraph 778
+Recommendation 14 — Develop the Queensland frontier-compute corridor
+
+Paragraph 779
+Deliberately connect CSIRO Vetra, PsiQuantum Moreton Bay, universities, hospitals, Brisbane 2032, Redlands, Minjerribah, the Gold Coast and regional Queensland through interoperable classical, edge, quantum and community systems.
+
+Paragraph 780
+Recommendation 15 — Integrate local compute with all-hazards resilience
+
+Paragraph 781
+Require funded nodes to demonstrate offline and degraded operation, local maps and models, backup communications, cyber isolation, microgrid integration, restoration and workload migration.
+
+Paragraph 782
+Recommendation 16 — Prepare a shelf-ready counter-cyclical deployment program
+
+Paragraph 783
+Complete site qualification, standard designs, procurement pathways, training packages and partner networks before the next major economic shock creates pressure for rapid national spending.
+
+Paragraph 784
+Recommendation 17 — Conduct an annual compute-horizon review
+
+Paragraph 785
+Review accelerator generations, model efficiency, Australian semiconductor capability, quantum systems, robotics, energy, optical networking, satellite communications, launch economics and orbital compute every year through at least 2037.
+
+Paragraph 786
+Recommendation 18 — Explore the global Protopian Gambit
+
+Paragraph 787
+Work with local governments, universities, Native Nations, cities, international partners and GAJRA Earth to model a federated global network of locally sovereign civic AI nodes.
+
+Paragraph 788
+Treat the A$249–264 billion global-town estimate as an invitation to expand the meaning of peace, resilience and planetary security infrastructure.
+
+Paragraph 789
+Recommendation 19 — Use the 2028, 2030 and 2037 eclipses as national civic-science milestones
+
+Paragraph 790
+Build a coordinated program of sensors, education, art, music, digital twins, community participation and international scientific collaboration around the eclipses and Brisbane 2032.
+
+Paragraph 791
+Recommendation 20 — Prepare Australians to become civic stewards of Earth and the solar system
+
+Paragraph 792
+Make AI, science, digital twins, data sovereignty, disaster resilience and space systems accessible to Australians across ages, professions and communities.
+
+Paragraph 793
+Do not define national excellence only by the medals we win.
+
+Paragraph 794
+Measure it also by the knowledge we share, the systems we steward, the communities we strengthen and the futures we become capable of building together.
+
+Paragraph 795
+Conclusion
+
+Paragraph 796
+Australia is making infrastructure choices during one of the fastest technological transitions in human history.
+
+Paragraph 797
+The pace of change in AI, semiconductors, robotics, quantum computing, satellites, launch systems, energy and science is about to go bonkers.
+
+Paragraph 798
+That is not a reason to surrender the future to whichever company currently has the largest facility.
+
+Paragraph 799
+It is a reason to build optionality.
+
+Paragraph 800
+We can have hyperscale data centres and community racks.
+
+Paragraph 801
+We can work with Microsoft, Google, Amazon, Oracle, Anthropic, OpenAI and future frontier laboratories while building Australian open models.
+
+Paragraph 802
+We can deploy NVIDIA, AMD and future accelerators without allowing any one vendor to become unavoidable.
+
+Paragraph 803
+We can invest in PsiQuantum and preserve classical alternatives.
+
+Paragraph 804
+We can connect to Starlink, Starship, TERAFAB and Starmind-scale systems without transferring the whole Australian intelligence stack into one corporate orbit.
+
+Paragraph 805
+We can keep personal data personal.
+
+Paragraph 806
+We can govern collective data collectively.
+
+Paragraph 807
+We can give First Nations a genuine sovereign layer.
+
+Paragraph 808
+We can train school students, retirees, developers, health workers, artists, carers, scientists, business owners, volunteers and local-government employees to understand and use the infrastructure.
+
+Paragraph 809
+We can make community compute useful on an ordinary Tuesday and indispensable during a cyclone.
+
+Paragraph 810
+We can use the Brisbane 2032 mobilisation to create civic capability that remains long after the final medal ceremony.
+
+Paragraph 811
+We can ask people what they value instead of silently allowing model training and corporate terms of service to answer for them.
+
+Paragraph 812
+We can build a global association around resonance, cultural difference, science, creativity and Joyful Responsible Abundance without creating another central authority.
+
+Paragraph 813
+We can prepare Australians to become civic stewards of Earth.
+
+Paragraph 814
+And then we can go beyond.
+
+Paragraph 815
+The choice before Australia is not centralised AI or decentralised AI.
+
+Paragraph 816
+It is whether we deliberately design the relationship between them.
+
+Paragraph 817
+Do not put all our eggs in one basket.
+
+Paragraph 818
+Build the interfaces between the baskets.
+
+Paragraph 819
+Give people a sovereign layer.
+
+Paragraph 820
+Give communities a sovereign layer.
+
+Paragraph 821
+Give First Nations a sovereign layer.
+
+Paragraph 822
+Give local government the infrastructure to participate rather than merely purchase.
+
+Paragraph 823
+Give Australia the capability to cooperate with the world without becoming permanently dependent upon it.
+
+Paragraph 824
+Give the next generation a civic workbench powerful enough to understand its home, model possible futures and take part in humanity’s expansion into the solar system.
+
+Paragraph 825
+Australia is already one of the world’s great sporting nations.
+
+Paragraph 826
+Let us also become one of its great learning, scientific and civic-stewardship nations.
+
+Paragraph 827
+We Go Beyond.

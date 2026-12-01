@@ -1,0 +1,665 @@
+{
+  "updatedAt": "2026-12-01",
+  "purpose": "Source acquisition queue for versioned Legal RAG ingestion.",
+  "fullTextsDownloaded": false,
+  "items": [
+    {
+      "sourceId": "LEG-01",
+      "title": "Co-operatives National Law (Queensland)",
+      "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2020-cnl",
+      "citedProvisions": [
+        "ss 17–19: registration and co-operative types",
+        "ss 145–146: active membership",
+        "ss 345–354: co-operative capital units",
+        "ss 355–359: surplus and assets"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-02",
+      "title": "Co-operatives National Regulation (Queensland)",
+      "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2013-cnr",
+      "citedProvisions": [
+        "reg 1.3: prescribed documents excluded from debenture definition",
+        "Financial reporting and disclosure provisions relevant to the instrument"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-03",
+      "title": "Corporations Act 2001",
+      "url": "https://www.legislation.gov.au/C2004A00818/latest/text",
+      "citedProvisions": [
+        "Chapter 5C: managed investment schemes",
+        "Part 6D.2 and s 708: disclosure and exclusions",
+        "s 761G: retail/wholesale classification",
+        "s 911A: financial services licensing"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-04",
+      "title": "Personal Property Securities Act 2009",
+      "url": "https://www.legislation.gov.au/C2009A00130/latest/text",
+      "citedProvisions": [
+        "s 12: security interests",
+        "ss 19–21: attachment, enforceability and perfection",
+        "s 55: default priority rules"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-05",
+      "title": "Income Tax Assessment Act 1997 — income-tax exemption",
+      "url": "https://www.legislation.gov.au/C2004A05138/latest/text",
+      "citedProvisions": [
+        "Division 50",
+        "ss 50-1, 50-5 and 50-47",
+        "ss 50-50 to 50-70 as applicable",
+        "Subdivision 50-B"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-06",
+      "title": "ACNC — Not-for-profit requirement",
+      "url": "https://www.acnc.gov.au/for-charities/start-charity/not-for-profit",
+      "citedProvisions": [
+        "Not-for-profit governing documents and operation"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-07",
+      "title": "ATO — Deductible gift recipient endorsement",
+      "url": "https://www.ato.gov.au/businesses-and-organisations/not-for-profit-organisations/getting-started/getting-endorsed-for-tax-concessions-or-as-a-dgr/is-my-organisation-eligible-for-dgr-endorsement",
+      "citedProvisions": [
+        "Income Tax Assessment Act 1997 Division 30",
+        "Applicable DGR category and endorsement conditions"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-08",
+      "title": "Income Tax Assessment Act 1936 — co-operative companies",
+      "url": "https://www.legislation.gov.au/C1936A00027/latest/text",
+      "citedProvisions": [
+        "ss 117–120",
+        "s 118: member business test",
+        "s 120(1)(c): restricted government-loan provision"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-09",
+      "title": "Income Tax Rates Act 1986 — company rates",
+      "url": "https://www.legislation.gov.au/C2004A03348/latest/text",
+      "citedProvisions": [
+        "s 23: company tax rates",
+        "ss 23AA–23AB: base rate entity and passive income"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-10",
+      "title": "Fair Work Act 2009",
+      "url": "https://www.legislation.gov.au/C2009A00028/latest/text",
+      "citedProvisions": [
+        "Part 2-2: National Employment Standards",
+        "ss 44–45 and 50: NES, awards and agreements",
+        "s 323: payment",
+        "ss 535–536: records and payslips"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-11",
+      "title": "Fair Work Ombudsman — Award classifications",
+      "url": "https://www.fairwork.gov.au/employment-conditions/awards/award-classifications",
+      "citedProvisions": [
+        "Award coverage and classification guidance"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-12",
+      "title": "ATO — Payday Super and qualifying earnings",
+      "url": "https://www.ato.gov.au/businesses-and-organisations/super-for-employers/paying-super-on-payday/what-payments-are-qualifying-earnings",
+      "citedProvisions": [
+        "Payments from 1 July 2026",
+        "Qualifying earnings and eligible workers"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-13",
+      "title": "Superannuation Guarantee (Administration) Act 1992",
+      "url": "https://www.legislation.gov.au/Latest/C2017C00025",
+      "citedProvisions": [
+        "ss 10A and 12: qualifying earnings and employee definitions",
+        "ss 17A–18D: amounts, contributions and shortfalls",
+        "Part 3A: choice of fund",
+        "s 79: records"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-14",
+      "title": "ATO — Business assessable income",
+      "url": "https://www.ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/income-and-deductions-for-business/assessable-income/what-income-to-include",
+      "citedProvisions": [
+        "Government payments and grants",
+        "Income Tax Assessment Act 1997 ss 6-5 and 15-10, where applicable"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-15",
+      "title": "National Vocational Education and Training Regulator Act 2011",
+      "url": "https://www.legislation.gov.au/C2011A00012/latest/text",
+      "citedProvisions": [
+        "Part 2: registration",
+        "s 22: compliance with standards",
+        "s 24: financial viability requirements",
+        "ss 185–186: standards and fit-and-proper requirements"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-16",
+      "title": "2025 Outcome Standards for NVR Registered Training Organisations",
+      "url": "https://www.legislation.gov.au/F2025L00354/latest/text",
+      "citedProvisions": [
+        "Quality Area 1: training and assessment",
+        "Quality Area 3: VET workforce",
+        "Quality Area 4: governance"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-17",
+      "title": "2025 Compliance Standards and Fit and Proper Person Requirements",
+      "url": "https://www.legislation.gov.au/F2025L00355/latest/text",
+      "citedProvisions": [
+        "s 15: annual declaration",
+        "s 16: material changes",
+        "s 17: third-party arrangements",
+        "s 19: public liability insurance",
+        "s 20: compliance with laws"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-18",
+      "title": "Queensland Skills Assure Supplier contracting",
+      "url": "https://dtet.qld.gov.au/training/providers/sas/contracting",
+      "citedProvisions": [
+        "2026 standard contracting process",
+        "SAS agreement and programme policies"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-19",
+      "title": "Queensland Fee-Free TAFE",
+      "url": "https://www.qld.gov.au/education/training/funded/feefree",
+      "citedProvisions": [
+        "2026 learner, course and place eligibility"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-20",
+      "title": "Skilling Queenslanders for Work — Community Work Skills",
+      "url": "https://dtet.qld.gov.au/training/community-orgs/sqw/community-work-skills",
+      "citedProvisions": [
+        "Applicant and participant eligibility",
+        "SAS RTO delivery requirement",
+        "Project funding guidelines"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-21",
+      "title": "Queensland Subsidised Training List",
+      "url": "https://dtet.qld.gov.au/training/providers/funded/subsidised-training-list",
+      "citedProvisions": [
+        "Career Start",
+        "Career Boost",
+        "Restricted qualification arrangements"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-22",
+      "title": "Work Health and Safety Act 2011 (Queensland)",
+      "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2011-018",
+      "citedProvisions": [
+        "s 19: primary duty",
+        "s 27: officer due diligence",
+        "s 47: worker consultation",
+        "WHS Regulation 2011 s 39: information, training and instruction"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-23",
+      "title": "Electrical Safety Act 2002 (Queensland)",
+      "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2002-042",
+      "citedProvisions": [
+        "s 55: electrical work licence",
+        "s 56: electrical contractor licence",
+        "s 57AA: appropriately licensed workers and supervision"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-24",
+      "title": "Privacy Act 1988",
+      "url": "https://www.legislation.gov.au/C2004A03712/latest/text",
+      "citedProvisions": [
+        "Coverage and exemptions in Part II",
+        "Schedule 1: APPs 1, 3, 6, 8 and 11",
+        "Part IIIC: notifiable data breaches"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-25",
+      "title": "Security of Critical Infrastructure Act 2018",
+      "url": "https://www.legislation.gov.au/C2018A00029/latest/text",
+      "citedProvisions": [
+        "s 12F: critical data storage or processing assets",
+        "Parts 2, 2A and 2B where applicable"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-26",
+      "title": "ASD Essential Eight Maturity Model",
+      "url": "https://www.cyber.gov.au/publication/essential-eight-maturity-model",
+      "citedProvisions": [
+        "Essential Eight mitigation strategies and maturity levels"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-27",
+      "title": "National Reconstruction Fund Corporation Act 2023",
+      "url": "https://www.legislation.gov.au/C2023A00012/latest",
+      "citedProvisions": [
+        "ss 63–70: investment and Australian-based requirements",
+        "ss 71–75: investment mandate",
+        "s 76: guarantees"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-28",
+      "title": "National Reconstruction Fund Corporation (Investment Mandate) Direction 2026",
+      "url": "https://www.legislation.gov.au/F2026L00416/asmade/downloads",
+      "citedProvisions": [
+        "ss 9–16: general investment directions",
+        "s 17: General Portfolio",
+        "s 18: Economic Resilience Program",
+        "ss 19–20: Net Zero and Forestry Growth funds"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-29",
+      "title": "National Reconstruction Fund Corporation (Priority Areas) Declaration 2026",
+      "url": "https://www.legislation.gov.au/F2026L00417/latest/text",
+      "citedProvisions": [
+        "s 5: manufacturing capabilities",
+        "s 6(5): renewable and low-emissions technologies",
+        "s 6(7): enabling capabilities",
+        "s 6(8): critical industrial manufacturing"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-30",
+      "title": "NRFC Investment Guidance",
+      "url": "https://www.nrf.gov.au/what-we-do/investment-guidance",
+      "citedProvisions": [
+        "Minimum investment requirements",
+        "Investment instruments and portfolio guidance"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-31",
+      "title": "NRFC Economic Resilience Program",
+      "url": "https://www.nrf.gov.au/what-we-do/investment-sub-funds/economic-resilience-program",
+      "citedProvisions": [
+        "Bank-administered loan guidance, June 2026",
+        "Direct NRFC channel and sector eligibility"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-32",
+      "title": "Clean Energy Finance Corporation Act 2012",
+      "url": "https://www.legislation.gov.au/C2012A00104/latest",
+      "citedProvisions": [
+        "s 58: investment function",
+        "s 60: clean-energy technologies"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-33",
+      "title": "CEFC — Finance and eligibility guidance",
+      "url": "https://www.cefc.com.au/about-us/faqs/",
+      "citedProvisions": [
+        "Investment eligibility",
+        "Co-finance and asset-finance channels"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-34",
+      "title": "Public Governance, Performance and Accountability Act 2013",
+      "url": "https://www.legislation.gov.au/C2013A00123/latest/text",
+      "citedProvisions": [
+        "ss 15–16: resource and risk duties",
+        "s 23: arrangements and commitments",
+        "s 71: ministerial spending approvals",
+        "ss 105B–105C: procurement and grant rules"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-35",
+      "title": "Commonwealth Grants Rules and Principles 2024",
+      "url": "https://www.legislation.gov.au/F2024L00854/asmade",
+      "citedProvisions": [
+        "Grant administration requirements and principles"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-36",
+      "title": "Commonwealth Procurement Rules — 17 November 2025",
+      "url": "https://www.legislation.gov.au/F2025L01263/asmade/downloads",
+      "citedProvisions": [
+        "Value for money",
+        "Accountability, transparency and applicable procurement processes"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-37",
+      "title": "ANAO — NBN transition from construction to operation",
+      "url": "https://www.anao.gov.au/work/performance-audit/national-broadband-network-transition-construction-to-operation-2024",
+      "citedProvisions": [
+        "Australian Government equity and loan financing history"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-38",
+      "title": "Queensland Procurement Policy 2026",
+      "url": "https://www.forgov.qld.gov.au/__data/assets/pdf_file/0030/643197/qld-gov-procurement-policy-2026-accessible.pdf",
+      "citedProvisions": [
+        "Policy scope and procurement principles",
+        "Agency procurement and contract requirements"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-39",
+      "title": "QRIDA Disaster Assistance Loans",
+      "url": "https://qrida.qld.gov.au/program/disaster-assistance-loans",
+      "citedProvisions": [
+        "Activated-disaster, applicant and use-of-funds criteria",
+        "Event-specific closing dates and interest rates"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-40",
+      "title": "ATO — Research and Development Tax Incentive eligibility",
+      "url": "https://www.ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/incentives-and-concessions/research-and-development-tax-incentive/eligibility-for-the-r-d-tax-incentive",
+      "citedProvisions": [
+        "Income Tax Assessment Act 1997 Division 355",
+        "s 355-35: R&D entity",
+        "Entity, activity, expenditure and registration tests"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-41",
+      "title": "Queensland Business Growth Fund",
+      "url": "https://www.business.qld.gov.au/running-business/support-services/financial/grants/growth-fund",
+      "citedProvisions": [
+        "Round-specific business, equipment and co-contribution criteria"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-42",
+      "title": "Queensland Shared Security grants",
+      "url": "https://www.business.qld.gov.au/running-business/support-services/financial/grants/secure-communities/shared-security",
+      "citedProvisions": [
+        "Applicant, shared-benefit and project criteria",
+        "Eligible costs, 50% co-contribution and milestones"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-43",
+      "title": "Australian Consumer Law",
+      "url": "https://www.legislation.gov.au/C2004A00109/latest/text",
+      "citedProvisions": [
+        "Competition and Consumer Act 2010 Schedule 2",
+        "ss 18 and 29: misleading conduct and representations",
+        "ss 23–28: unfair contract terms",
+        "ss 60–62: service guarantees"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-44",
+      "title": "Fair Work Ombudsman — Unpaid work",
+      "url": "https://www.fairwork.gov.au/tools-and-resources/fact-sheets/unpaid-work/unpaid-work-unpaid-work",
+      "citedProvisions": [
+        "Employment relationship assessment",
+        "Fair Work Act 2009 s 12: vocational placement definition"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    },
+    {
+      "sourceId": "LEG-45",
+      "title": "ASQA — Accountability practice guide",
+      "url": "https://www.asqa.gov.au/for-providers/standards-for-RTOs/practice-guides/compliance-standards-for-rtos/accountability-practice-guide",
+      "citedProvisions": [
+        "Third-party written agreement",
+        "Notification and oversight",
+        "Outcome Standard 4.2 and Compliance Standard s 17"
+      ],
+      "acquisitionStatus": "source-pointer-only",
+      "retrievedAt": null,
+      "officialVersion": null,
+      "sha256": null,
+      "applicabilityStatus": "requires-project-assessment"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.cloudflare/
+.openai/
+.env
+.env.*
+.dev.vars*
+coverage/
+test-results/
+.DS_Store
+*.log

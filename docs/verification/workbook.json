@@ -1,0 +1,17 @@
+{
+  "defaultCashAndReserveChecked": true,
+  "nonzeroScenarioAll15YearsChecked": true,
+  "confirmedCommitmentTermsChecked": true,
+  "leaseGraceAndCappedBranchesChecked": true,
+  "formulaErrorScan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}",
+  "generated": "2026-12-01T05:38:26.544Z",
+  "sheets": [
+    "Summary",
+    "Inputs",
+    "People",
+    "Services",
+    "Finance",
+    "Renewal",
+    "Cash flow"
+  ]
+}
