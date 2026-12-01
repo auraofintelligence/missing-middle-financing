@@ -8,6 +8,12 @@ Read the [executive summary](docs/EXECUTIVE-SUMMARY.md), [financial method](docs
 
 The public website is [Missing Middle Financing](https://missing-middle-financing.auraofintelligence.workers.dev/). This software revision is **2.0.1**. The current Installing the Missing Middle source plan is **Edition 2.0, dated 27 November 2026**; the source edition and software revision describe different things.
 
+## Role in Aura of Intelligence
+
+This is the finance and agreement-planning component of **[Aura of Intelligence](https://auraofintelligence.github.io/)**, Luke Nathan Hayes's single master system for Joyful Responsible Abundance. It helps prospective community operators, hosts and funders compare community-owned AI computing, co-operative capital, staffing, funded training, heat reuse and hardware renewal within the same local plan. Its agreement tools turn financial choices into document, approval, reporting and administration work.
+
+[Open the website](https://missing-middle-financing.auraofintelligence.workers.dev/) · [Explore the master system's project map](https://auraofintelligence.github.io/project-atlas/)
+
 ## Use the planner
 
 | View | What it helps you decide |
