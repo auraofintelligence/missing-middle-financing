@@ -1,3 +1,5 @@
+import { calculate, validateState } from './model.js?v=2.0.1';
+
 const count = (key, label, help, group, value = 0, max = 100000) => ({ key, label, help, group, type: 'number', min: 0, max, step: 1, default: value });
 const choice = (key, label, help, group, options, value) => ({ key, label, help, group, type: 'select', options, default: value });
 const hours = (key, label, value) => ({ key, label, help: 'Your estimate of paid handling and review time for one item. Update it after measuring a completed example.', group: 'Handling time', type: 'number', min: 0, max: 10000, step: 0.25, default: value, unit: 'hours per item' });
@@ -53,6 +55,101 @@ export const AGREEMENT_FIELDS = Object.freeze([
 ]);
 
 export const AGREEMENT_DEFAULTS = Object.freeze({ ...Object.fromEntries(AGREEMENT_FIELDS.map(f => [f.key, f.default])), instruments: Object.freeze(['member-capital']) });
+
+const FINANCIAL_INSTRUMENTS = Object.freeze({
+  fixedMarkup: ['fixed-markup-loan', 'lenders'],
+  fixedRate: ['fixed-rate-loan', 'lenders'],
+  zeroInterest: ['patient-loan', 'patientLenders'],
+  publicLoan: ['public-loan', 'publicLoans'],
+  revenueCap: ['revenue-cap', 'revenueInvestors'],
+  surplusCap: ['surplus-share', 'surplusInvestors'],
+  lease: ['lease-purchase', 'leaseProviders'],
+  ccu: ['capital-unit', 'ccuInvestors']
+});
+const FINANCIAL_COUNT_FIELDS = Object.freeze([...new Set(Object.values(FINANCIAL_INSTRUMENTS).map(([, key]) => key))]);
+const FINANCIAL_INSTRUMENT_IDS = Object.freeze([...Object.values(FINANCIAL_INSTRUMENTS).map(([id]) => id), 'member-capital', 'capital-grant', 'sponsorship']);
+export const AGREEMENT_SYNC_FIELDS = Object.freeze([
+  'nodeCount', 'cooperativeCount', 'memberInvestors', 'grantAwards', 'sponsors',
+  ...FINANCIAL_COUNT_FIELDS, 'staffPerNode', 'cHourParticipantsPerNode', 'heatReuse',
+  'rtoPath', 'rtoPartners', 'trainingCohorts', 'learnersPerCohort', 'fundedTrainingAwards', 'instruments'
+]);
+
+/** Replaces financial-derived inputs. Independent workload choices remain editable and unchanged. */
+export function syncAgreementsFromModel(model, current = AGREEMENT_DEFAULTS) {
+  const validation = validateState(model);
+  const previous = validateAgreements(current);
+  const errors = [...validation.errors.map(error => error.message || String(error)), ...previous.errors];
+  const invalid = messages => ({ valid: false, errors: messages, config: null, changes: [], sourceKey: null, notes: [], managedFields: [...AGREEMENT_SYNC_FIELDS] });
+  if (errors.length) return invalid(errors);
+
+  const result = calculate(model), m = result.state, confirmed = m.forecast.useConfirmedOnly;
+  const config = { ...previous.config };
+  const capitalFactor = confirmed ? m.capital.confirmedPct / 100 : 1;
+  const memberCapital = m.capital.memberEquity * capitalFactor;
+  const grantCapital = m.capital.publicGrant * capitalFactor;
+  const activeFinance = m.finance.filter(finance => finance.principal > 0 && (!confirmed || finance.confirmed));
+  const sponsorRows = m.services.filter(service => service.id === 'sponsorship');
+  const sponsorCount = Math.ceil(sponsorRows.reduce((total, service) => total + (confirmed ? Math.min(service.units, service.confirmedUnits) : service.units), 0));
+  const trainingPlaces = Math.ceil(confirmed && !result.training.eligible ? m.training.confirmedFeePlaces : m.training.places);
+  const accreditedPlaces = m.training.route === 'nonAccredited' ? 0 : trainingPlaces;
+  const instruments = new Set(previous.config.instruments.filter(id => !FINANCIAL_INSTRUMENT_IDS.includes(id)));
+
+  for (const key of FINANCIAL_COUNT_FIELDS) config[key] = 0;
+  for (const finance of activeFinance) {
+    const [id, key] = FINANCIAL_INSTRUMENTS[finance.type];
+    instruments.add(id);
+    config[key]++;
+  }
+  config.nodeCount = m.nodes;
+  config.cooperativeCount = Math.min(previous.config.cooperativeCount, m.nodes);
+  config.memberInvestors = memberCapital > 0 ? 1 : 0;
+  config.grantAwards = grantCapital > 0 ? 1 : 0;
+  config.sponsors = sponsorCount;
+  if (config.memberInvestors) instruments.add('member-capital');
+  if (config.grantAwards) instruments.add('capital-grant');
+  if (config.sponsors) instruments.add('sponsorship');
+  config.staffPerNode = Math.ceil(m.staff.reduce((total, role) => total + (role.hoursPerWeek > 0 && role.weeksPerYear > 0 ? role.people : 0), 0));
+  config.cHourParticipantsPerNode = Math.ceil(m.participation.people);
+  config.heatReuse = result.heat.usefulKwh > 0;
+  config.rtoPath = m.training.route === 'partner' ? 'partner' : m.training.route === 'nonAccredited' ? 'none' : 'own-rto';
+  config.rtoPartners = accreditedPlaces > 0 && config.rtoPath === 'partner' ? 1 : 0;
+  config.trainingCohorts = accreditedPlaces > 0 ? 1 : 0;
+  config.learnersPerCohort = accreditedPlaces;
+  config.fundedTrainingAwards = accreditedPlaces > 0 && result.training.activatedFunding > 0 ? 1 : 0;
+  config.instruments = INSTRUMENT_IDS.filter(id => instruments.has(id));
+
+  const checked = validateAgreements(config);
+  if (!checked.valid) return invalid(checked.errors);
+  const sourceKey = JSON.stringify({
+    version: 1,
+    confirmed,
+    nodes: m.nodes,
+    memberCapital,
+    grantCapital,
+    finance: activeFinance.map(({ id, type, principal }) => ({ id, type, principal })),
+    sponsors: sponsorRows.map(({ id, units, confirmedUnits }) => ({ id, units: confirmed ? Math.min(units, confirmedUnits) : units })),
+    staff: m.staff.map(({ id, people, hoursPerWeek, weeksPerYear }) => ({ id, people, hoursPerWeek, weeksPerYear })),
+    participants: m.participation.people,
+    usefulHeatKwh: result.heat.usefulKwh,
+    training: { route: m.training.route, provider: m.training.provider, qualification: m.training.qualification, places: trainingPlaces, activatedFunding: result.training.activatedFunding }
+  });
+  const changes = AGREEMENT_SYNC_FIELDS.filter(key => JSON.stringify(previous.config[key]) !== JSON.stringify(checked.config[key])).map(key => ({
+    field: key,
+    label: AGREEMENT_FIELDS.find(field => field.key === key)?.label || 'Selected financing instruments',
+    before: Array.isArray(previous.config[key]) ? [...previous.config[key]] : previous.config[key],
+    after: Array.isArray(checked.config[key]) ? [...checked.config[key]] : checked.config[key]
+  }));
+  const notes = [
+    `The copy uses ${confirmed ? 'confirmed capital, finance and sponsorship quantities' : 'planned capital, finance and sponsorship quantities'}. Roster, voluntary participation and useful heat remain delivery-planning inputs.`,
+    'Each active finance row starts as one agreement or capital-unit subscription. The two senior-loan types share the total senior-lender count.',
+    'Positive aggregate member capital starts as one provisional subscription and positive aggregate grant capital as one provisional grant. Enter the actual parties and awards after applying this copy.',
+    'Accredited training places start as one annual planning cohort with one partner where the route uses a partner. Replace that grouping with the actual cohort and provider arrangements. A training funding contract starts at one only when funded receipts are activated.',
+    'This copy replaces its listed financial-derived inputs, including earlier manual edits to those inputs. Independent instruments, scopes, applications, supplier packages, reporting and handling estimates are retained.'
+  ];
+  if (confirmed && m.capital.confirmedPct > 0 && m.capital.confirmedPct < 100) notes.push('The financial plan applies one confirmation percentage to aggregate non-loan capital. Verify which actual member and grant commitments support the provisional counts.');
+  if (m.training.route === 'ownRegistered') notes.push('The own-RTO pathway groups existing registration and own-provider work together. Review which preparation tasks have already been completed.');
+  return { valid: true, errors: [], config: checked.config, changes, sourceKey, notes, managedFields: [...AGREEMENT_SYNC_FIELDS] };
+}
 
 const LEGAL = {
   coop: ['LEG-01'], finance: ['LEG-02','LEG-03'], security: ['LEG-04'],

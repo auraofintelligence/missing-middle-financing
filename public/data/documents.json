@@ -10,6 +10,8 @@
       "format": "DOCX",
       "bytes": 44117,
       "sha256": "ccc0b69b4044892cbd5a50eed16e1c47656db8db03b6630d62a96836967d2c8d",
+      "textSha256": "c5a38794ac7e0bf9e11db7b026b3bc578e95e8dd540bea54f4e10600d66055f4",
+      "textBytes": 58045,
       "pages": null,
       "metadata": {
         "created": "1970-01-01T00:00:00Z",
@@ -30,6 +32,8 @@
       "format": "PDF",
       "bytes": 106790,
       "sha256": "c97b12956815719a3ed58e8d94db390144270a2fd55abfdb17b6d1f5a8974a87",
+      "textSha256": "3e17f0a8e69292bace3a3b9e2c05529d22a043bddada48ab574de17f67775b60",
+      "textBytes": 59883,
       "pages": 29,
       "metadata": {
         "title": "A Protopian Gambit | Lyric sheet | 9 November 2026",
@@ -52,6 +56,8 @@
       "format": "DOCX",
       "bytes": 43828,
       "sha256": "1fcc88fe31b0192107683880a9c21c4ce7e83b63e91b576316e618e43363ffea",
+      "textSha256": "1e33aee1fc555140b17d0091e42eb15cc3adb306ea99dd4f6853979f95612803",
+      "textBytes": 10932,
       "pages": null,
       "metadata": {
         "creator": "python-docx",
@@ -73,6 +79,8 @@
       "format": "DOCX",
       "bytes": 64063,
       "sha256": "794eb83ce475d7dafd761e4e7e5f4aa0bc977bfbf33d7ec24696962ffe65cea4",
+      "textSha256": "8758a326a06620510ab1755844dcc8e20d090785c3cdd26c126bb60c07783ade",
+      "textBytes": 73952,
       "pages": null,
       "metadata": {
         "title": "Aura Genesis for Children and Young People in Australian Care",
@@ -95,6 +103,8 @@
       "format": "PDF",
       "bytes": 691604,
       "sha256": "add4102f8f7bccef97fbd0b63b06e99aaa89d04f6a807398b8b5f985ff0f5496",
+      "textSha256": "d0b97a6c748052ea9e364e26b177d9c530fc3337d9eb7f660347ecc1cba337e3",
+      "textBytes": 131859,
       "pages": 40,
       "metadata": {},
       "topics": [
@@ -112,6 +122,8 @@
       "format": "PDF",
       "bytes": 755061,
       "sha256": "9bdd89c91d002ed39f03abf23177f127f5147535133229087b0620e61d826a54",
+      "textSha256": "62acd828da8732424ffa0a457cf514d48ee3843c9edbfcd0cc4428125bd58af3",
+      "textBytes": 115993,
       "pages": 40,
       "metadata": {},
       "topics": [
@@ -129,6 +141,8 @@
       "format": "DOCX",
       "bytes": 68043,
       "sha256": "ecc1a96e88ea0364378601379f96b8156d08b06045fc57bff433d113aca68822",
+      "textSha256": "2983a4df8dbdefdbd475fff6c2dd6160983f58dbbfad9eeb183fba9fde338250",
+      "textBytes": 83020,
       "pages": null,
       "metadata": {
         "title": "Aura of Intelligence for Adaptive Whole of Life Support",
@@ -151,6 +165,8 @@
       "format": "DOCX",
       "bytes": 74943,
       "sha256": "6d0866a7bb057717bf2ed6ce47b4c4f4bc762717560aa7c598171a895295bb39",
+      "textSha256": "e60b36d447095eefe9673da2d5f9a53ff83f8a82644cf9f13321e7037c579a48",
+      "textBytes": 101631,
       "pages": null,
       "metadata": {
         "title": "Aura of Intelligence for Disaster Resilience and Recovery",
@@ -173,6 +189,8 @@
       "format": "DOCX",
       "bytes": 78042,
       "sha256": "811f7690e5690af08f74fec4e1031ffe517dd6a6fd0976bd248e006ee56cbe22",
+      "textSha256": "1ce3b224e6f6b7021e6e52cf2acd3847c55a772cd604007f40b7c6901713fda6",
+      "textBytes": 106206,
       "pages": null,
       "metadata": {
         "title": "Aura of Intelligence for Tourism and Domestic Travel",
@@ -195,6 +213,8 @@
       "format": "PDF",
       "bytes": 458131,
       "sha256": "13bb521a9f754aedb2cb88c5af981efa778bd7ec844297d92d7256534ea2418c",
+      "textSha256": "70b8656194ecc66f24de0de55abf854065bf8f2ed939bf0d5c02cdda6bd840f2",
+      "textBytes": 191298,
       "pages": 60,
       "metadata": {},
       "topics": [
@@ -212,6 +232,8 @@
       "format": "PDF",
       "bytes": 455417,
       "sha256": "56eb762e28b1a4c759312694035ebc9bb8f87b3ce045b4d120d76b8c934542db",
+      "textSha256": "83ae5e8c7d0f89b427e41eafd897b6f7945ab613e0aed877172454055bd511a0",
+      "textBytes": 98207,
       "pages": 43,
       "metadata": {},
       "topics": [
@@ -229,6 +251,8 @@
       "format": "DOCX",
       "bytes": 41427,
       "sha256": "1d936a8432cb88c323010b0ca01fc497c8318c73356e63b49a6b2edf1c8c54c1",
+      "textSha256": "63230db75e4dd3663f8f1ca34662a74af68aa63fba8dbb0a3f1dfb86713e253b",
+      "textBytes": 76052,
       "pages": null,
       "metadata": {
         "created": "1970-01-01T00:00:00Z",
@@ -249,6 +273,8 @@
       "format": "PDF",
       "bytes": 4923834,
       "sha256": "126f13dcdba6db00f650af895a5b5766c69d8b324dfc98f01f972dc234103c57",
+      "textSha256": "e8e62697db2d5619b74035f49242bdf997c325ae8f2d9ad69ce9ad119779ec4c",
+      "textBytes": 44354,
       "pages": 27,
       "metadata": {
         "title": "Escape Room Team Building ROUND ONE",
@@ -271,6 +297,8 @@
       "format": "DOCX",
       "bytes": 52947,
       "sha256": "f62ae877f90e437583d9ecc2db29f3b11f20253c05b6feda573d7e694c3e8af0",
+      "textSha256": "0c1832ab03c66156d351e7f3c9c4403e87fe0c17dbdaa5f82685a76af02369a0",
+      "textBytes": 38017,
       "pages": null,
       "metadata": {
         "title": "Fiji-Australia Vuvale Union: Building Economies - Life, Action and Unity through Joyful Responsible Abundance",
@@ -285,47 +313,63 @@
       "origin": "User supplied project document"
     },
     {
-      "id": "DOC-98808995041d",
+      "id": "DOC-e6e46b4a5ba1",
       "title": "Installing-the-Missing-Middle-Plan",
       "filename": "Installing-the-Missing-Middle-Plan.docx",
       "url": "documents/originals/Installing-the-Missing-Middle-Plan.docx",
       "textUrl": "documents/text/Installing-the-Missing-Middle-Plan.docx.txt",
       "format": "DOCX",
-      "bytes": 392914,
-      "sha256": "98808995041d5517ebc9bb481de59e19e6a2695124324dc1d378a51e645c9640",
+      "bytes": 396544,
+      "sha256": "e6e46b4a5ba19e8059b1a1908b802b99307f8b776b96c0d9e6bc618f1a89ccab",
+      "textSha256": "e463a1be3340fc38c814463d559621eef5771f130e3fe20ab7a8e6425901a5c2",
+      "textBytes": 50823,
       "pages": null,
       "metadata": {
-        "title": "Installing the Missing Middle",
+        "title": "Missing Middle Infrastructure",
         "creator": "Luke Nathan Hayes",
         "created": "2013-12-23T23:15:00Z",
-        "modified": "2026-11-23T15:18:00Z"
+        "modified": "2013-12-23T23:15:00Z"
       },
       "topics": [
         "Compute and sovereignty"
       ],
       "extraction": "text available",
-      "origin": "User supplied project document"
+      "origin": "Missing Middle Infrastructure published edition",
+      "edition": "2.0",
+      "editionDate": "2026-11-27",
+      "sourceRepository": "https://github.com/auraofintelligence/missing-middle-infrastructure",
+      "sourceCommit": "925854729caa8ef70ec19b24b79d2450b0bfaea7",
+      "publicationUrl": "https://missing-middle-infrastructure.auraofintelligence.workers.dev/downloads/Installing-the-Missing-Middle-Plan.docx",
+      "sourceUrl": "https://github.com/auraofintelligence/missing-middle-infrastructure/blob/925854729caa8ef70ec19b24b79d2450b0bfaea7/downloads/Installing-the-Missing-Middle-Plan.docx"
     },
     {
-      "id": "DOC-358c889bf48d",
+      "id": "DOC-56b2742b7ea1",
       "title": "Installing-the-Missing-Middle-Plan",
       "filename": "Installing-the-Missing-Middle-Plan.pdf",
       "url": "documents/originals/Installing-the-Missing-Middle-Plan.pdf",
       "textUrl": "documents/text/Installing-the-Missing-Middle-Plan.pdf.txt",
       "format": "PDF",
-      "bytes": 561262,
-      "sha256": "358c889bf48df051d4efcda2043d59ce8c20a060b7e30885af86af8dd8266f4b",
-      "pages": 21,
+      "bytes": 576929,
+      "sha256": "56b2742b7ea1276f278df2d6d133cff0043afdf14affc175c018f504c96563da",
+      "textSha256": "00a4b785e26eb238d0301c49e96d3827e58e6f35c7b8d578ef454e6575ada55f",
+      "textBytes": 48654,
+      "pages": 22,
       "metadata": {
-        "title": "Installing the Missing Middle",
+        "title": "Missing Middle Infrastructure",
         "author": "Luke Nathan Hayes",
-        "creationDate": "D:20261029102747Z'"
+        "creationDate": "D:20261201063126Z'"
       },
       "topics": [
         "Compute and sovereignty"
       ],
       "extraction": "text available",
-      "origin": "User supplied project document"
+      "origin": "Missing Middle Infrastructure published edition",
+      "edition": "2.0",
+      "editionDate": "2026-11-27",
+      "sourceRepository": "https://github.com/auraofintelligence/missing-middle-infrastructure",
+      "sourceCommit": "925854729caa8ef70ec19b24b79d2450b0bfaea7",
+      "publicationUrl": "https://missing-middle-infrastructure.auraofintelligence.workers.dev/downloads/Installing-the-Missing-Middle-Plan.pdf",
+      "sourceUrl": "https://github.com/auraofintelligence/missing-middle-infrastructure/blob/925854729caa8ef70ec19b24b79d2450b0bfaea7/downloads/Installing-the-Missing-Middle-Plan.pdf"
     },
     {
       "id": "DOC-0742adaa24d1",
@@ -336,6 +380,8 @@
       "format": "DOCX",
       "bytes": 109280,
       "sha256": "0742adaa24d1ee7072873382bdebcd464560dd712a57fbd79f3c5aa5e01fd97a",
+      "textSha256": "389b81ac10e49ccdacd40061bfb1c76c34b0d70e2bd3c3b8d02d2f7405b299fc",
+      "textBytes": 189292,
       "pages": null,
       "metadata": {
         "title": "Luke Hayes and the Systems for Joyful Responsible Abundance",
@@ -358,6 +404,8 @@
       "format": "DOCX",
       "bytes": 109892,
       "sha256": "39ee82317355a11b8f3b6b2429311c6c056c7d3d86f5c011fc03bf9b43cebe73",
+      "textSha256": "d8896e2d2cf6ea5bf766dbc5a0f0e715b08341d5b2093b30d2466ff3c542a5cd",
+      "textBytes": 218709,
       "pages": null,
       "metadata": {
         "title": "Luke Hayes and the Systems for Joyful Responsible Abundance Voice Reading Edition",
@@ -380,6 +428,8 @@
       "format": "PDF",
       "bytes": 923576,
       "sha256": "60291502aa0faca90af9bc8e9893d8aa91a17b94bb75d8fec47c61cfea65a173",
+      "textSha256": "62d4682d439ff9c5963ea2e36808933e5dfe96fba99b49ee27040ccd3f04efcb",
+      "textBytes": 101547,
       "pages": 64,
       "metadata": {
         "title": "Sovereign Space Builder: Full System Specification"
@@ -399,6 +449,8 @@
       "format": "PDF",
       "bytes": 374559,
       "sha256": "5bf89cf347e486d788529aa95ba393f709c6df42c0635318b8101eb529884f77",
+      "textSha256": "c30b5df212d1e3646d369708dc811a6228fa8a99708ee3f6840d45936963f2e5",
+      "textBytes": 99566,
       "pages": 25,
       "metadata": {
         "title": "Straddie Sovereign Wealth Fund & “Civilisation of Sand” – Research Brief",
@@ -421,6 +473,8 @@
       "format": "DOCX",
       "bytes": 92477,
       "sha256": "4622c534ceb4a6d9bfa939543360bad7df67d5a2fca51b8ee7c39671e1687652",
+      "textSha256": "4de643342e1f3f1ca689ba6ba5890db3c2d1988c1fe0b2df723e759d9259d74f",
+      "textBytes": 133094,
       "pages": null,
       "metadata": {
         "title": "The Super Intelligence race and Australian sovereignty",
@@ -443,6 +497,8 @@
       "format": "PDF",
       "bytes": 112210,
       "sha256": "0f1e22a671f010a9b9e285aa52c9c81e7d0469c422ce535bb5eee7f2e4555f14",
+      "textSha256": "4d572e65508076f78e16e20b9caa4e9c88e6fd9e7db0868be555134e72742657",
+      "textBytes": 39502,
       "pages": 8,
       "metadata": {},
       "topics": [
@@ -460,6 +516,8 @@
       "format": "PDF",
       "bytes": 112941,
       "sha256": "ba12692097ecdcb2385d022e83b9d4e9e4e1bcf665702dae444ebfafb6a99fb7",
+      "textSha256": "20475515594f621c11c7a90e9d1c69f770e1adbd50deee60b4cf99fe7549580c",
+      "textBytes": 48020,
       "pages": 26,
       "metadata": {
         "title": "Verse Box: A fair go in the age of superintelligence",
@@ -480,6 +538,8 @@
       "format": "PDF",
       "bytes": 604459,
       "sha256": "f3808a7e57262f416d792639080e68b6010fcb1c53573cac9d8ea9d829a30122",
+      "textSha256": "4a86c88c7fa8af481e96171c5cdb02d1c577f06c1b17b54e9e88adc4be074dfa",
+      "textBytes": 87535,
       "pages": 37,
       "metadata": {
         "title": "Web3 Sensorium for Science Debate"

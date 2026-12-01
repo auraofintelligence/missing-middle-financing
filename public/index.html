@@ -10,8 +10,8 @@
   <meta property="og:type" content="website">
   <title>Missing Middle Financing | Community-owned capability</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="css/site.css">
-  <script type="module" src="js/app.js"></script>
+  <link rel="stylesheet" href="css/site.css?v=2.0.1">
+  <script type="module" src="js/app.js?v=2.0.1"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to the report</a>
@@ -34,12 +34,14 @@
       <button class="button small ghost" data-action="import">Open a plan</button>
       <button class="button small primary" data-action="save-plan">Save plan</button>
       <button class="button small outline" data-action="spreadsheet">Spreadsheet · XML</button>
+      <button class="button small ghost" data-action="open-storage">Device storage</button>
     </div>
   </div>
-  <main id="main" tabindex="-1"><div class="loading-state"><span class="eyebrow">INSTALLING THE MISSING MIDDLE</span><h1>A local share in the AI age.</h1><p>Preparing the connected calculators and your document library.</p></div></main>
-  <footer class="site-footer"><div><strong>Installing the Missing Middle</strong><p>A community research laboratory, learning place and productive computing utility, by design.</p><p class="fine">Ready SET Co-op · Strange But True · Aura of Intelligence</p></div><div class="footer-links"><a href="#documents">Source documents</a><a href="#evidence">Laws and references</a><a href="#licence">Strange But True licence</a><a href="https://readysetco-op.com/" target="_blank" rel="noopener">Ready SET Co-op</a></div><p class="fine footer-date">Edition 2 · 1 December 2026<br>Amounts in Australian dollars, excluding recoverable GST.</p></footer>
+  <main id="main" tabindex="-1"><div class="loading-state"><span class="eyebrow">INSTALLING THE MISSING MIDDLE</span><h1>A local share in the AI age.</h1><p>Community-owned computing, practical labs and paid learning. Explore installation, running costs, renewal and the local mix of contributions.</p><p>Preparing your connected calculators. The <a href="documents/originals/Installing-the-Missing-Middle-Plan.pdf">programme plan</a> is available as a PDF.</p></div></main>
+  <footer class="site-footer"><div><strong>Installing the Missing Middle</strong><p>A community research laboratory, learning place and productive computing utility, by design.</p><p class="fine">Ready SET Co-op · Strange But True · Aura of Intelligence</p></div><div class="footer-links"><a href="#documents">Source documents</a><a href="#evidence">Laws and references</a><a href="#licence">Strange But True licence</a><a href="https://readysetco-op.com/" target="_blank" rel="noopener">Ready SET Co-op</a></div><p class="fine footer-date">Version 2.0.1 · 1 December 2026<br>Amounts in Australian dollars, excluding recoverable GST.</p></footer>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <dialog id="examples-dialog" aria-labelledby="examples-title"><div class="dialog-top"><div><span class="eyebrow">START FROM A DIFFERENT ARRANGEMENT</span><h2 id="examples-title">Choose a starting point</h2></div><button class="icon-button" data-action="close-dialog" aria-label="Close examples">×</button></div><p>Each example is editable. Save your current plan before replacing it.</p><div id="example-list" class="example-list"></div><div class="dialog-bottom"><button class="button outline" data-action="save-plan">Save current plan</button><button class="button ghost" data-action="close-dialog">Keep working here</button></div></dialog>
+  <dialog id="storage-dialog" aria-labelledby="storage-title"><div class="dialog-top"><h2 id="storage-title">Your plan on this device</h2><button class="icon-button" data-action="close-storage" aria-label="Close device storage">×</button></div><p id="storage-current"></p><p>Your figures stay in this browser unless you download or share them. A downloaded plan contains financial inputs, agreement settings and saved comparisons.</p><div class="grid-2"><section class="card"><h3>Keep working</h3><p class="fine">Personal-device saving remembers your work between visits. A temporary session clears the saved device copy and keeps the current plan in this tab until it closes.</p><div class="button-row"><button class="button outline" data-action="personal-device">Save on this device</button><button class="button outline" data-action="temporary-session">Use a temporary session</button></div></section><section class="card"><h3>Finish on this device</h3><p class="fine">Clear the current financial plan, agreement inputs and all saved comparisons. Download a copy first if you want to keep them.</p><div class="button-row"><button class="button primary" data-action="download-clear">Download and clear</button><button class="button outline" data-action="clear-device">Clear all saved plans</button></div></section></div></dialog>
   <input id="import-file" type="file" accept=".json,.xml" hidden>
   <noscript><section class="page-section"><h2>Use the interactive report</h2><p>Enable JavaScript to change the calculators. Original documents are available in the <a href="https://github.com/auraofintelligence/missing-middle-financing/tree/main/public/documents/originals">repository’s source document folder</a>.</p></section></noscript>
 </body>

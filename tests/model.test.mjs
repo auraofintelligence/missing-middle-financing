@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {cloneState,calculate,fixedSchedule,settlementQuote,validateState,exportScenario,importScenario} from '../public/js/model.js';
+import {cloneState,calculate,cashBridge,fixedSchedule,settlementQuote,validateState,exportScenario,importScenario,makeWorkbookSpec} from '../public/js/model.js';
 
 const close=(a,b,tol=0.001)=>assert.ok(Math.abs(a-b)<=tol,`${a} differs from ${b}`);
 const clean=()=>{
@@ -56,6 +56,23 @@ test('uncosted or unclassified staff cannot produce a complete model',()=>{
   const s=cloneState();s.capital.memberEquity=100000000;
   const r=calculate(s);assert.equal(r.summary.meetsCashFloor,true);assert.equal(r.summary.financiallyCovered,false);assert.ok(r.validation.missing.length>0);
 });
+test('a roster with zero paid weeks stays incomplete even when its cash is covered',()=>{
+  const s=clean();s.capital.memberEquity=1000000;s.staff=[{...cloneState().staff[0],weeksPerYear:0,leaveWeeks:0}];
+  const r=calculate(s);
+  assert.equal(r.validation.valid,true);assert.equal(r.validation.complete,false);assert.ok(r.validation.missing.some(x=>x.field==='staff'));
+  assert.equal(r.staffing.paidHours,0);assert.equal(r.staffing.total,0);assert.equal(r.staffing.complete,false);assert.equal(r.summary.meetsCashFloor,true);assert.equal(r.summary.modelComplete,false);assert.equal(r.summary.financiallyCovered,false);
+  const workbook=makeWorkbookSpec(s),summary=workbook.sheets.find(x=>x.name==='Summary');
+  assert.equal(summary.cells.find(x=>x.address==='C23').value,'Enter paid operating hours');
+});
+test('inactive roster rows can remain unpriced alongside a fully costed active role',()=>{
+  const s=clean(),p=cloneState().staff[0];
+  s.capital.memberEquity=10000000;s.staff=[{...p,awardRate:30,award:'Verified award',classification:'Verified classification',verified:true},{...p,id:'not-hired',people:0},{...p,id:'no-hours',hoursPerWeek:0},{...p,id:'later-year',weeksPerYear:0,leaveWeeks:0}];
+  const r=calculate(s);assert.equal(r.validation.complete,true);assert.equal(r.staffing.complete,true);assert.equal(r.staffing.paidHours,1976);assert.equal(r.summary.financiallyCovered,true);
+  assert.ok(r.staffing.rows.slice(1).every(x=>x.total===0&&x.complete));
+  const workbook=makeWorkbookSpec(s),people=workbook.sheets.find(x=>x.name==='People'),summary=workbook.sheets.find(x=>x.name==='Summary');
+  assert.deepEqual(['N7','N8','N9'].map(address=>people.cells.find(x=>x.address===address).value),['Inactive','Inactive','Inactive']);
+  assert.equal(summary.cells.find(x=>x.address==='C23').value,'Costed');
+});
 test('customer units are linked to annual and monthly prices',()=>{
   const s=clean();s.services=[{id:'a',label:'Monthly',units:10,unitPrice:20,periods:12,confirmedUnits:4}];
   close(calculate(s).revenue.total,2400);s.forecast.useConfirmedOnly=true;close(calculate(s).revenue.total,960);
@@ -70,7 +87,23 @@ test('unfunded replacement cost comes from cash after available reserves',()=>{
 });
 test('cash and reserve balances reconcile in every year',()=>{
   const r=calculate(cloneState());
-  for(const y of r.years){close(y.cash,y.openingCash+y.netCash);close(y.reserve,y.reserveOpening+y.renewalDeposit-y.reserveDraw);close(y.netCash,y.operatingSurplus-y.tax-y.workingCapitalChange-y.financePayments-y.renewalDeposit-y.renewalShortfall);}
+  for(const y of r.years){close(y.cash,y.openingCash+y.netCash);close(y.reserve,y.reserveOpening+y.renewalDeposit-y.reserveDraw);close(y.netCash,y.operatingSurplus-y.tax-y.workingCapitalChange-y.financePayments-y.renewalDeposit-y.renewalShortfall);assert.equal(cashBridge(y).reconciled,true);}
+});
+test('the displayed cash bridge includes ordinary cash used for a three-year computing replacement',()=>{
+  const s=clean();s.assets=[{id:'compute',label:'Computing and storage',cost:4000000,renewalYears:3,taxYears:3}];s.forecast.years=3;s.forecast.renewalInflationPct=0;s.forecast.renewalFundingPct=50;
+  const y=calculate(s).years[2],bridge=cashBridge(y);
+  close(y.replacementCost,4000000);close(y.reserveDraw,2000000);close(y.renewalShortfall,2000000);
+  close(bridge.rows.find(x=>x.id==='renewalShortfall').amount,-2000000);close(bridge.total,-8000000/3);close(bridge.total,y.netCash);assert.equal(bridge.reconciled,true);
+  assert.equal(cashBridge({...y,netCash:y.netCash+100}).reconciled,false);
+  assert.throws(()=>cashBridge({...y,renewalShortfall:undefined}),/calculated annual cash-flow row/);
+});
+test('short forecasts report the actual selected year in website and workbook outputs',()=>{
+  for(const horizon of [1,2,15]){
+    const s=clean();s.forecast.years=horizon;const r=calculate(s),reportYear=Math.min(3,horizon);
+    assert.equal(r.summary.forecastYears,horizon);assert.equal(r.summary.reportYear,reportYear);close(r.summary.year3NetCash,r.years[reportYear-1].netCash);
+    const summary=makeWorkbookSpec(s).sheets.find(x=>x.name==='Summary'),label=summary.cells.find(x=>x.address==='B28');
+    assert.equal(label.value,`Year ${reportYear} cash added or used`);assert.ok(label.formula.includes('MIN(3,'));
+  }
 });
 test('revenue participation stops at its cap with a reduced last payment',()=>{
   const s=clean();s.services=[{id:'a',label:'Annual receipts',units:1,unitPrice:3300000,periods:1,confirmedUnits:0}];s.finance=[{...cloneState().finance[0],type:'revenueCap',principal:1000000,returnCapPct:130,revenueSharePct:5,termYears:10}];

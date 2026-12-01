@@ -1,17 +1,17 @@
 Paragraph 1
-INSTALLING THEMISSING MIDDLE
+MISSING MIDDLEINFRASTRUCTURE
 
 Paragraph 2
 Community compute. Useful heat. Local ownership.
 
 Paragraph 3
-A business plan for a federation of people and corporate vehicles.
+Company-led delivery with an agreed pathway into local co-operative management. Missing Middle Infrastructure is a working company title; incorporation is not asserted.
 
 Paragraph 5
-Concept artwork from the Ready SET Co-op Cultural Intelligence Node.
+Concept artwork from the ready SET Co-op Cultural Intelligence Node.
 
 Paragraph 6
-Prepared by Luke Nathan HayesFor joint development with Megan and Brad29 October 2026
+Original programme by Luke Nathan HayesCompany delivery and local co-operative management27 November 2026
 
 Paragraph 7
 The national starting point
@@ -23,7 +23,7 @@ Paragraph 9
 The installation business connects practical delivery, useful heat, workforce development and ongoing upgrades with a financed pathway into local co-operative ownership.
 
 Paragraph 10
-Presentation and complete source library
+Source repository for the plan
 
 Paragraph 11
 Original material: Strange But True Public Source Licence. Third-party material retains its own rights.
@@ -32,10 +32,10 @@ Paragraph 12
 Inside the plan
 
 Paragraph 13
-01  Installing the Missing Middle
+01  Missing Middle Infrastructure
 
 Paragraph 14
-02  People and organisations, working as a federation
+02  A delivery company with local operating partners
 
 Paragraph 15
 03  Invite the whole country. Build where the pieces meet.
@@ -62,913 +62,973 @@ Paragraph 22
 10  Use the rules. Improve the rules. Preserve the purpose.
 
 Paragraph 23
-11  Three substantial components, developed together
+11  Three company workstreams, developed together
 
 Paragraph 24
-12  Turn the shared direction into an executable programme
+12  Turn the direction into an executable programme
 
 Paragraph 25
 The complete source library follows the plan: all 14 original-upload records, all supplied project links, component handovers and the established licence.
 
 Paragraph 26
-01  Installing the Missing Middle
+01  Missing Middle Infrastructure
 
 Paragraph 27
-Community compute. Useful heat. Local ownership.
+Community compute. Useful heat. Local capability.
 
 Paragraph 28
-An invitation to build together
+A company built around useful local infrastructure
 
 Paragraph 29
-Megan and Brad, I want to bring our capabilities together to build a national installation business within a federation of people and corporate vehicles. The business installs frontier-class compute where communities can use it, connects useful heat to suitable facilities, and creates a financed pathway into local co-operative ownership.
+Missing Middle Infrastructure is the working name for a proposed Australian infrastructure delivery company. It develops locations, assembles delivery teams and finance, contracts specialist work, commissions installations and supports the transition into local management. Company registration, directors, ownership, signing authority and final commercial terms will be recorded when established. The programme proceeds through responsible roles and contracted capability.
 
 Paragraph 30
-A national scale with local beginnings
+A national scale with local participation
 
 Paragraph 31
-Our planning basis is a future Australian population of 30 million, with one single-rack node per 10,000 people: 3,000 nodes. We invite participation across every postcode at once, then focus installation resources where local responses bring together members, customers, facilities, people and finance. The national invitation is simultaneous; physical deployment follows the opportunities that develop.
+The planning basis is a future Australian population of 30 million, with one rack-equivalent node per 10,000 people: 3,000 nodes. Participation is invited across every postcode at once. Physical installations follow suitable hosts, workloads, people, funding, power, connectivity and engineering. A postcode is an outreach geography; it is not automatically a site, a legal entity or a fixed allocation of equipment.
 
 Paragraph 32
-The installation business
+Build the installation and the local operator together
 
 Paragraph 33
-The commercial focus is site development, procurement, electrical and mechanical integration, UPS, heat recovery, commissioning, workforce learning, handover, maintenance and generational upgrades. A growing federation develops the applications and services running on that infrastructure. These are connected businesses and programmes, not departments of one compulsory parent company.
+Site discovery, funding development and co-op formation advance in parallel. Outreach can find a host and customers while also bringing together the people who will manage the facility. Once the relevant ready SET Co-op entity is established and accepts a defined agreement, the company can outsource agreed workforce, training, local engagement, media and operational services to it.
 
 Paragraph 34
-More capability, held closer to people
+Management at commissioning, or soon afterwards
 
 Paragraph 35
-Hospitals, schools with pools, aquatic centres, wellbeing hubs and aged-care or longevity hubs create places to combine useful computing with useful heat. Personal Auras, council and electorate simulations, education, care, tourism, creative work and science give that infrastructure a wider purpose. Communities can also bring their own applications and connect the AI tools they choose.
+The preferred outcome is an equipped and prepared local co-op taking management at commissioning or shortly afterwards. Handover depends on accepted responsibilities, trained people, an operating budget, support, records and access. If the co-op is not ready, the project names an accountable interim operator, a target handover date and the outstanding conditions. Management start, asset ownership transfer and data custody have separate records and dates.
 
 Paragraph 36
-A return with an end point
+A wider purpose and a finite investment pathway
 
 Paragraph 37
-Government support, venture and other investment, member capital and co-operative acquisitions accelerate deployment. The investment arrangement provides an agreed finite return and an exit, rather than a perpetual claim over community income. As co-operatives buy in and take ownership, capital becomes available for further installations. Renewal funding keeps the asset useful through changing hardware generations.
+Joyful Responsible Abundance provides the wider purpose: useful capability, responsible decisions and more people able to participate. Hospitals, schools with pools, aquatic centres, wellbeing hubs, aged-care facilities, local enterprise and community-selected workloads supply different opportunities. Government support, finite-return investment, member capital and staged acquisitions can contribute on agreed terms. Installer margin, operator income, investor return and renewal funding remain distinct.
 
 Paragraph 38
-Sources: D01 · D09 · P01 · P02
+Sources: D01 · D09 · P02 · P03 · P15 · P18 · P19
 
 Paragraph 39
-02  People and organisations, working as a federation
+02  A delivery company with local operating partners
 
 Paragraph 40
-A shared direction does not require everyone to become the same organisation.
+Clear contracts connect the company, hosts, specialist suppliers and local co-operatives.
 
 Paragraph 41
-Brad: the core delivery team
+The company's delivery responsibility
 
 Paragraph 42
-Brad coordinates data-centre UPS installers and knows the industry from single-rack installations through to the latest public and private facilities. His industry relationships and contacts are central to assembling the core delivery team. The proposal places that capability at the centre of delivery: building the team, bringing in the appropriate suppliers and specialists, and shaping an installation operation that can scale.
+The company coordinates the installation programme: site development, engineering inputs, procurement, contractor packages, programme finance, commissioning, documentation and handover. It appoints capability against defined responsibilities and evidence. It can retain agreed specialist support and upgrade work after local management begins, with the scope and price visible.
 
 Paragraph 43
-Megan: institutions and commercial arrangements
+ready SET Co-op as a contracted service and management partner
 
 Paragraph 44
-Megan brings hospital contract-management experience, an understanding of contract law and a substantial professional network, including her previous HIMAA position. Her contribution is to shape institutional relationships and the arrangements that connect hosts, customers, contractors, operators, funders and co-operative purchasers.
+The intended relationship is outsourcing to an established ready SET Co-op entity, followed by local instances managing installations where ready. Each agreement identifies the legal counterparty, services, staff responsibilities, service standards, fees, records, review arrangements and exit. A local co-op may manage several sites, and one site can involve several organisations. The company does not automatically control co-op membership or governance.
 
 Paragraph 45
-Luke: the integrated architecture and development programmes
+Specialist UPS installation
 
 Paragraph 46
-I bring Aura of Intelligence, the application and progression plans, the national community-development approach and the links between personal Auras, civic twins, co-operatives, wellbeing, education, tourism and scientific work. I will expand the relevant components as the federation develops, maintaining the connection between the technology and the lives it is intended to support.
+A specialist UPS supplier is a potential installation contractor, subject to its own agreement. Its initial scope is UPS installation only. The package records the approved design/interface information, equipment and materials included, access window, tasks, price, evidence, defects, installation acceptance and end of access. Wider electrical works, rack integration, cooling, whole-site commissioning, ongoing maintenance and strategic management require separate appointments and are not implied by that package.
 
 Paragraph 47
-Distinct vehicles, agreed responsibilities
+Distinct hosts, operators, owners and funders
 
 Paragraph 48
-The federation can include co-operatives, existing businesses, project companies, professional practices, institutional hosts, research organisations and financing vehicles. A landholder, a hospital operator, a rack owner, a compute-service provider and a heat user may be different participants. Agreements connect their responsibilities without requiring them to merge.
+The property owner, institutional host, equipment owner, compute-service operator, heat user and funder may all be different entities. Record them separately and connect their responsibilities through the project. The delivery company operates within the wider federation of people and organisations. It is not a compulsory parent for every programme or local co-op.
 
 Paragraph 49
-Ownership and participation
+Programme development and authorship
 
 Paragraph 50
-Ready SET Co-op is the repeatable pattern for sustainable employment and training, shared equipment and local ownership. Mutual Futures contributes business succession and knowledge transfer; 500 Queens contributes women-led enterprise, leadership and investment development. People retain ownership of their personal Auras and data. A co-operative owns its agreed assets, not its members’ private lives.
+The programme draws on Luke Nathan Hayes's work across Aura of Intelligence, personal Auras, civic twins, learning, community infrastructure and Joyful Responsible Abundance. Company functions are role-based and can be assigned as people or contractors are appointed. Source authorship does not itself appoint a director, supplier, employee or local operator.
 
 Paragraph 51
-Sources: P02 · P03 · P04 · P05
+Local capability and ownership
 
 Paragraph 52
-03  Invite the whole country. Build where the pieces meet.
+ready SET Co-op is the intended pathway for sustainable employment and training, shared equipment and local management. Mutual Futures contributes succession and knowledge transfer, while 500 Queens supplies an investment and enterprise-development connection. Management may begin before a co-op completes a progressive asset acquisition. People retain their personal data and Auras; ownership of equipment does not confer ownership of members' private lives.
 
 Paragraph 53
-One geographic opportunity register connects national outreach with local installation decisions.
+Sources: P02 · P03 · P04 · P05 · P15 · P16
 
 Paragraph 54
-Every postcode is in the invitation
+03  Invite the whole country. Build where the pieces meet.
 
 Paragraph 55
-The outreach algorithm works across all postcodes in parallel through Ready SET Co-op, seeking members, business owners, technical people, training partners and organisations interested in shared infrastructure. An expression of interest starts a conversation; people do not need a completed engineering study or an investment commitment to participate in developing the opportunity.
+One opportunity register links postcode outreach, suitable sites, funding and local operating capacity.
 
 Paragraph 56
-Civic twins at several scales
+Every postcode is in the invitation
 
 Paragraph 57
-P4A approaches councils and council divisions, state electorates and federal electorates around their digital twins and simulation models. These are overlapping views of places, infrastructure, services and community choices. A single facility can belong to several geographic views while remaining one physical asset in the installation register.
+The company coordinates outreach across postcodes in parallel. Established ready SET Co-op entities can deliver agreed parts of that work as services. Responses include possible hosts, members, customers, skilled people, training partners, suppliers and funders. An expression of interest opens a conversation; it is recorded separately from membership, an appointed role, a contract or a financial commitment.
 
 Paragraph 58
-Connect facilities with local purpose
+One place, several useful geographic views
 
 Paragraph 59
-The register identifies schools, hospitals, pools, wellbeing facilities and proposed new aged-care or longevity hubs within those regions. It records the actual property owner, operator and decision-making contacts alongside prospective compute users and heat demand. An institution with several facilities can contribute a multi-site programme, with local conditions retained for each installation.
+Councils and divisions, state and federal electorates, postcodes and localities are different views of a place. Civic twins and simulation programmes can inform authorised work without turning their boundaries into access rights. A facility has one stable site record and can appear in several geographic views. Company records and civic or co-op records retain separate permissions.
 
 Paragraph 60
-Combine responses rather than rank buildings alone
+Develop sites and co-ops together
 
 Paragraph 61
-An interested pool, a care provider, a council simulation project and local businesses may each contribute part of one installation case. The discovery process connects those complementary responses. It distinguishes an introduction, an expression of interest, an assessed project and a contracted customer, so the forecast follows the work that has actually progressed.
+At each candidate site, track installation readiness, funding readiness and local management readiness separately. A host response can attract people and finance; an organising group can identify a host or practical workloads; a funding opportunity can support missing training or infrastructure. This is a mutual setup campaign, with responsibility and next actions attached to each track.
 
 Paragraph 62
-Keep a development route open
+Connect facilities with local purpose
 
 Paragraph 63
-Installation-ready opportunities progress into detailed design and contracting. Other communities remain in a development queue with their next useful step identified: a host, power capacity, organising support, workforce, workload commitments or finance. Public-benefit support can be directed towards those missing elements. The first cohort emerges from the national response rather than a fixed allocation announced in advance.
+Identify schools, hospitals, pools, wellbeing facilities, aged-care or longevity hubs and suitable business or community sites. Record the property owner, host operator, actual decision-making contacts, proposed users, computing requirements and useful heat demand. One institutional programme may include several sites, each retaining its local constraints and approvals.
 
 Paragraph 64
-Sources: D01 · D11 · P02 · P10
+Combine participation without inventing progress
 
 Paragraph 65
-04  A complete installation, not a box delivered to a building
+An interested pool, a care provider, a simulation project and local businesses may each supply part of an installation case. Distinguish a researched lead, contact permission, a conversation, expressed interest, assessment, funding application, secured funding and signed scope. Keep indicative support and actual receipts separate. The dashboard reflects evidence and dated decisions.
 
 Paragraph 66
-Brad’s team turns each site and workload brief into an engineered, commissioned and maintainable node.
+Keep development routes open
 
 Paragraph 67
-The installation package
+Move ready projects into detailed design and contracting. Keep other opportunities visible with a named next action: finding a host, confirming capacity, organising the local co-op, securing users, resolving a design issue or funding the work. Programme coverage grows from participating communities and workable projects, without pretending each postcode is a single identical installation.
 
 Paragraph 68
-The repeatable package covers the rack and supporting compute, storage and networking; electrical supply and distribution; UPS and its protected loads; liquid cooling and heat exchange; the secure equipment space; access and handling; monitoring; service documentation; commissioning; and local handover. Site-specific works remain visible instead of being hidden inside a single equipment price.
+Sources: D01 · D11 · P02 · P03 · P10 · P16
 
 Paragraph 69
-Design heat recovery around a real use
+04  A complete installation, not a box delivered to a building
 
 Paragraph 70
-Assess the host’s water-heating needs, operating hours, temperature requirements and seasonal pattern. Separate the computing coolant circuit from the building-water system through the appropriate engineered interfaces. Meter useful heat actually delivered and the energy used to deliver it. Where a heat pump, buffer storage or additional plant is appropriate, include its costs and performance in the site design.
+The company's appointed delivery team turns each site and workload brief into an engineered, commissioned and maintainable node.
 
 Paragraph 71
-Computing and heat have independent continuity needs
+The installation package
 
 Paragraph 72
-The host’s hot-water service needs a defined response when the rack is unavailable, and the rack needs cooling when the host cannot accept its heat. The installation design therefore includes the necessary alternative cooling and heating arrangements. Recovered heat is a useful co-product of computing, not a reason to make either service depend on an unsuitable operating condition.
+The repeatable package covers the rack and supporting compute, storage and networking; electrical supply and distribution; UPS and its protected loads; liquid cooling and heat exchange; the secure equipment space; access and handling; monitoring; service documentation; commissioning; and local handover. Site-specific works remain visible instead of being hidden inside a single equipment price.
 
 Paragraph 73
-UPS as part of the whole system
+Design heat recovery around a real use
 
 Paragraph 74
-Brad’s delivery team defines the loads to protect, runtime, controls, bypass and maintenance arrangements, and the connection to any longer-duration backup. Essential local services can have a different continuity requirement from a full rack running its most demanding workload. Pumps, controls, networking and monitoring belong in that assessment alongside the processors.
+Assess the host’s water-heating needs, operating hours, temperature requirements and seasonal pattern. Separate the computing coolant circuit from the building-water system through the appropriate engineered interfaces. Meter useful heat actually delivered and the energy used to deliver it. Where a heat pump, buffer storage or additional plant is appropriate, include its costs and performance in the site design.
 
 Paragraph 75
-Commission and hand over the working system
+Computing and heat have independent continuity needs
 
 Paragraph 76
-The acceptance package demonstrates the agreed power, cooling, heat transfer, networking, monitoring and recovery behaviour. It includes asset identifiers, warranties, measured results, operating instructions, training records, maintenance arrangements and a usable digital twin of the installed environment. The co-operative receives an asset it understands how to operate and maintain.
+The host’s hot-water service needs a defined response when the rack is unavailable, and the rack needs cooling when the host cannot accept its heat. The installation design therefore includes the necessary alternative cooling and heating arrangements. Recovered heat is a useful co-product of computing, not a reason to make either service depend on an unsuitable operating condition.
 
 Paragraph 77
-Sources: D09 · D05 · P02
+UPS as part of the whole system
 
 Paragraph 78
-05  Each installation builds the next workforce
+The appointed engineering and delivery leads define the loads to protect, runtime, controls, bypass and maintenance arrangements, and any connection to longer-duration backup. A supplier engaged for UPS installation receives an explicit package and supplies its installation evidence; that package does not appoint it to whole-system design, continuing maintenance or general management. Essential local services can have a different continuity requirement from a full rack running its most demanding workload. Pumps, controls, networking and monitoring belong in that assessment alongside the processors.
 
 Paragraph 79
-Capture skilled work once, then turn it into usable learning for the next crew.
+Commission and hand over the working system
 
 Paragraph 80
-Capture the environment and the work
+The acceptance package demonstrates the agreed power, cooling, heat transfer, networking, monitoring and recovery behaviour. It includes asset identifiers, warranties, measured results, operating instructions, training records, maintenance arrangements and a usable digital twin of the installed environment. The receiving operator accepts defined management responsibilities with trained people and support. Record commissioning, management start and ownership transfer separately. If the intended co-op is not ready, name the interim operator and the conditions and target date for the management handover.
 
 Paragraph 81
-Use 360-degree capture and suitable wearable XR glasses to record the installation environment, selected work sequences, explanations and commissioning. Luke’s initial brief names Exo glasses; the exact product and site configuration will be confirmed within the equipment package. Capture combines spatial context with the practical knowledge held by electricians, plumbers, cooling specialists, network technicians and experienced coordinators.
+Sources: D09 · D05 · P02
 
 Paragraph 82
-From recording to just-in-time learning
+05  Each installation builds the next workforce
 
 Paragraph 83
-Associate recordings with the equipment, drawings, procedures, task conditions and results they explain. Skilled people identify which parts teach a general method and which are specific to that site. Turn the useful material into short lessons, simulated rehearsals and guidance available at the moment a worker needs it. Records of faults and corrections are as valuable as the successful installation sequence.
+Capture skilled work once, then turn it into usable learning for the next crew.
 
 Paragraph 84
-Keep learning connected to demonstrated work
+Capture the environment and the work
 
 Paragraph 85
-A learner’s record shows what they observed, rehearsed and carried out, with the relevant supervisor and evidence. The training system supports qualified work and assessed competence. It does not award a trade qualification merely because a person watched a recording. Paid learning, specialist mentoring and the time required to produce good training material belong in the delivery budget.
+Use 360-degree capture and suitable wearable XR glasses to record the installation environment, selected work sequences, explanations and commissioning. Luke’s initial brief names Exo glasses; the exact product and site configuration will be confirmed within the equipment package. Capture combines spatial context with the practical knowledge held by electricians, plumbers, cooling specialists, network technicians and experienced coordinators.
 
 Paragraph 86
-A curriculum already connected to infrastructure
+From recording to just-in-time learning
 
 Paragraph 87
-Aura Teacher Training Day 41 joins a chosen workload to a wellbeing-and-compute hub, its physical dependencies, an XR installation rehearsal, commissioning, handover and a fault scenario. Day 42 follows personal records through devices, hubs and other services while preserving permissions and continuity. Those connections provide a direct starting point for the delivery team and the Aura learning programme.
+Associate recordings with the equipment, drawings, procedures, task conditions and results they explain. Skilled people identify which parts teach a general method and which are specific to that site. Turn the useful material into short lessons, simulated rehearsals and guidance available at the moment a worker needs it. Records of faults and corrections are as valuable as the successful installation sequence.
 
 Paragraph 88
-Preserve industry knowledge through succession
+Keep learning connected to demonstrated work
 
 Paragraph 89
-Mutual Futures adds a route for established trade and service businesses to join the federation through partnership or an agreed succession. Experienced owners and staff can pass on supplier relationships, quoting methods, uncommon faults and practical judgement through paid mentoring. The programme builds on the industry’s existing expertise rather than pretending software replaces it.
+A learner’s record shows what they observed, rehearsed and carried out, with the relevant supervisor and evidence. The training system supports qualified work and assessed competence. It does not award a trade qualification merely because a person watched a recording. Paid learning, specialist mentoring and the time required to produce good training material belong in the delivery budget.
 
 Paragraph 90
-Sources: D05 · D13 · P05
+A curriculum already connected to infrastructure
 
 Paragraph 91
-06  A shared infrastructure for many useful lives
+Aura Teacher Training Day 41 joins a chosen workload to a wellbeing-and-compute hub, its physical dependencies, an XR installation rehearsal, commissioning, handover and a fault scenario. Day 42 follows personal records through devices, hubs and other services while preserving permissions and continuity. Those connections provide a direct starting point for the delivery team and the Aura learning programme.
 
 Paragraph 92
-The uploaded programmes supply part of the workload base, not a closed catalogue of permitted uses.
+Preserve industry knowledge through succession
 
 Paragraph 93
-Personal Auras and chosen AI tools
+Mutual Futures adds a route for established trade and service businesses to join the federation through partnership or an agreed succession. Experienced owners and staff can pass on supplier relationships, quoting methods, uncommon faults and practical judgement through paid mentoring. The programme builds on the industry’s existing expertise rather than pretending software replaces it.
 
 Paragraph 94
-People develop their own personal Auras across devices and services, retaining their data, corrections and digital twins. Workloads include retrieval, personal-model development, inference, specialist agents, media processing, memory palaces and chosen device connections. Ordinary screens, voice, lists and maps remain available alongside XR. [D04, D05, D07]
+Sources: D05 · D13 · P05
 
 Paragraph 95
-Care across a changing life
+06  A shared infrastructure for many useful lives
 
 Paragraph 96
-Adaptive whole-of-life support connects younger-onset dementia, disability support, ageing, changes of home and changes of care provider. Meaningful media, spatial memory palaces, accessible interfaces and relevant personal context support the intended continuity. The personal Aura remains connected to the person’s wider life, not confined to one service category. [D06]
+The uploaded programmes supply part of the workload base, not a closed catalogue of permitted uses.
 
 Paragraph 97
-Children, young people and education
+Personal Auras and chosen AI tools
 
 Paragraph 98
-The children-and-teens proposal uses Verse Box and supported everyday learning: creative work, self-understanding, legal relevance, mentoring and a continuing record through moves and transitions. It connects into opportunities for adulthood and small school pilots. This is a distinct pathway from the adult hyperbaric programme. [D03]
+People develop their own personal Auras across devices and services, retaining their data, corrections and digital twins. Workloads include retrieval, personal-model development, inference, specialist agents, media processing, memory palaces and chosen device connections. Ordinary screens, voice, lists and maps remain available alongside XR. [D04, D05, D07]
 
 Paragraph 99
-Tourism, culture and civic participation
+Care across a changing life
 
 Paragraph 100
-Tourism and domestic travel develop the qualified self through music, sport, culture, nature and real encounters. Workloads connect chosen observations, personal reflection, authorised place information, immersive media, operators and continuing learning. Volunteer development and the Brisbane 2032 horizon give the programme further settings for participation. [D07]
+Adaptive whole-of-life support connects younger-onset dementia, disability support, ageing, changes of home and changes of care provider. Meaningful media, spatial memory palaces, accessible interfaces and relevant personal context support the intended continuity. The personal Aura remains connected to the person’s wider life, not confined to one service category. [D06]
 
 Paragraph 101
-Council and electorate simulations
+Children, young people and education
 
 Paragraph 102
-Local, state and federal geographic twins connect places, infrastructure, services and possible changes. Communities can examine scenarios, compare assumptions and investigate consequences before committing resources. Personal Aura records remain within their own permissions; participation in a place model does not transfer ownership of a person’s private archive. [D04, D11; current direction]
+The children-and-teens proposal uses Verse Box and supported everyday learning: creative work, self-understanding, legal relevance, mentoring and a continuing record through moves and transitions. It connects into opportunities for adulthood and small school pilots. This is a distinct pathway from the adult hyperbaric programme. [D03]
 
 Paragraph 103
-Wellbeing, Genesis and scientific exploration
+Tourism, culture and civic participation
 
 Paragraph 104
-Wellbeing and longevity hubs add personal-model development, session-media processing, instrument analysis, research and materials simulation. The Global Sensorium adds Earth and space modelling, sensor data, reproducible experiments and side-by-side comparison of established and unconventional hypotheses. Communities can develop their own models and questions rather than receiving a single imposed account. [D04, D14]
+Tourism and domestic travel develop the qualified self through music, sport, culture, nature and real encounters. Workloads connect chosen observations, personal reflection, authorised place information, immersive media, operators and continuing learning. Volunteer development and the Brisbane 2032 horizon give the programme further settings for participation. [D07]
 
 Paragraph 105
-Creative, business and community work
+Council and electorate simulations
 
 Paragraph 106
-Media production, local enterprise, technical design, language tools, environmental observation and community-selected applications sit alongside these programmes. Geode Development page 37 explicitly joins Ready SET, wellbeing hubs, community twins, media, instrument analysis and materials simulation. Each participating service supplies its workload and resource brief. [D04, p. 37]
+Local, state and federal geographic twins connect places, infrastructure, services and possible changes. Communities can examine scenarios, compare assumptions and investigate consequences before committing resources. Personal Aura records remain within their own permissions; participation in a place model does not transfer ownership of a person’s private archive. [D04, D11; current direction]
 
 Paragraph 107
-Sources: D03 · D04 · D05 · D06 · D07 · D14
+Wellbeing, Genesis and scientific exploration
 
 Paragraph 108
-07  Finance that builds local ownership
+Wellbeing and longevity hubs add personal-model development, session-media processing, instrument analysis, research and materials simulation. The Global Sensorium adds Earth and space modelling, sensor data, reproducible experiments and side-by-side comparison of established and unconventional hypotheses. Communities can develop their own models and questions rather than receiving a single imposed account. [D04, D14]
 
 Paragraph 109
-Capital accelerates installation; it does not purchase a permanent claim over the community.
+Creative, business and community work
 
 Paragraph 110
-Several routes into the same deployment programme
+Media production, local enterprise, technical design, language tools, environmental observation and community-selected applications sit alongside these programmes. Geode Development page 37 explicitly joins ready SET, wellbeing hubs, community twins, media, instrument analysis and materials simulation. Each participating service supplies its workload and resource brief. [D04, p. 37]
 
 Paragraph 111
-The financing model combines government and public-benefit funding, finite-return investment, co-operative member capital, institutional participation and co-operative acquisitions as they come online. 500 Queens is one proposed route into investment and enterprise development. Other suitable vehicles can participate on agreed terms; no single fund or company needs to own the whole federation.
+Sources: D03 · D04 · D05 · D06 · D07 · D14
 
 Paragraph 112
-Separate the installer’s margin from the investor’s return
+07  Finance that builds local ownership
 
 Paragraph 113
-The installation business earns an agreed margin for development and delivery. Investors receive the return defined in their financing agreement. Local operating entities earn income from services and meet their operating, maintenance and renewal costs. Keeping these accounts distinct makes the ownership transition and the economics of each participant understandable.
+Capital accelerates installation; it does not purchase a permanent claim over the community.
 
 Paragraph 114
-An acquisition pathway with a defined end
+Several routes into the same deployment programme
 
 Paragraph 115
-A financing vehicle can fund construction while a co-operative develops its membership and operating base. The co-operative may buy the commissioned asset, acquire it progressively or participate earlier with its own capital. Terms define the purchase basis, payments, investor return, exit and final ownership. A fixed annual rate and a capped total return are different choices: Megan’s financing work will make the selected structure explicit.
+The financing model combines government and public-benefit funding, finite-return investment, co-operative member capital, institutional participation and co-operative acquisitions as they come online. 500 Queens is one proposed route into investment and enterprise development. Other suitable vehicles can participate on agreed terms; no single fund or company needs to own the whole federation.
 
 Paragraph 116
-Recycle deployment capital
+Separate the installer’s margin from the investor’s return
 
 Paragraph 117
-As acquisitions and repayments return capital, the deployment facility can finance further sites. The cash model follows the actual timing of supplier deposits, construction payments, commissioning, customer receipts and co-operative purchases. Government grants, loans, guarantees and service contracts are recorded according to what they actually provide; a guarantee is not treated as cash received.
+The installation business earns an agreed margin for development and delivery. Investors receive the return defined in their financing agreement. Local operating entities earn income from services and meet their operating, maintenance and renewal costs. Keeping these accounts distinct makes the ownership transition and the economics of each participant understandable.
 
 Paragraph 118
-Public funding follows defined useful work
+An acquisition pathway with a defined end
 
 Paragraph 119
-Care continuity, accessible learning, tourism capability, civic simulation, scientific research, workforce development, regional access and useful heat create different public-purpose cases around the shared infrastructure. Participating organisations develop the relevant bids and service proposals. A shared cost record allocates funded assets and activities so the same cost is not claimed twice. These are funding workstreams to develop, not announcements of grants awarded.
+A financing vehicle can fund construction while a co-operative develops its membership and operating base. The co-operative may buy the commissioned asset, acquire it progressively or participate earlier with its own capital. Terms define the purchase basis, payments, investor return, exit and final ownership. A fixed annual rate and a capped total return are different choices. The company's commercial work must identify the selected structure and evidence its agreement. Management may pass to an established co-op before its asset purchase is completed.
 
 Paragraph 120
-C-Hour remains separate from money
+Recycle deployment capital
 
 Paragraph 121
-C-Hour recognises verified voluntary human contribution and community-shaped reciprocity. It has no monetary equivalent, cash-out value or automatic conversion into equipment ownership. Paid work, investment returns, member interests and operating expenses have their own financial arrangements. Older archive wording is retained in originals but does not override this current direction.
+As acquisitions and repayments return capital, the deployment facility can finance further sites. The cash model follows the actual timing of supplier deposits, construction payments, commissioning, customer receipts and co-operative purchases. Government grants, loans, guarantees and service contracts are recorded according to what they actually provide; a guarantee is not treated as cash received.
 
 Paragraph 122
-Sources: D01 · D07 · D10 · P04 · P05 · P09
+Public funding follows defined useful work
 
 Paragraph 123
-08  Build the numbers around the delivery model
+Care continuity, accessible learning, tourism capability, civic simulation, scientific research, workforce development, regional access and useful heat create different public-purpose cases around the shared infrastructure. Participating organisations develop the relevant bids and service proposals. A shared cost record allocates funded assets and activities so the same cost is not claimed twice. These are funding workstreams to develop, not announcements of grants awarded.
 
 Paragraph 124
-A transparent starting scenario, ready for Brad’s costs and Megan’s commercial work.
+C-Hour remains separate from money
 
 Paragraph 125
-The scale calculation
+C-Hour recognises verified voluntary human contribution and community-shaped reciprocity. It has no monetary equivalent, cash-out value or automatic conversion into equipment ownership. Paid work, investment returns, member interests and operating expenses have their own financial arrangements. Older archive wording is retained in originals but does not override this current direction.
 
 Paragraph 126
-30,000,000 people divided by 10,000 people per node gives 3,000 single-rack nodes. Carrying forward the earlier A$6 million all-in site allowance gives A$18 billion for the initial national installation scenario. The source allowance includes integration and contingency; it is a planning basis, not a current supplier quote or a claim that every site costs the same. [D09]
+Sources: D01 · D07 · D10 · P04 · P05 · P09
 
 Paragraph 127
-Price the site, not only the processors
+08  Build the numbers around the delivery model
 
 Paragraph 128
-Break capital into compute and storage, networking, electrical works and UPS, cooling and heat recovery, secure space and site works, freight, installation labour, commissioning, capture and training, project development and contingency. An existing plant room and a new wellbeing hub can have very different site costs. Brad’s archetypes should make that difference visible.
+A transparent starting scenario to replace with supplier evidence, site budgets and agreed commercial terms.
 
 Paragraph 129
-Define the income and the payer
+The scale calculation
 
 Paragraph 130
-Potential income includes installation and upgrade contracts, compute services, application and support services, maintenance and training. The host may receive a heat saving, pay for metered useful heat, or agree another commercial arrangement. Record which entity receives each benefit: a saving to a pool operator is not automatically cash available to repay the rack-owning co-operative.
+30,000,000 people divided by 10,000 people per node gives 3,000 single-rack nodes. Carrying forward the earlier A$6 million all-in site allowance gives A$18 billion for the initial national installation scenario. The source allowance includes integration and contingency; it is a planning basis, not a current supplier quote or a claim that every site costs the same. [D09]
 
 Paragraph 131
-Cost the continuing service
+Price the site, not only the processors
 
 Paragraph 132
-The operating model includes electricity and network charges, connectivity, software and support, staff and monitoring, maintenance, insurance, premises arrangements, cooling auxiliaries, financial commitments and reserves. Separate demand forecasts from contracts. Identify workloads that can be scheduled flexibly and services that require a different level of continuity.
+Break capital into compute and storage, networking, electrical works and UPS, cooling and heat recovery, secure space and site works, freight, installation labour, commissioning, capture and training, project development and contingency. An existing plant room and a new wellbeing hub can have very different site costs. The delivery archetypes should make that difference visible.
 
 Paragraph 133
-Maintain two connected forecasts
+Define the income and the payer
 
 Paragraph 134
-The deployment forecast follows site progression, crew capacity, supplier commitments, installation margin and recycled capital. The fleet forecast follows customer demand, service income, operating expenditure, co-operative acquisitions, repayments, maintenance and technology renewal. Neither forecast can be understood fully without the other.
+Potential income includes installation and upgrade contracts, compute services, application and support services, maintenance and training. The host may receive a heat saving, pay for metered useful heat, or agree another commercial arrangement. Record which entity receives each benefit: a saving to a pool operator is not automatically cash available to repay the rack-owning co-operative.
 
 Paragraph 135
-Test changes before committing
+Cost the continuing service
 
 Paragraph 136
-Compare lower customer uptake, delayed installations, energy-cost changes, a different hardware generation, reduced heat use, slower co-operative buyouts and equipment downtime. Make the assumptions editable and show their consequences. No investor rate, utilisation level, heat price, repayment term or refresh interval is fixed by this introductory plan; those are inputs for the component work.
+The operating model includes electricity and network charges, connectivity, software and support, staff and monitoring, maintenance, insurance, premises arrangements, cooling auxiliaries, financial commitments and reserves. Separate demand forecasts from contracts. Identify workloads that can be scheduled flexibly and services that require a different level of continuity.
 
 Paragraph 137
-Sources: D09 · D10 · P05
+Maintain two connected forecasts
 
 Paragraph 138
-09  Build for the next useful generation
+The deployment forecast follows site progression, crew capacity, supplier commitments, installation margin and recycled capital. The fleet forecast follows customer demand, service income, operating expenditure, co-operative acquisitions, repayments, maintenance and technology renewal. Neither forecast can be understood fully without the other.
 
 Paragraph 139
-The long-lived local asset is the capability around the rack, not a promise that today’s hardware stays frontier forever.
+Test changes before committing
 
 Paragraph 140
-Three connected lifecycles
+Compare lower customer uptake, delayed installations, energy-cost changes, a different hardware generation, reduced heat use, slower co-operative buyouts and equipment downtime. Make the assumptions editable and show their consequences. No investor rate, utilisation level, heat price, repayment term or refresh interval is fixed by this introductory plan; those are inputs for the component work.
 
 Paragraph 141
-Buildings, site access, electrical routes and heat connections have one lifecycle. UPS, cooling equipment, controls and networking have another. Processors, memory, storage and rack-scale computing have their own replacement and upgrade decisions. The design records these separately rather than applying one depreciation or replacement assumption to everything.
+Sources: D09 · D10 · P05
 
 Paragraph 142
-A documented upgrade envelope
+09  Build for the next useful generation
 
 Paragraph 143
-At installation, record the available electrical capacity, cooling capability, floor loading, space, handling route, fibre and service access. Identify what can be expanded and what requires further site work. Reserve practical expansion paths where justified without buying every imagined future requirement on day one.
+The long-lived local asset is the capability around the rack, not a promise that today’s hardware stays frontier forever.
 
 Paragraph 144
-Upgrade when the work justifies it
+Three connected lifecycles
 
 Paragraph 145
-Review capability against workloads, demand, operating cost, efficiency, reliability, security and support. A new generation may justify a replacement, an additional node, a changed service mix or no immediate purchase. Performance comparisons belong to the actual work being delivered, not only headline processor specifications.
+Buildings, site access, electrical routes and heat connections have one lifecycle. UPS, cooling equipment, controls and networking have another. Processors, memory, storage and rack-scale computing have their own replacement and upgrade decisions. The design records these separately rather than applying one depreciation or replacement assumption to everything.
 
 Paragraph 146
-Redeploy the useful equipment
+A documented upgrade envelope
 
 Paragraph 147
-Previous-generation equipment can remain in service, move to another suitable workload or location, be sold through an agreed secondary-market route, or enter responsible recycling. A redeployment decision includes its remaining support, power and cooling needs, transport, preparation, data handling and the receiving operator’s responsibilities.
+At installation, record the available electrical capacity, cooling capability, floor loading, space, handling route, fibre and service access. Identify what can be expanded and what requires further site work. Reserve practical expansion paths where justified without buying every imagined future requirement on day one.
 
 Paragraph 148
-Renewal without restarting extraction
+Upgrade when the work justifies it
 
 Paragraph 149
-Build technology-renewal funding into the fleet model and the co-operative’s acquisition case. Separate the repayment of original finance from the cost of maintaining useful future capability. Each upgrade has an agreed scope, cost and ownership arrangement; it does not silently reinstate a permanent investor claim over the entire community network.
+Review capability against workloads, demand, operating cost, efficiency, reliability, security and support. A new generation may justify a replacement, an additional node, a changed service mix or no immediate purchase. Performance comparisons belong to the actual work being delivered, not only headline processor specifications.
 
 Paragraph 150
-Keep knowledge current with the fleet
+Redeploy the useful equipment
 
 Paragraph 151
-Record each hardware and software release in the site twin, refresh the relevant training material and rehearse changed maintenance and recovery tasks. The next installation benefits from measured experience with earlier generations while retaining a clear account of what has changed.
+Previous-generation equipment can remain in service, move to another suitable workload or location, be sold through an agreed secondary-market route, or enter responsible recycling. A redeployment decision includes its remaining support, power and cooling needs, transport, preparation, data handling and the receiving operator’s responsibilities.
 
 Paragraph 152
-Sources: D05 · D09 · P02
+Renewal without restarting extraction
 
 Paragraph 153
-10  Use the rules. Improve the rules. Preserve the purpose.
+Build technology-renewal funding into the fleet model and the co-operative’s acquisition case. Separate the repayment of original finance from the cost of maintaining useful future capability. Each upgrade has an agreed scope, cost and ownership arrangement; it does not silently reinstate a permanent investor claim over the entire community network.
 
 Paragraph 154
-Legal intelligence is a development workstream within the federation, with Luke’s progression plans carried forward.
+Keep knowledge current with the fleet
 
 Paragraph 155
-The legal-engine contribution
+Record each hardware and software release in the site twin, refresh the relevant training material and rehearse changed maintenance and recovery tasks. The next installation benefits from measured experience with earlier generations while retaining a clear account of what has changed.
 
 Paragraph 156
-The Australian Legal Engine, Your Relevance and Legal Memory Workbench connect project circumstances with sources, jurisdictions, obligations, choices and reform proposals. Their role in this plan is to support installation, contracting, service delivery and the investigation of unnecessary friction. I will expand the components as required for the work we agree to develop.
+Sources: D05 · D09 · P02
 
 Paragraph 157
-Comply while building the case for improvement
+10  Use the rules. Improve the rules. Preserve the purpose.
 
 Paragraph 158
-Installations follow the applicable local requirements. Where the programme reveals duplication, delay or a rule that fails its purpose, record the source, the actual effect, the people affected and a proposed improvement. That supplies a grounded route for change instead of treating a hoped-for reform as permission to ignore the current requirement.
+Legal intelligence is a development workstream within the federation, with Luke’s progression plans carried forward.
 
 Paragraph 159
-Keep authority where it belongs
+The legal-engine contribution
 
 Paragraph 160
-The delivery organisation is responsible for its installation commitments; the host for its agreed role; the service operator for its service; and the co-operative for its assets and governance. Clinical and research programmes retain their own delivery and evidence pathways. A federation makes these relationships explicit rather than shifting every duty into the AI or the equipment owner.
+The Australian Legal Engine, Your Relevance and Legal Memory Workbench connect project circumstances with sources, jurisdictions, obligations, choices and reform proposals. Their role in this plan is to support installation, contracting, service delivery and the investigation of unnecessary friction. I will expand the components as required for the work we agree to develop.
 
 Paragraph 161
-Personal data is not the product
+Comply while building the case for improvement
 
 Paragraph 162
-People own their personal data and digital twins. Agreements identify the work a service is authorised to perform, what information it needs, how records remain usable and how a person changes providers. Community and cultural authority remain distinct from commercial asset ownership. Public participation does not require disclosing a private Aura.
+Installations follow the applicable local requirements. Where the programme reveals duplication, delay or a rule that fails its purpose, record the source, the actual effect, the people affected and a proposed improvement. That supplies a grounded route for change instead of treating a hoped-for reform as permission to ignore the current requirement.
 
 Paragraph 163
-A common project record
+Keep authority where it belongs
 
 Paragraph 164
-Use consistent identifiers for the place, facility, asset, organisation, workload, agreement, source and revision. The installation twin holds its technical history; a personal Aura holds the person’s chosen account; a civic twin holds the information authorised for that civic purpose. Connections can be made without collapsing those records into one unrestricted database.
+The delivery organisation is responsible for its installation commitments; the host for its agreed role; the service operator for its service; and the co-operative for its assets and governance. Clinical and research programmes retain their own delivery and evidence pathways. A federation makes these relationships explicit rather than shifting every duty into the AI or the equipment owner.
 
 Paragraph 165
-Current direction takes precedence
+Personal data is not the product
 
 Paragraph 166
-The original source documents are preserved unchanged for their history and detail. When a current direction differs from archive wording, the plan and agent briefs carry the current direction, with the difference recorded. This is especially important for the federation structure, Brad’s core-team role, non-monetary C-Hour and the intended progression of the software.
+People own their personal data and digital twins. Agreements identify the work a service is authorised to perform, what information it needs, how records remain usable and how a person changes providers. Community and cultural authority remain distinct from commercial asset ownership. Public participation does not require disclosing a private Aura.
 
 Paragraph 167
-Sources: D08 · D11 · P06 · P07 · P08 · P09
+A common project record
 
 Paragraph 168
-11  Three substantial components, developed together
+Use consistent identifiers for the place, facility, asset, organisation, workload, agreement, source and revision. The installation twin holds its technical history; a personal Aura holds the person’s chosen account; a civic twin holds the information authorised for that civic purpose. Connections can be made without collapsing those records into one unrestricted database.
 
 Paragraph 169
-Megan and Brad can take their own briefs into their agents and return work that fits the shared plan.
+Current direction takes precedence
 
 Paragraph 170
-Brad’s component: build the delivery operation
+The original source documents are preserved unchanged for their history and detail. When a current direction differs from archive wording, the plan and agent briefs carry the current direction, with the difference recorded. This is especially important for company delivery, role-based appointments, defined supplier scopes, co-op management handover, non-monetary C-Hour and the intended progression of the software.
 
 Paragraph 171
-Assemble the core team and supplier relationships; define installation archetypes; develop site-survey and workload-input requirements; cost the packages; map procurement and lead times; establish commissioning, maintenance and handover; and design workforce scaling and generational upgrades. Return the proposed delivery model, the assumptions behind it and the decisions needed from the rest of us.
+Sources: D08 · D11 · P06 · P07 · P08 · P09
 
 Paragraph 172
-Megan’s component: make the relationships work
+11  Three company workstreams, developed together
 
 Paragraph 173
-Develop the institutional engagement and contracting structure across hosts, customers, installers, operators, funders and co-operative owners. Connect service specifications with acceptance, payment, maintenance, renewals and transfer. Develop the government-funding and procurement workstreams around the actual applicants and public outcomes. Return the relationship map, agreement package, financing choices and the inputs needed from Brad and me.
+Role-based responsibilities make the programme usable as the team and local partnerships grow.
 
 Paragraph 174
-Luke’s component: connect purpose, workloads and participation
+Delivery operation
 
 Paragraph 175
-Develop the national opportunity register and outreach process; connect co-operative membership with hosts and customers; translate the supplied application programmes into workload briefs; carry forward personal-Aura and civic-twin architecture; and expand the legal-engine and learning components as required. Bring wellbeing, aged-care, tourism, education and research partners into the relevant conversations.
+Assemble qualified delivery capability and supplier relationships; define installation archetypes; develop site and workload survey requirements; cost packages; record procurement, dependencies and lead times; coordinate installation and commissioning; resolve defects; and prepare local management acceptance. The UPS supplier's assigned installation package is one part of this responsibility. Return an evidence-linked delivery model, price assumptions, accountable roles and open decisions.
 
 Paragraph 176
-The shared site brief
+Commercial and institutional relationships
 
 Paragraph 177
-Each candidate brief links location and geographic memberships, host and property owner, participating entities, proposed rack generation, workloads and users, heat use, power and connectivity, physical works, operating responsibilities, the commercial and funding arrangement, learning capture, ownership transfer and renewal. Missing inputs receive an owner and next action rather than an invented answer.
+Develop relationships and agreement scopes across hosts, customers, installers, operators, funders and prospective co-op purchasers. Connect each service to acceptance, payment, maintenance, renewals, liabilities and transfer. Prepare funding and procurement work around the actual applicant, eligibility, conditions and public outcomes. Record the selected financing structure, authority to make commitments and inputs required from delivery and programme work.
 
 Paragraph 178
-How our agents contribute
+Programme and community participation
 
 Paragraph 179
-Each agent works for its responsible person and component. It reads this plan, the current-direction register and the relevant sources, then returns evidence-linked work, assumptions and specific proposed changes. It does not replace the federation with a conventional parent-company model, silently impose US legal or financial structures, invent endorsements, or rewrite Luke’s progression plans because only part of the work is public.
+Develop the postcode opportunity register and outreach process; connect hosts, customers and local co-op formation; turn application programmes into workload briefs; organise workforce learning and approved media; and maintain the connections to Aura, civic twins and Joyful Responsible Abundance. Appoint responsible people through explicit records. Expressions of interest and agent suggestions do not create authority.
 
 Paragraph 180
-A change is a proposal before it is a decision
+The shared site brief
 
 Paragraph 181
-Useful challenges are welcome when they identify a specific technical, legal or commercial issue and preserve the shared purpose while exploring alternatives. Core changes return to the relevant people for agreement. Public outreach, expenditure, contracts, new commitments and changes to another project require the authority of the person responsible for that action.
+Each project links its site, geographic views, host and property owner, legal entities, workloads, rack or equipment proposal, power, heat use, connectivity, physical works, funding, contracts and supplier packages. It also records the intended co-op, formation and management readiness, current operator, operating budget, learning capture, acceptance evidence, ownership pathway and renewal. Missing information receives an owner and next action.
 
 Paragraph 182
-Sources: D05 · P03 · P04 · P05
+A familiar private command centre
 
 Paragraph 183
-12  Turn the shared direction into an executable programme
+The private workspace is planned before a major interface build. It uses familiar desks, a clear title and summary, return navigation, expandable detail, search and linked canonical records. Project work covers Postcodes, Sites, Funding, Delivery, Contractors, Co-op Readiness, Handover, Operations and Media. Webmaster administration includes all-area access under explicit permissions and a clearly marked read-only view of other roles. A separate demonstration uses fictional records and cannot write to production.
 
 Paragraph 184
-Develop the components in parallel, then join them around actual sites and operating relationships.
+Evidence, authority and revisions
 
 Paragraph 185
-Begin with our complementary strengths
+Every save records its actual signed-in editor and time. Records carry versions so a stale browser cannot overwrite newer work silently. Scope controls apply to API responses, exports and attachments as well as buttons. The company approves its commitments; the receiving co-op approves its responsibilities; specialist contractors see their own assigned packages. External messages and publication need an authorised action.
 
 Paragraph 186
-Brad develops the delivery team and installation model. Megan develops institutional and commercial arrangements. I develop the workload, participation and federation connections. Each stream can advance without waiting for a single finished national blueprint, while shared assumptions remain visible.
+Sources: D05 · P03 · P04 · P05 · P16 · P17
 
 Paragraph 187
-Use responses to shape the first cohort
+12  Turn the direction into an executable programme
 
 Paragraph 188
-Start nationwide expressions of interest and develop specific local briefs as people respond. Compare the opportunities across existing hosts and new hubs. The first installations should supply useful variation in host type, heat use, workload and delivery conditions, while remaining a coherent programme the team can support.
+Prepare the private operating foundation, then build around actual sites and local management.
 
 Paragraph 189
-Make one complete delivery cycle repeatable
+Establish the company and the operating record
 
 Paragraph 190
-Follow a site from first conversation through the engineered design, financing and contracts, procurement, installation, commissioning, workforce learning, useful service and co-operative acquisition. Review the actual cost, time, demand, heat use, effort and lessons. Reuse the parts that work and revise the parts that do not.
+Record the company's intended structure, then the actual legal entity, responsible officers and signing authority when established. Set up a private command-centre repository and an independently secured Cloudflare application. Begin with real identity, scoped permissions, revision history and backups before collecting contacts, contracts, supplier quotations or private evidence.
 
 Paragraph 191
-Expand delivery and local ownership together
+Build the project cycle in useful increments
 
 Paragraph 192
-As the pipeline strengthens, expand crew capacity, supplier arrangements, reusable training and the financing facility. Co-operatives can join earlier, acquire installations as they become ready and contribute to subsequent development. Geographic coverage and fleet capability grow through the combined programme, rather than a rigid order of postcodes.
+Connect place discovery, contact permissions, site assessment, workload and heat briefs, funding, procurement, installation, commissioning and management acceptance. Develop local co-op readiness alongside them. Each stage has evidence, an accountable person and a next action; users can see a complete project history without treating a checklist tick as an executed agreement.
 
 Paragraph 193
-Keep the horizon open
+Connect to the co-op hub through a defined handover
 
 Paragraph 194
-New compute generations, personal-Aura tools, community simulations, scientific models and wellbeing programmes will change what the federation can do. The plan provides a way to keep installing useful capability, preserving ownership and learning through that change. Joyful Responsible Abundance remains the direction: lives worth enjoying, responsibility for consequences and wider access to useful opportunity.
+The co-op hub is maintained separately. The first integration is a versioned, permissioned handover package with linked identifiers, receiving-entity acceptance and a recorded receipt. Later APIs can exchange narrowly authorised records. Neither system shares unrestricted databases, login sessions or automatic authority over the other. Management can begin without moving the co-op's entire records or changing asset ownership.
 
 Paragraph 195
-The proposal in one sentence
+Make positive media part of delivery
 
 Paragraph 196
-Build the installation industry and shared learning system that place frontier compute and useful heat within reach of communities, finance its growth with an agreed end to outside returns, and leave the resulting capability owned and directed through a federation of people and organisations.
+Capture permissioned photos, installation milestones, learning, useful workloads and local capability. Link each proposed story to evidence and the exact approved revision. A media calendar supports daily, weekly and monthly planning, assignments, signatures, review and publication records. Expressions of interest, applications, funding awards, commissioning and handover remain different claims. Only approved public fields are released, with corrections and withdrawals recorded.
 
 Paragraph 197
-Sources: P01 · P02 · P05 · P11 · P12 · P13
+Prove handover and continuing operations
 
 Paragraph 198
-Original document library
+Management acceptance records the accountable receiving entity and manager, commissioned scope, open defects, operating budget, trained people, support, equipment and documents, authorised access, backup and recovery evidence, and effective date. If readiness differs across tracks, retain an agreed interim operator and review the remaining conditions. Ownership acquisition and renewal funding follow their own agreements.
 
 Paragraph 199
-Original files are preserved unchanged. Current directions govern the new plan where archive wording differs. The complete website library identifies the status of every supplied edition and provides searchable reading copies and original downloads.
+Expand the shared capability
 
 Paragraph 200
-D01  A Fair Go for the AI Age: Postcode-Level Sovereign Compute
+Use measured delivery, service and handover experience to improve the next cohort, workforce learning and financing arrangements. Preserve the national invitation and the local freedom to choose useful work. Joyful Responsible Abundance remains the purpose: lives worth enjoying, responsibility for consequences and wider access to practical opportunity.
 
 Paragraph 201
-National rationale for shared community compute.
+Sources: P01 · P02 · P03 · P05 · P11 · P12 · P13 · P15 · P16 · P18 · P19
 
 Paragraph 202
-Original file and reading copy
+Original document library
 
 Paragraph 203
-D02  AUKUS Public Inquiry Submission
+Original files are preserved unchanged. Current directions govern the new plan where archive wording differs. The complete website library identifies the status of every supplied edition and provides searchable reading copies and original downloads.
 
 Paragraph 204
-Wider national capability and public-investment context.
+D01  A Fair Go for the AI Age: Postcode-Level Sovereign Compute
 
 Paragraph 205
-Original file and reading copy
+National rationale for shared community compute.
 
 Paragraph 206
-D03  Aura Genesis for Children and Young People in Australian Care
+Original file and reading copy
 
 Paragraph 207
-Child and youth learning, care continuity, Verse Box and opportunities for adulthood.
+D02  AUKUS Public Inquiry Submission
 
 Paragraph 208
-Original file and reading copy
+Wider national capability and public-investment context.
 
 Paragraph 209
-D04  Aura Genesis Geode Development, Edition 3
+Original file and reading copy
 
 Paragraph 210
-Genesis, personal models, materials, hub workloads and civic infrastructure; especially page 37.
+D03  Aura Genesis for Children and Young People in Australian Care
 
 Paragraph 211
-Original file and reading copy
+Child and youth learning, care continuity, Verse Box and opportunities for adulthood.
 
 Paragraph 212
-D05  Aura Teacher Training: 60 Days
+Original file and reading copy
 
 Paragraph 213
-Sixty-day learning programme; Days 41–42 directly connect rack deployment and distributed continuity.
+D04  Aura Genesis Geode Development, Edition 3
 
 Paragraph 214
-Original file and reading copy
+Genesis, personal models, materials, hub workloads and civic infrastructure; especially page 37.
 
 Paragraph 215
-D06  Aura of Intelligence for Adaptive Whole-of-Life Support
+Original file and reading copy
 
 Paragraph 216
-Dementia, disability, ageing, personal records and changes of care or home.
+D05  Aura Teacher Training: 60 Days
 
 Paragraph 217
-Original file and reading copy
+Sixty-day learning programme; Days 41–42 directly connect rack deployment and distributed continuity.
 
 Paragraph 218
-D07  Aura of Intelligence for Tourism and Domestic Travel
-
-Paragraph 219
-Qualified-self development through travel; operator, volunteer and public-service connections.
-
-Paragraph 220
 Original file and reading copy
 
+Paragraph 219
+D06  Aura of Intelligence for Adaptive Whole-of-Life Support
+
+Paragraph 220
+Dementia, disability, ageing, personal records and changes of care or home.
+
 Paragraph 221
-Original document library, continued
+Original file and reading copy
 
 Paragraph 222
-D08  Building an Australian Legal RAG System
+D07  Aura of Intelligence for Tourism and Domestic Travel
 
 Paragraph 223
-Legal intelligence design background; the current project direction governs development.
+Qualified-self development through travel; operator, volunteer and public-service connections.
 
 Paragraph 224
 Original file and reading copy
 
 Paragraph 225
-D09  Do Not Put All Our Eggs in One Basket
+Original document library, continued
 
 Paragraph 226
-Distributed infrastructure discussion and carried-forward capital planning assumptions.
+D08  Building an Australian Legal RAG System
 
 Paragraph 227
-Original file and reading copy
+Legal intelligence design background; the current project direction governs development.
 
 Paragraph 228
-D10  Fiji–Australia Vuvale Union Submission
+Original file and reading copy
 
 Paragraph 229
-Regional relationships, ownership, workforce and public-purpose development.
+D09  Do Not Put All Our Eggs in One Basket
 
 Paragraph 230
-Original file and reading copy
+Distributed infrastructure discussion and carried-forward capital planning assumptions.
 
 Paragraph 231
-D11  Local Government Funding Inquiry Submission
+Original file and reading copy
 
 Paragraph 232
-Civic twins, community assets and local-government funding context.
+D10  Fiji–Australia Vuvale Union Submission
 
 Paragraph 233
-Original file and reading copy
+Regional relationships, ownership, workforce and public-purpose development.
 
 Paragraph 234
-D12  Ocean of Peace Alliance / Veitacini Treaty Submission
+Original file and reading copy
 
 Paragraph 235
-Regional cooperation and longer-term shared capability.
+D11  Local Government Funding Inquiry Submission
 
 Paragraph 236
-Original file and reading copy
+Civic twins, community assets and local-government funding context.
 
 Paragraph 237
-D13  Ready SET Co-op: 2026 Strategy Archive
+Original file and reading copy
 
 Paragraph 238
-Earlier organisational and workforce design; read with current naming and the non-monetary C-Hour direction.
+D12  Ocean of Peace Alliance / Veitacini Treaty Submission
 
 Paragraph 239
-Original file and reading copy
+Regional cooperation and longer-term shared capability.
 
 Paragraph 240
-D14  Global Sensorium: Scientific Models and Debate
-
-Paragraph 241
-Earth-space digital twins, sensor pipelines, simulation, model comparison and community science.
-
-Paragraph 242
 Original file and reading copy
 
+Paragraph 241
+D13  ready SET Co-op: 2026 Strategy Archive
+
+Paragraph 242
+Earlier organisational and workforce design; read with current naming and the non-monetary C-Hour direction.
+
 Paragraph 243
-Supplied project connections
+Original file and reading copy
 
 Paragraph 244
-P01  UNGA81: A fair go in the age of intelligence
+D14  Global Sensorium: Scientific Models and Debate
 
 Paragraph 245
-Public-purpose and missing-middle framework
+Earth-space digital twins, sensor pipelines, simulation, model comparison and community science.
 
 Paragraph 246
-https://auraofintelligence.github.io/UNGA81-Luke-Hayes/
+Original file and reading copy
 
 Paragraph 247
-P02  Ready SET Co-op Cultural Intelligence Node
+Supplied project connections
 
 Paragraph 248
-A local rack, workloads, shared equipment and learning
+P01  UNGA81: A fair go in the age of intelligence
 
 Paragraph 249
-https://auraofintelligence.github.io/ready-set-co-op-cultural-intelligence-node/index.html
+Public-purpose and missing-middle framework
 
 Paragraph 250
-P03  Ready SET Co-op Trust Hub
+https://auraofintelligence.github.io/UNGA81-Luke-Hayes/
 
 Paragraph 251
-Participation, relationships and shared assets
+P02  ready SET Co-op Cultural Intelligence Node
 
 Paragraph 252
-https://auraofintelligence.github.io/ready-set-co-op-trust-hub/
+A local rack, workloads, shared equipment and learning
 
 Paragraph 253
-P04  500 Queens Venture Capital
+https://auraofintelligence.github.io/ready-set-co-op-cultural-intelligence-node/index.html
 
 Paragraph 254
-Women-led enterprise, leadership and investment development
+P03  ready SET Co-op
 
 Paragraph 255
-https://auraofintelligence.github.io/500-Queens-VC-2026/
+Formation, participation, workforce and local management, through separately agreed responsibilities
 
 Paragraph 256
-P05  Mutual Futures
+https://ready-setco.auraofintelligence.workers.dev/index.html
 
 Paragraph 257
-Business succession, ownership, learning and time
+P04  500 Queens Venture Capital
 
 Paragraph 258
-https://auraofintelligence.github.io/mutual-futures/
+Women-led enterprise, leadership and investment development
 
 Paragraph 259
-P06  Australian Law 2012 and Your Relevance
+https://auraofintelligence.github.io/500-Queens-VC-2026/
 
 Paragraph 260
-Personal and project-specific legal relevance
+P05  Mutual Futures
 
 Paragraph 261
-https://auraofintelligence.github.io/australian-law-2012-lukes-relevance/
+Business succession, ownership, learning and time
 
 Paragraph 262
-P07  Australian Legal Engine
+https://auraofintelligence.github.io/mutual-futures/
 
 Paragraph 263
-Source-linked legal intelligence development
+P06  Australian Law 2012 and Your Relevance
 
 Paragraph 264
-https://github.com/auraofintelligence/australian-legal-engine
+Personal and project-specific legal relevance
 
 Paragraph 265
-Supplied project connections, continued
+https://auraofintelligence.github.io/australian-law-2012-lukes-relevance/
 
 Paragraph 266
-P08  Legal Memory Workbench
+P07  Australian Legal Engine
 
 Paragraph 267
-Project context and legal research preparation
+Source-linked legal intelligence development
 
 Paragraph 268
-https://auraofintelligence.github.io/legal-memory-workbench/
+https://github.com/auraofintelligence/australian-legal-engine
 
 Paragraph 269
-P09  C-Hour Introduction
+Supplied project connections, continued
 
 Paragraph 270
-Voluntary contribution and non-monetary reciprocity
+P08  Legal Memory Workbench
 
 Paragraph 271
-https://auraofintelligence.github.io/C-Hour-introduction/
+Project context and legal research preparation
 
 Paragraph 272
-P10  P4A
+https://auraofintelligence.github.io/legal-memory-workbench/
 
 Paragraph 273
-Civic development, councils, divisions and electorate twins
+P09  C-Hour Introduction
 
 Paragraph 274
-https://p4a.xyz/
+Voluntary contribution and non-monetary reciprocity
 
 Paragraph 275
-P11  Aura Genesis Geode Atlas
+https://auraofintelligence.github.io/C-Hour-introduction/
 
 Paragraph 276
-Genesis, Geode development and teacher learning
+P10  P4A
 
 Paragraph 277
-https://auraofintelligence.github.io/aura-genesis-geode-atlas/
+Civic development, councils, divisions and electorate twins
 
 Paragraph 278
-P12  Oceania Healthy De-Slop Co-ops
+https://p4a.xyz/
 
 Paragraph 279
-Locally shaped wellbeing co-operatives
+P11  Aura Genesis Geode Atlas
 
 Paragraph 280
-https://auraofintelligence.github.io/Oceania-healthy-de-slop-co-ops/
+Genesis, Geode development and teacher learning
 
 Paragraph 281
-P13  82 Claytons Road Anglican partnership proposal
+https://auraofintelligence.github.io/aura-genesis-geode-atlas/
 
 Paragraph 282
-Aged care, longevity and community assets
+P12  Oceania Healthy De-Slop Co-ops
 
 Paragraph 283
-https://github.com/auraofintelligence/Anglican-Diocese-82-Claytons-Amity
+Locally shaped wellbeing co-operatives
 
 Paragraph 284
-P14  Installing the Missing Middle source repository
+https://auraofintelligence.github.io/Oceania-healthy-de-slop-co-ops/
 
 Paragraph 285
-This presentation, source register and shared development briefs
+P13  82 Claytons Road Anglican partnership proposal
 
 Paragraph 286
-https://github.com/auraofintelligence/installing-the-missing-middle
+Aged care, longevity and community assets
 
 Paragraph 287
-Continue the work with your agents
+https://github.com/auraofintelligence/Anglican-Diocese-82-Claytons-Amity
 
 Paragraph 288
-Separate briefs develop the three components while retaining the shared direction. The repository contains the full manuscript, source register, original uploads and build process.
+P14  Installing the Missing Middle source repository
 
 Paragraph 289
-Brad component brief
+Original October 2026 publication and historical source provenance for this independent company edition
 
 Paragraph 290
-Megan component brief
+https://github.com/auraofintelligence/installing-the-missing-middle
 
 Paragraph 291
-Luke component brief
+Supplied project connections, continued
 
 Paragraph 292
-Shared agent instructions
+P15  Joyful Responsible Abundance
 
 Paragraph 293
-Current direction
+Wider purpose: shared capacity, practical local control, useful outcomes and responsibility
 
 Paragraph 294
-Candidate site brief
+https://auraofintelligence.github.io/joyful-responsible-abundance/index.html
 
 Paragraph 295
-Publication and source notes
+P16  ready SET Co-op formation and governance source
 
 Paragraph 296
-The Word edition, PDF and website are generated from content/plan.md. The original source documents retain their original terms, claims, dates and development history. The 29 October 2026 direction supplies the federation structure, family contributions, parallel national outreach and finite-return ownership model for this plan.
+Separately maintained co-op hub; defined references and handover packages connect systems without merging records or permissions
 
 Paragraph 297
-Artwork is illustrative material from connected source projects, with provenance retained in content/artwork.json. No image establishes a completed installation, institutional endorsement or a supplier commitment.
+https://github.com/auraofintelligence/ready-set-co-op-trust-hub
 
 Paragraph 298
-Strange But True Public Source Licence
+P17  Cultural Intelligence Node source
 
 Paragraph 299
-Copyright (c) 2026 Luke Nathan Hayes / Strange But True / Aura of Intelligence.All rights reserved except as allowed below.
+Node briefs, locally chosen workloads, permissions, shared equipment and learning
 
 Paragraph 300
-This is a plain-language licence for installing-the-missing-middle.
+https://github.com/auraofintelligence/ready-set-co-op-cultural-intelligence-node
 
 Paragraph 301
-This is not an open-source licence. It is a public source licence: people can read, learn from and use the work personally, but commercial and corporate rights stay with Luke Nathan Hayes.
+P18  Joyful Responsible Abundance: shared capacity and ownership
 
 Paragraph 302
-1. What You Can Do
+Company delivery, local operation, staged acquisition and ongoing renewal costs
 
 Paragraph 303
-You may view, share, clone, study, reference and adapt this repo for personal, educational, artistic, research, community or other non-commercial use.
+https://auraofintelligence.github.io/joyful-responsible-abundance/capacity.html
 
 Paragraph 304
-You may use a personal AI assistant to help read, explain or adapt the repo for those allowed non-commercial uses.
+P19  Joyful Responsible Abundance: practical sovereignty
 
 Paragraph 305
-If you use or adapt the work, give clear credit:
+Choice of administrators and maintainers, authorised data use, portability and recovery
 
 Paragraph 306
-Based on installing-the-missing-middle by Luke Nathan Hayes / Strange But True / Aura of Intelligence.Original project: https://github.com/auraofintelligence/installing-the-missing-middleUsed under the Strange But True Public Source Licence.
+https://auraofintelligence.github.io/joyful-responsible-abundance/sovereignty-sovereignty-missing-middle.html
 
 Paragraph 307
-2. What You Cannot Do Without Permission
+Continue the work with your agents
 
 Paragraph 308
-You may not use this repo, its code, ideas, text, designs, workflows, data structures, assets, names or close derivatives for commercial, corporate, institutional, government, startup, agency, client or employer purposes without written permission from Luke Nathan Hayes.
+Separate briefs develop the three components while retaining the shared direction. The repository contains the full manuscript, source register, original uploads and build process.
 
 Paragraph 309
-That means you may not:
+Delivery operation component brief
 
 Paragraph 310
-- sell, monetise, repackage, licence, sponsor, advertise with or commercially distribute the work;- use it in paid products, SaaS tools, client work, consulting, courses, workshops, dashboards, templates or commercial infrastructure;- use it inside a company, agency, startup, institution, government body or funded commercial project;- use it for commercial AI training, datasets, embeddings, knowledge bases, agents, model products or evaluation systems;- remove attribution or present the work as your own;- use Strange But True, Aura of Intelligence, Luke Nathan Hayes, project names, screenshots, music, writing, images or brand material to imply endorsement, partnership or approval.
+Commercial and institutional relationships component brief
 
 Paragraph 311
-3. Commercial Rights
+Programme and community participation component brief
 
 Paragraph 312
-All commercial rights are reserved to Luke Nathan Hayes.
+Shared agent instructions
 
 Paragraph 313
-Commercial use requires written permission from Luke Nathan Hayes. Permission can be granted, denied, limited, priced or handled under a separate agreement.
+Current direction
 
 Paragraph 314
-4. Your Own Outputs
+Candidate site brief
 
 Paragraph 315
-If this repo lets you create your own notes, Markdown files, exports, maps, profiles, plans or other personal outputs, those outputs belong to you.
+Publication and source notes
 
 Paragraph 316
-You are responsible for what you put into the tool, what you export, and where you share it.
+The Word edition, PDF and website are generated from content/plan.md. The original source documents retain their original terms, claims, dates and development history. The 27 November 2026 direction supplies the delivery company, role-based contributions, bounded supplier scope, parallel postcode outreach, local co-operative management and finite-return ownership pathway.
 
 Paragraph 317
-5. Third-Party Material
+Artwork is illustrative material from connected source projects, with provenance retained in content/artwork.json. No image establishes a completed installation, institutional endorsement or a supplier commitment.
 
 Paragraph 318
-This licence only covers original material created by Luke Nathan Hayes / Strange But True / Aura of Intelligence.
+Strange But True Public Source Licence
 
 Paragraph 319
-Third-party libraries, fonts, APIs, platforms, services or embedded material keep their own licences.
+Copyright (c) 2026 Luke Nathan Hayes / Strange But True / Aura of Intelligence.All rights reserved except as allowed below.
 
 Paragraph 320
-6. No Harmful Or Misleading Use
+This is a plain-language licence for installing-the-missing-middle.
 
 Paragraph 321
-You may not use this repo or its material for deceptive, exploitative, aggressive, hateful, harassing, unsafe or harmful purposes.
+This is not an open-source licence. It is a public source licence: people can read, learn from and use the work personally, but commercial and corporate rights stay with Luke Nathan Hayes.
 
 Paragraph 322
-You may not use it to mislead people about privacy, security, law, finance, health, public safety, governance, crypto, AI capability or current events.
+1. What You Can Do
 
 Paragraph 323
-7. No Warranty
+You may view, share, clone, study, reference and adapt this repo for personal, educational, artistic, research, community or other non-commercial use.
 
 Paragraph 324
-This repo is provided as-is.
+You may use a personal AI assistant to help read, explain or adapt the repo for those allowed non-commercial uses.
 
 Paragraph 325
-Luke Nathan Hayes / Strange But True / Aura of Intelligence make no warranties and accept no liability for how you use, adapt, interpret, deploy or rely on this material.
+If you use or adapt the work, give clear credit:
 
 Paragraph 326
+Based on installing-the-missing-middle by Luke Nathan Hayes / Strange But True / Aura of Intelligence.Original project: https://github.com/auraofintelligence/installing-the-missing-middleUsed under the Strange But True Public Source Licence.
+
+Paragraph 327
+2. What You Cannot Do Without Permission
+
+Paragraph 328
+You may not use this repo, its code, ideas, text, designs, workflows, data structures, assets, names or close derivatives for commercial, corporate, institutional, government, startup, agency, client or employer purposes without written permission from Luke Nathan Hayes.
+
+Paragraph 329
+That means you may not:
+
+Paragraph 330
+- sell, monetise, repackage, licence, sponsor, advertise with or commercially distribute the work;- use it in paid products, SaaS tools, client work, consulting, courses, workshops, dashboards, templates or commercial infrastructure;- use it inside a company, agency, startup, institution, government body or funded commercial project;- use it for commercial AI training, datasets, embeddings, knowledge bases, agents, model products or evaluation systems;- remove attribution or present the work as your own;- use Strange But True, Aura of Intelligence, Luke Nathan Hayes, project names, screenshots, music, writing, images or brand material to imply endorsement, partnership or approval.
+
+Paragraph 331
+3. Commercial Rights
+
+Paragraph 332
+All commercial rights are reserved to Luke Nathan Hayes.
+
+Paragraph 333
+Commercial use requires written permission from Luke Nathan Hayes. Permission can be granted, denied, limited, priced or handled under a separate agreement.
+
+Paragraph 334
+4. Your Own Outputs
+
+Paragraph 335
+If this repo lets you create your own notes, Markdown files, exports, maps, profiles, plans or other personal outputs, those outputs belong to you.
+
+Paragraph 336
+You are responsible for what you put into the tool, what you export, and where you share it.
+
+Paragraph 337
+5. Third-Party Material
+
+Paragraph 338
+This licence only covers original material created by Luke Nathan Hayes / Strange But True / Aura of Intelligence.
+
+Paragraph 339
+Third-party libraries, fonts, APIs, platforms, services or embedded material keep their own licences.
+
+Paragraph 340
+6. No Harmful Or Misleading Use
+
+Paragraph 341
+You may not use this repo or its material for deceptive, exploitative, aggressive, hateful, harassing, unsafe or harmful purposes.
+
+Paragraph 342
+You may not use it to mislead people about privacy, security, law, finance, health, public safety, governance, crypto, AI capability or current events.
+
+Paragraph 343
+7. No Warranty
+
+Paragraph 344
+This repo is provided as-is.
+
+Paragraph 345
+Luke Nathan Hayes / Strange But True / Aura of Intelligence make no warranties and accept no liability for how you use, adapt, interpret, deploy or rely on this material.
+
+Paragraph 346
 Public prototypes are not finished legal, medical, financial, privacy, security, public-safety, governance, crypto, AI-governance or production infrastructure unless Luke Nathan Hayes explicitly says so in writing.

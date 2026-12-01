@@ -26,6 +26,8 @@ For each operating year:
 
 Closing available cash equals opening available cash plus the year's cash added or used. A shortfall below the chosen cash floor is the amount of additional unrestricted capital that would have been needed within this annual scenario. Any proposed new loan or restricted funding needs its own cash obligations added before the plan is adopted.
 
+The condensed cash bridge uses the same annual result as the forecast. Its separate lines include operating income, running costs, tax, invoice timing, financing payments, renewal savings and any replacement cost paid from ordinary cash above the reserve. Those signed lines add to the reported change in available cash. The example year is Year 3, or the last forecast year when a plan covers only one or two years; its label follows the actual selected year.
+
 Like a local club planning a roof replacement, the renewal reserve gives future members money with which to maintain useful capability. Each component has a saving horizon. Cost inflation increases its target. The full annual saving target and the selected actual deposit are separate outputs. The scenario can make replacement purchases at those horizons, or retain equipment while the community revises its plan. If a replacement exceeds the available reserve, the remaining purchase cost is paid from available cash and appears as a separate line.
 
 ## Paid work
@@ -37,6 +39,8 @@ Casual loading, leave loading, extra penalties and allowances, superannuation an
 The super calculation applies the entered rate to the nominated qualifying earnings share. Current payroll guidance, award coverage, duties, engagement type and actual earnings components belong in the employment evidence. The annual planning model can be expanded into a payday cash schedule for deployment.
 
 An active role with an empty rate, unverified award or missing classification keeps the staffing plan marked incomplete. A super rate below 12%, or an earnings allocation below 100%, also requires a recorded and reviewed basis for that payroll treatment. Its known entered costs remain visible so a planner can continue working on the other parts.
+
+A role is active when people multiplied by weekly hours and paid weeks produces paid hours for the year. Inactive rows can remain in a plan without award evidence. The operating roster needs at least one active, fully costed role before its completeness status can be satisfied. A roster containing only zero-hour or zero-week roles remains incomplete even if other entered funds cover the cash forecast. The website and workbook show the same roster status.
 
 Official references and effective-date guidance are in `public/data/award-guidance.json` and the legal source register.
 
@@ -95,8 +99,8 @@ The XLSX template is an editable starting copy. It contains the same local-plan 
 
 ## Implementation contract
 
-The module exports `DEFAULT_STATE`, `MODEL_VERSION`, `FIELD_HELP`, `FINANCE_TYPES`, `cloneState`, `normaliseState`, `validateState`, `calculate`, `fixedSchedule`, `settlementQuote`, `annualReturn`, `makeWorkbookSpec`, `exportScenario`, `importScenario`, `exportExcelXml` and `importExcelXml`.
+The module exports `DEFAULT_STATE`, `MODEL_VERSION`, `FIELD_HELP`, `FINANCE_TYPES`, `cloneState`, `normaliseState`, `validateState`, `calculate`, `cashBridge`, `fixedSchedule`, `settlementQuote`, `annualReturn`, `makeWorkbookSpec`, `exportScenario`, `importScenario`, `exportExcelXml` and `importExcelXml`.
 
-`calculate` returns the normalised `state`, input `validation`, and the `capital`, `staffing`, `revenue`, `training`, `heat`, `participation`, `operations`, `finance`, `renewal`, `years` and `summary` outputs. `years` supplies the explicit annual cash bridge. The summary's `financiallyCovered` field requires both complete model inputs and the cash floor to be met. Engineering capacity, customer evidence and legal approval are assessed through their own evidence and agreement processes.
+`calculate` returns the normalised `state`, input `validation`, and the `capital`, `staffing`, `revenue`, `training`, `heat`, `participation`, `operations`, `finance`, `renewal`, `years` and `summary` outputs. `years` supplies the annual result rows. `cashBridge(yearRow)` returns the labelled signed components, their total and their reconciliation to that year's `netCash`. `summary.forecastYears` and `summary.reportYear` identify the actual horizon and example year. Existing `year3*` summary names are retained for compatibility and use that example year's values. The summary's `financiallyCovered` field requires complete model inputs, a complete paid roster and the cash floor to be met. Engineering capacity, customer evidence and legal approval are assessed through their own evidence and agreement processes.
 
 Meaningful tests cover finite returns, principal grace, early settlement, lease residuals, free heat, funded-place eligibility, award premiums, paid leave, casual loading, payroll evidence, signed receipt terms and indexation, fee-payer commitments, initial funding gaps, renewal shortfalls, tax status, capped payments and annual cash reconciliation. Supplied numeric fields retain their types, invalid values are rejected, row counts are bounded, and an omitted newer field receives its documented default during migration.

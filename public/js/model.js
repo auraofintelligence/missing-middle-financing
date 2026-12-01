@@ -88,6 +88,7 @@ const percentage = v => Math.min(100,positive(v));
 const text = (v,d='') => typeof v==='string'?v.slice(0,500):d;
 const bool = v => v===true;
 const sum = xs => xs.reduce((a,b)=>a+b,0);
+const paidHoursForRole = p => positive(p.people)*positive(p.hoursPerWeek)*Math.min(52,positive(p.weeksPerYear));
 const safe = object => {
   if(!object||typeof object!=='object')return;
   for(const key of Object.keys(object)){
@@ -161,7 +162,7 @@ export function validateState(raw={}){
     for(const k of ['casualLoadingPct','superPct','superEarningsPct','leaveLoadingPct','otherOncostPct'])range(p[k],0,100,`staff.${i}.${k}`);
     range(p.leaveWeeks,0,Math.min(52,p.weeksPerYear),`staff.${i}.leaveWeeks`);range(p.penaltiesAnnual,0,1e8,`staff.${i}.penaltiesAnnual`);
     if(p.awardRate!==null)range(p.awardRate,0,10000,`staff.${i}.awardRate`);
-    if(p.people*p.hoursPerWeek*p.weeksPerYear>0){
+    if(paidHoursForRole(p)>0){
       if(!(p.awardRate>0))add(missing,`staff.${i}.awardRate`,`${p.label}: enter the applicable hourly award rate.`);
       if(!p.award||!p.classification||!p.verified)add(missing,`staff.${i}.classification`,`${p.label}: verify award coverage and classification.`);
       if((p.superPct<12||p.superEarningsPct<100)&&!(p.superExceptionReviewed&&p.superExceptionBasis))add(missing,`staff.${i}.superExceptionBasis`,`${p.label}: record the reviewed basis for the superannuation rate or qualifying-earnings allocation.`);
@@ -195,7 +196,7 @@ export function validateState(raw={}){
   for(const k of ['fundingYears','feeContractYears'])if(!Number.isInteger(t[k]))add(errors,`training.${k}`,'Use whole agreement years in the annual forecast.');
   if(!['partner','ownPlanned','ownRegistered','nonAccredited'].includes(t.route))add(errors,'training.route','Choose partner delivery, planned own RTO, registered own RTO or non-accredited learning.');
   if(t.places*t.subsidyPerPlace>0&&!trainingReady(t))add(warnings,'training.fundingConfirmed','Funded training receipts activate after the funding, provider, learner, course and delivery agreements are confirmed.');
-  if(sum(s.staff.map(p=>p.people*p.hoursPerWeek))===0)add(missing,'staff','Enter the paid staffing required to operate and supervise the node.');
+  if(!s.staff.some(p=>paidHoursForRole(p)>0))add(missing,'staff','Enter paid operating hours, including paid weeks, for at least one role that operates and supervises the node.');
   for(const key of ['assets','finance','staff','services']){
     const ids=s[key].map(x=>x.id);if(new Set(ids).size!==ids.length)add(errors,key,'Use a distinct identifier for each row.');
   }
@@ -240,7 +241,7 @@ export function settlementQuote(input,completedPayments=0){
 }
 
 function staffCosts(p){
-  const paidHours=positive(p.people)*positive(p.hoursPerWeek)*Math.min(52,positive(p.weeksPerYear));
+  const paidHours=paidHoursForRole(p);
   const rate=p.awardRate===null?null:positive(p.awardRate)*(1+Math.min(15,positive(p.premiumPct))/100);
   const ordinary=paidHours*(rate??0);
   const loading=p.casual?ordinary*percentage(p.casualLoadingPct)/100:0;
@@ -250,6 +251,22 @@ function staffCosts(p){
   const superannuation=gross*percentage(p.superEarningsPct)/100*percentage(p.superPct)/100;
   const other=gross*percentage(p.otherOncostPct)/100;
   return {...p,paidHours,ordinaryRate:rate,ordinary,casualLoading:loading,leaveLoading:leave,penalties,gross,superannuation,otherOncosts:other,total:gross+superannuation+other,complete:paidHours===0||(rate>0&&p.verified&&!!p.award&&!!p.classification&&((p.superPct>=12&&p.superEarningsPct>=100)||(p.superExceptionReviewed&&!!p.superExceptionBasis)))};
+}
+
+export function cashBridge(yearRow){
+  const components=[
+    ['revenue','Operating income',1],
+    ['operatingCosts','Running costs and paid work',-1],
+    ['tax','Income tax',-1],
+    ['workingCapitalChange','Change in cash tied up in invoice timing',-1],
+    ['financePayments','Finance payments',-1],
+    ['renewalDeposit','Money saved for renewal',-1],
+    ['renewalShortfall','Replacement cost paid from ordinary cash',-1]
+  ];
+  if(!yearRow||!Number.isInteger(yearRow.year)||yearRow.year<1||!Number.isFinite(yearRow.netCash)||components.some(([id])=>!Number.isFinite(yearRow[id])))throw new TypeError('Use a calculated annual cash-flow row.');
+  const rows=components.map(([id,label,sign])=>({id,label,amount:yearRow[id]*sign}));
+  const total=sum(rows.map(r=>r.amount)),difference=total-yearRow.netCash;
+  return {year:yearRow.year,rows,total,netCash:yearRow.netCash,difference,reconciled:Math.abs(difference)<0.005};
 }
 
 export function calculate(raw=DEFAULT_STATE){
@@ -354,8 +371,8 @@ export function calculate(raw=DEFAULT_STATE){
   const finance={rows:financeRows.map(f=>({...f,totalPayments:sum(f.payments),totalFinanceCharge:sum(f.charges),outstanding:f.principalOutstanding,unpaidCap:['revenueCap','surplusCap'].includes(f.type)?f.remainingCap:0,annualReturnPct:f.schedule?.annualReturnPct??(f.remainingCap<0.01&&f.principal>0?annualReturn([-f.principal,...f.payments])*100:null)})),initialProceeds:financeProceeds,totalPayments:sum(years.map(y=>y.financePayments)),outstanding:sum(financeRows.map(f=>f.principalOutstanding))};
   const lowestCash=Math.min(capital.openingCash,...years.map(y=>y.cash));
   const floor=positive(s.capital.cashFloor),cashGap=Math.max(0,floor-lowestCash);
-  const year3=years[Math.min(2,years.length-1)],last=years.at(-1);
-  const summary={installation,initialFunding:capital.required,initialGap:capital.initialGap,openingCash:capital.openingCash,lowestCash,cashFloor:floor,additionalCapital:cashGap,year3NetCash:year3.netCash,year3Revenue:year3.revenue,year3OperatingCost:year3.operatingCosts,year3FinancePayments:year3.financePayments,year3Tax:year3.tax,year3WorkingCapital:year3.workingCapitalChange,year3Renewal:year3.renewalDeposit+year3.renewalShortfall,annualStaffCost:staffing.total,staffingComplete:staffing.complete,annualRevenue:revenue.total,annualRenewal:renewal.firstAnnualDeposit,lastCash:last.cash,lastReserve:last.reserve,unpaidFinance:finance.outstanding,modelComplete:validation.complete,meetsCashFloor:cashGap<0.01,financiallyCovered:validation.complete&&cashGap<0.01,portfolioInitialFunding:capital.required*s.nodes,portfolioAdditionalCapital:cashGap*s.nodes,portfolioStaffFte:staffing.fte*s.nodes,portfolioRevenue:revenue.total*s.nodes};
+  const year3=years[Math.min(2,years.length-1)],last=years.at(-1),modelComplete=validation.complete&&staffing.complete;
+  const summary={forecastYears:horizon,reportYear:year3.year,installation,initialFunding:capital.required,initialGap:capital.initialGap,openingCash:capital.openingCash,lowestCash,cashFloor:floor,additionalCapital:cashGap,year3NetCash:year3.netCash,year3Revenue:year3.revenue,year3OperatingCost:year3.operatingCosts,year3FinancePayments:year3.financePayments,year3Tax:year3.tax,year3WorkingCapital:year3.workingCapitalChange,year3Renewal:year3.renewalDeposit+year3.renewalShortfall,annualStaffCost:staffing.total,staffingComplete:staffing.complete,annualRevenue:revenue.total,annualRenewal:renewal.firstAnnualDeposit,lastCash:last.cash,lastReserve:last.reserve,unpaidFinance:finance.outstanding,modelComplete,meetsCashFloor:cashGap<0.01,financiallyCovered:modelComplete&&cashGap<0.01,portfolioInitialFunding:capital.required*s.nodes,portfolioAdditionalCapital:cashGap*s.nodes,portfolioStaffFte:staffing.fte*s.nodes,portfolioRevenue:revenue.total*s.nodes};
   return {state,validation,capital,staffing,revenue,training,heat,participation,operations,finance,renewal,years,summary};
 }
 
@@ -434,12 +451,14 @@ export function makeWorkbookSpec(raw=DEFAULT_STATE){
     formula(people,`K${row}`,`J${row}*${q('superEarningsPct')}/100*${q('superPct')}/100`,v.superannuation);
     formula(people,`L${row}`,`J${row}*${q('otherOncostPct')}/100`,v.otherOncosts);
     formula(people,`M${row}`,`SUM(J${row}:L${row})`,v.total);
-    formula(people,`N${row}`,`IF(OR(C${row}=0,AND(D${row}>0,${q('verified')}=1,${q('award')}<>"",${q('classification')}<>"",OR(AND(${q('superPct')}>=12,${q('superEarningsPct')}>=100),AND(${q('superExceptionReviewed')}=1,${q('superExceptionBasis')}<>"")))),"Costed","Enter payroll evidence")`,v.complete?'Costed':'Enter payroll evidence',null);
+    formula(people,`N${row}`,`IF(C${row}=0,"Inactive",IF(AND(D${row}>0,${q('verified')}=1,${q('award')}<>"",${q('classification')}<>"",OR(AND(${q('superPct')}>=12,${q('superEarningsPct')}>=100),AND(${q('superExceptionReviewed')}=1,${q('superExceptionBasis')}<>""))),"Costed","Enter payroll evidence"))`,v.paidHours===0?'Inactive':v.complete?'Costed':'Enter payroll evidence',null);
   });
   const pTotal=pEnd+2;cell(people,`B${pTotal}`,'Total',null,'total');
   for(const k of ['C','F','G','H','I','J','K','L','M'])formula(people,`${k}${pTotal}`,s.staff.length?`SUM(${k}${pStart}:${k}${pEnd})`:'0',sum(result.staffing.rows.map((p)=>({C:p.paidHours,F:p.ordinary,G:p.casualLoading,H:p.leaveLoading,I:p.penalties,J:p.gross,K:p.superannuation,L:p.otherOncosts,M:p.total}[k]))),k==='C'?fmtNumber:fmtMoney);
   const staffTotal=`'People'!M${pTotal}`,hoursTotal=`'People'!C${pTotal}`;
   const pStatus=pTotal+2;cell(people,`B${pStatus}`,'Roles needing payroll evidence');formula(people,`C${pStatus}`,s.staff.length?`COUNTIFS(N${pStart}:N${pEnd},"Enter payroll evidence")`:'0',result.staffing.rows.filter(p=>!p.complete).length,fmtInteger);
+  const pRosterStatus=pStatus+1,rosterStatus=result.staffing.paidHours===0?'Enter paid operating hours':result.staffing.complete?'Costed':'Enter payroll evidence';
+  cell(people,`B${pRosterStatus}`,'Paid roster status');formula(people,`C${pRosterStatus}`,`IF(${hoursTotal}<=0,"Enter paid operating hours",IF(C${pStatus}>0,"Enter payroll evidence","Costed"))`,rosterStatus,null);
   title(services,'Services, learning and operating bills','Quantities and prices belong to this local plan. Heat benefits and voluntary hours have their own account.');
   ['Service','Planned units','Signed units','Unit price','Payments per year','Planned annual income','Signed annual income','Income used'].forEach((h,i)=>cell(services,`${colName(i+2)}5`,h,null,'header'));
   s.services.forEach((p,i)=>{
@@ -571,15 +590,16 @@ export function makeWorkbookSpec(raw=DEFAULT_STATE){
     put('cashBeforeParticipation',`${at('cashBeforeFinance')}-${at('fixedPayments')}-${at('revenuePayments')}-${at('ccuPayments')}-${at('renewalDeposit')}-${at('renewalShortfall')}`);put('financePayments',`${at('fixedPayments')}+${at('revenuePayments')}+${at('ccuPayments')}+${at('surplusPayments')}`);put('netCash',`${at('cashBeforeParticipation')}-${at('surplusPayments')}`);put('openingCash',y===1?'$C$4':pr('cash'));put('cash',`${at('openingCash')}+${at('netCash')}`);
   }
   title(summary,'Missing Middle local financing plan','Change the blue Inputs cells. The website and this workbook use the same input names and calculation rules.');
-  const SM=(row,label,expression,value,format=fmtMoney)=>{cell(summary,`B${row}`,label);formula(summary,`C${row}`,expression,value,format);};
+  const SM=(row,label,expression,value,format=fmtMoney,labelExpression=null)=>{cell(summary,`B${row}`,label,labelExpression?`=${labelExpression}`:null);formula(summary,`C${row}`,expression,value,format);};
   SM(5,'Local plan',R('name'),s.name,null);SM(6,'Forecast years',R('forecast.years'),s.forecast.years,fmtInteger);
   SM(8,'Installation allowance',assetSum,result.capital.installation);SM(9,'Starting cash target',R('capital.workingCash'),s.capital.workingCash);SM(10,'Initial funding target','SUM(C8:C9)',result.capital.required);
   SM(12,'Funding entered',`${openingExpr}+(${assetSum})`,result.capital.activeFunds);SM(13,'Initial funding still needed','MAX(0,C10-C12)',result.capital.initialGap);SM(14,'Starting available cash',"'Cash flow'!C4",result.capital.openingCash);
   SM(16,'Annual income at full entered volume',fullRevenue,result.revenue.total);SM(17,'Annual staffing cost entered',staffTotal,result.staffing.total);SM(18,'Annual operating cost at full volume',fullCosts,result.operations.totalAtFullVolume);SM(19,'Planned first-year renewal saving',CF('renewalDeposit',1),result.renewal.firstAnnualDeposit);SM(20,'Full first-year renewal target',CF('renewalTarget',1),result.renewal.firstAnnualTarget);
   SM(21,'Roles needing payroll evidence',`'People'!C${pStatus}`,result.staffing.rows.filter(p=>!p.complete).length,fmtInteger);
-  SM(22,'Paid weekly-hour equivalents',`${hoursTotal}/1976`,result.staffing.fte,fmtNumber);
+  SM(22,'Paid full-time equivalents',`${hoursTotal}/1976`,result.staffing.fte,fmtNumber);
+  SM(23,'Paid roster status',`'People'!C${pRosterStatus}`,rosterStatus,null);
   SM(24,'Lowest available cash',`MIN('Cash flow'!C4,'Cash flow'!D49:AQ49)`,result.summary.lowestCash);SM(25,'Minimum cash target',R('capital.cashFloor'),s.capital.cashFloor);SM(26,'Additional capital for the cash target','MAX(0,C25-C24)',result.summary.additionalCapital);
-  SM(28,'Year 3 cash added or used',`INDEX('Cash flow'!D47:AQ47,1,MIN(3,${R('forecast.years')}))`,result.summary.year3NetCash);SM(29,'Closing available cash',`INDEX('Cash flow'!D49:AQ49,1,${R('forecast.years')})`,result.summary.lastCash);SM(30,'Closing renewal reserve',`INDEX('Cash flow'!D54:AQ54,1,${R('forecast.years')})`,result.summary.lastReserve);
+  SM(28,`Year ${result.summary.reportYear} cash added or used`,`INDEX('Cash flow'!D47:AQ47,1,MIN(3,${R('forecast.years')}))`,result.summary.year3NetCash,fmtMoney,`"Year "&MIN(3,${R('forecast.years')})&" cash added or used"`);SM(29,'Closing available cash',`INDEX('Cash flow'!D49:AQ49,1,${R('forecast.years')})`,result.summary.lastCash);SM(30,'Closing renewal reserve',`INDEX('Cash flow'!D54:AQ54,1,${R('forecast.years')})`,result.summary.lastReserve);
   SM(32,'Number of similar nodes',R('nodes'),s.nodes,fmtInteger);SM(33,'Initial funding across those nodes','C10*C32',result.summary.portfolioInitialFunding);SM(34,'Additional capital across those nodes','C26*C32',result.summary.portfolioAdditionalCapital);
   SM(36,'Useful heat per year in kWh',usefulHeat,result.heat.usefulKwh,fmtInteger);SM(37,'Recipient avoided heating cost',communityBenefit,result.heat.communityValue);SM(38,'Verified voluntary C-hours per year',cHours,result.participation.cHours,fmtInteger);
   cell(summary,'E8','Reading the local plan',null,'header');

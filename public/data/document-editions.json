@@ -1,0 +1,25 @@
+{
+  "updatedAt": "2026-12-01",
+  "editions": {
+    "Installing-the-Missing-Middle-Plan.docx": {
+      "origin": "Missing Middle Infrastructure published edition",
+      "edition": "2.0",
+      "editionDate": "2026-11-27",
+      "sourceRepository": "https://github.com/auraofintelligence/missing-middle-infrastructure",
+      "sourceCommit": "925854729caa8ef70ec19b24b79d2450b0bfaea7",
+      "publicationUrl": "https://missing-middle-infrastructure.auraofintelligence.workers.dev/downloads/Installing-the-Missing-Middle-Plan.docx",
+      "sourceUrl": "https://github.com/auraofintelligence/missing-middle-infrastructure/blob/925854729caa8ef70ec19b24b79d2450b0bfaea7/downloads/Installing-the-Missing-Middle-Plan.docx",
+      "sha256": "e6e46b4a5ba19e8059b1a1908b802b99307f8b776b96c0d9e6bc618f1a89ccab"
+    },
+    "Installing-the-Missing-Middle-Plan.pdf": {
+      "origin": "Missing Middle Infrastructure published edition",
+      "edition": "2.0",
+      "editionDate": "2026-11-27",
+      "sourceRepository": "https://github.com/auraofintelligence/missing-middle-infrastructure",
+      "sourceCommit": "925854729caa8ef70ec19b24b79d2450b0bfaea7",
+      "publicationUrl": "https://missing-middle-infrastructure.auraofintelligence.workers.dev/downloads/Installing-the-Missing-Middle-Plan.pdf",
+      "sourceUrl": "https://github.com/auraofintelligence/missing-middle-infrastructure/blob/925854729caa8ef70ec19b24b79d2450b0bfaea7/downloads/Installing-the-Missing-Middle-Plan.pdf",
+      "sha256": "56b2742b7ea1276f278df2d6d133cff0043afdf14affc175c018f504c96563da"
+    }
+  }
+}

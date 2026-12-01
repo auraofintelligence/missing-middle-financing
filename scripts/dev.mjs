@@ -6,8 +6,9 @@ const mime = {'.html':'text/html; charset=utf-8','.js':'text/javascript; charset
 const server = http.createServer(async (req,res) => {
   try {
     const url = new URL(req.url,'http://localhost');
+    if(url.pathname==='/release.json'){const pkg=JSON.parse(await fs.readFile('package.json','utf8'));res.writeHead(200,{'Content-Type':'application/json','Cache-Control':'no-store'});res.end(JSON.stringify({version:pkg.version,sourceCommit:null,environment:'local preview'}));return;}
     const name = decodeURIComponent(url.pathname)==='/'?'index.html':decodeURIComponent(url.pathname).slice(1);
-    const extra=name==='LICENCE.md'?path.resolve('LICENCE.md'):name.startsWith('rag/')?path.resolve('docs/legal-rag',name.slice(4)):['financial-method.md','agent-workflows.md','EXECUTIVE-SUMMARY.md'].includes(name)?path.resolve('docs',name):null;
+    const extra=name==='LICENCE.md'?path.resolve('LICENCE.md'):name.startsWith('rag/')?path.resolve('docs/legal-rag',name.slice(4)):['financial-method.md','agent-workflows.md','EXECUTIVE-SUMMARY.md','source-editions.md'].includes(name)?path.resolve('docs',name):null;
     const target=extra||path.resolve(root,name);
     if(extra&&name.startsWith('rag/')&&!target.startsWith(path.resolve('docs/legal-rag')+path.sep))throw new Error('Invalid path');
     if(!extra&&!target.startsWith(root+path.sep))throw new Error('Invalid path');
